@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZzrAmRBQbZbC3Tx6Z6",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSmQcKEAgUGAI4AUIIdGhpbmtpbmcSDDVe5+1yOlaz6ef3EBoMPE57NZ0q+OO08CexIjA9bl6ZPYo8E+8QpQZaPprRe82FK9RLkUWYGBwaWl7DsuScJrPJXbWxepq/Ffg4zmMqtgb1Ury3U4I9Gr9prbTM/fxj59lkThqZ2wXUx0Rp+vGOMM3gg7iTUEN+iFXb5cPLH0d38VGw1xPh4nGw+5HakuxEMOZ2ij325S48wUgRLnXm0RzwDs4QaEyDfqR5bJ8G0TU5cZZv+K12qoFBYaPKyqwiZYQkB1t6gFIgSxZ9P7wElqhFaZ+py1qL0p4nde7ZUhnnwQLFvK6VDFRhf6EUywMH40j8p8QtzjwyJMKPa3bFPtNFiBA1aUESS9bEQI05NVXqyOyYTBVPiyb+NjsBt2QMCdlZtdK9X+w+URegxfnTO9x4hm6508dFC9tRFHiBucdDcSg6cAaNUuQX+yFq254gQQ0RjX5Q0PVuEpXu6z93FGetBZ1X5i4WF2p0sofKbw6XS1DSHHqB0g+pbLVK8Xn29FVgKVcM4xXbwGCZvsADtqG5ijNLz5+/+IQg6Jtrarrx/n00hyK4KII3l89J8OBfYMHMcAz9hO/Bi6JMQace2UJnhfsRAcSJ9ix3FroZwGKwbxDYfww2k5J8aBu6FfvDsLTEQpIvl8Xdq8IdXbCCniZQ6dmUlA1OvEPIBbFnfHLsFvlXZ+LKPK2U8ypkkGJRziAu/+tKYCAUq40JcNPBrMtQ/jWPT1ujg+aS2W7qCiiU2WytkqRj/JcIyOkzwXCiK1VRTsAJAIrBs46+r9H9bvn61aaOSk5GmTUrQ9eK7jrSkAO/bY8jk4MYdu+ivXR6kb+9DztSttCV89DvRCyk0IQaeJZy+v6nd5YVGgN6XF302PQjCDqfplpNknlYLd0X+gKZNnGJR2rBFJ6AmYLgw/DaxFZp9XWsL8akDTPJkpCi1Ggv3pw4rmxfJGN1iJX6/sLV8KyatOAEhCstMeB3YcJw4lv/0DmU0le8NwtV9DTzKBRjiMKmoec7k9vct+Bb/MEc3wtcmXJ+cGgfuXqEt2aweR1vnLIC0+m2vRn9Su4SflG86ic83AzQREcwFPUX1HQYbMW4bKtSJsMUryE26u1a3WoLUZvA/Da901xas5Uks1gEZ3Hcmapxewgy1crFi4/+671kcFP9wAS1903S4FzVsMvncjCiSN9wISXXJIYadhcnW0oYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "FIPS 203 defines three parameter sets for ML-KEM: ML-KEM-512, ML-KEM-768, and ML-KEM-1024. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM comes equipped with three parameter sets:\n\u2022 ML-KEM-512 (security category 1)\n\u2022 ML-KEM-768 (security category 3)\n\u2022 ML-KEM-1024 (security category 5)\nThese parameter sets are described and discussed in detail in Section 8. ",
+     "document_index": 5,
+     "document_title": "fips-203-ml-kem page 23",
+     "end_char_index": 1014,
+     "file_id": null,
+     "start_char_index": 786,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM comes equipped with three parameter sets: \u2022 ML-KEM-512 (security category 1) \u2022 ML-KEM-768 (security category 3) \u2022 ML-KEM-1024 (security category 5)",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The security categories\n1-5 are defined in SP 800-57, Part 1 [7]. ",
+     "document_index": 5,
+     "document_title": "fips-203-ml-kem page 23",
+     "end_char_index": 1080,
+     "file_id": null,
+     "start_char_index": 1014,
+     "type": "char_location"
+    }
+   ],
+   "text": "The security categories 1-5 are defined in SP 800-57, Part 1 [7].",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6685,
+  "output_tokens": 300,
+  "output_tokens_details": {
+   "thinking_tokens": 111
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

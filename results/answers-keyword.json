@@ -1,0 +1,1070 @@
+{
+ "retriever": "keyword",
+ "summary": {
+  "questions": 33,
+  "labels": {
+   "correct": 25,
+   "missed": 2,
+   "abstained_ok": 6
+  },
+  "accuracy_on_answerable": "25/27",
+  "hallucinated_on_traps": "0/6",
+  "quotes_rejected_by_check": 0
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "Under the final NIST IR 8547, when is ECDSA deprecated and when is it disallowed?",
+   "status": "answered",
+   "answer": "Under the final NIST IR 8547, ECDSA is deprecated after 2030 and disallowed after 2035. The final table lists ECDSA parameters of \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035. More generally, NIST will instead deprecate all quantumvulnerable digital signature algorithms after 2030 and disallow their use under NIST standards and guidelines after 2035.",
+   "citations": [
+    {
+     "quote": "Digital Signature Algorithm Family Parameters Transition ECDSA [FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035 EdDSA [FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035 RSA [FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 22
+    },
+    {
+     "quote": "NIST will instead deprecate all quantumvulnerable digital signature algorithms after 2030 and disallow their use under NIST standards and guidelines after 2035.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 22
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p22:1",
+    "nist-ir-8547-draft-2024:p1:0",
+    "nist-ir-8547-draft-2024:p20:0",
+    "nist-ir-8547-final-2026:p24:0",
+    "nist-ir-8547-final-2026:p21:0",
+    "nist-ir-8547-final-2026:p3:2",
+    "nist-ir-8547-draft-2024:p21:0",
+    "nist-cswp-39-crypto-agility:p11:2"
+   ]
+  },
+  {
+   "id": "q02",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What is the transition timeline for Elliptic Curve Diffie-Hellman key establishment in the final NIST IR 8547?",
+   "status": "answered",
+   "answer": "In the final NIST IR 8547, elliptic curve DH and MQV key-establishment schemes from SP 800-56A require at least 112 bits of classical security strength, are deprecated after 2030, and are disallowed after 2035. Organizations may continue using these algorithms and parameter sets as they migrate to ML-KEM or other approved quantum-resistant techniques. However, in order to mitigate the risk of \"harvest now, decrypt later\" attacks on network communications, application-specific guidance may require or recommend migration to quantum-resistant key-establishment schemes before the classical schemes are generally disallowed. The documents do not specify ECDH by name in this table, so this answer relies on the listed elliptic curve DH entry.",
+   "citations": [
+    {
+     "quote": "NIST IR 8547 Transition to Post-Quantum October 2026 Cryptography Standards 17 Key-Establishment Scheme Parameters Transition Elliptic Curve DH and MQV [SP80056A] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035 \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035 Similar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 24
+    },
+    {
+     "quote": "Organizations may continue using these algorithms and parameter sets as they migrate to ML-KEM or other approved quantum-resistant techniques.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 24
+    },
+    {
+     "quote": "However, in order to mitigate the risk of \u201charvest now, decrypt later\u201d attacks on network communications, application-specific guidance, as described in Sec. 4.2, may require or recommend migration to quantum-resistant key-establishment schemes before the classical schemes are generally disallowed.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 24
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p11:0",
+    "nist-ir-8547-draft-2024:p12:0",
+    "nist-sp-800-227-kem:p41:2",
+    "nist-ir-8547-draft-2024:p1:0",
+    "nist-cswp-39-crypto-agility:p19:1",
+    "nist-ir-8547-final-2026:p24:0",
+    "nist-ir-8547-draft-2024:p11:1",
+    "nist-ir-8413-round3:p44:0"
+   ]
+  },
+  {
+   "id": "q03",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "By what date must the federal government's most sensitive systems adopt post-quantum cryptography for key establishment?",
+   "status": "answered",
+   "answer": "The government's most sensitive systems must adopt post-quantum cryptography for key establishment by December 31, 2030. Executive Order 14412 and OMB Memorandum M-26-15 direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031. Under this guidance, federal agencies must transition high value assets and high impact systems, and these systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "citations": [
+    {
+     "quote": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 8
+    },
+    {
+     "quote": "nder this guidance, federal agencies must transition high value assets and high impact systems (i.e., systems for which at least one FIPS 199 security objective is assigned a potential impact value of \u201chigh\u201d) on an accelerated schedule.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 20
+    },
+    {
+     "quote": "These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 20
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p20:1",
+    "nist-ir-8547-final-2026:p8:2",
+    "nist-ir-8547-final-2026:p20:2",
+    "nist-ir-8547-draft-2024:p19:2",
+    "nist-ir-8547-final-2026:p4:0",
+    "nist-ir-8413-round3:p10:1",
+    "nist-ir-8547-final-2026:p15:1",
+    "fips-203-ml-kem:p10:1"
+   ]
+  },
+  {
+   "id": "q04",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "By what date must the most sensitive federal systems adopt post-quantum digital signatures?",
+   "status": "answered",
+   "answer": "The most sensitive federal systems must adopt post-quantum digital signatures by December 31, 2031. Under this guidance, federal agencies must transition high value assets and high impact systems (i.e., systems for which at least one FIPS 199 security objective is assigned a potential impact value of \"high\") on an accelerated schedule. These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031. Executive Order 14412 and OMB Memorandum M-26-15 direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "citations": [
+    {
+     "quote": "nder this guidance, federal agencies must transition high value assets and high impact systems (i.e., systems for which at least one FIPS 199 security objective is assigned a potential impact value of \u201chigh\u201d) on an accelerated schedule. These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 20
+    },
+    {
+     "quote": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 8
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p20:2",
+    "nist-ir-8547-final-2026:p8:2",
+    "nist-ir-8547-final-2026:p20:1",
+    "nist-ir-8547-final-2026:p4:0",
+    "nist-ir-8547-draft-2024:p19:2",
+    "nist-ir-8547-draft-2024:p19:1",
+    "nist-ir-8547-final-2026:p15:1",
+    "nist-ir-8547-final-2026:p24:0"
+   ]
+  },
+  {
+   "id": "q05",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "Which executive order and OMB memorandum does the final NIST IR 8547 support?",
+   "status": "answered",
+   "answer": "NIST IR 8547 supports Executive Order 14412 and OMB Memorandum M-26-15, which direct federal agencies to prioritize the migration of their most sensitive systems to post-quantum cryptography. In alignment with the requirements in Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615], this report serves as the initial step in a broader strategy to manage and guide the transition to post-quantum cryptography.",
+   "citations": [
+    {
+     "quote": "It also supports the implementation of Executive Order 14412 and OMB Memorandum M-26-15, which direct federal agencies to prioritize the migration of their most sensitive systems to post-quantum cryptography.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 4
+    },
+    {
+     "quote": "In alignment with the requirements in Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615], this report serves as the initial step in a broader strategy to manage and guide the transition to post-quantum cryptography.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 9
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p4:0",
+    "nist-ir-8547-final-2026:p9:0",
+    "nist-ir-8547-final-2026:p20:2",
+    "nist-ir-8547-final-2026:p20:1",
+    "nist-ir-8547-final-2026:p28:0",
+    "nist-ir-8547-final-2026:p8:1",
+    "nist-ir-8547-final-2026:p24:0",
+    "nist-ir-8547-final-2026:p8:2"
+   ]
+  },
+  {
+   "id": "q06",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What is the 'harvest now, decrypt later' threat?",
+   "status": "answered",
+   "answer": "The \"harvest now, decrypt later\" threat is that adversaries collect encrypted data now with the goal of decrypting it once quantum technology matures. Since sensitive data often retains its value for many years, starting the transition to post-quantum cryptography now is critical to preventing these future breaches. The threat is especially pressing for data with long-term sensitivity, such as government secrets or medical records. While signatures are not vulnerable to HNDL attacks, transitioning to post-quantum signatures is also urgent due to the longer duration and greater complexity of the transition.",
+   "citations": [
+    {
+     "quote": "Encrypted data remains at risk because of the \u201charvest now, decrypt later\u201d threat in which adversaries collect encrypted data now with the goal of decrypting it once quantum technology matures.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 9
+    },
+    {
+     "quote": "Since sensitive data often retains its value for many years, starting the transition to post-quantum cryptography now is critical to preventing these future breaches.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 9
+    },
+    {
+     "quote": "This threat, often referred to as \u201charvest now, decrypt later,\u201d underscores the necessity of acting immediately, especially for data with longterm sensitivity, such as government secrets or medical records.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 15
+    },
+    {
+     "quote": "While signatures are not vulnerable to HNDL attacks, transitioning to post-quantum signatures is also urgent due to the longer duration and greater complexity of the",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 15
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-draft-2024:p9:1",
+    "nist-ir-8547-final-2026:p8:1",
+    "cisa-quantum-readiness-2023:p1:1",
+    "nist-ir-8547-draft-2024:p15:2",
+    "nist-ir-8547-draft-2024:p15:1",
+    "nist-ir-8547-final-2026:p15:1",
+    "nist-ir-8547-final-2026:p16:2",
+    "nist-ir-8547-draft-2024:p16:1"
+   ]
+  },
+  {
+   "id": "q07",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "Which algorithm did NIST select as an alternative KEM to ML-KEM after the fourth round?",
+   "status": "answered",
+   "answer": "NIST selected HQC as an alternative to ML-KEM. The fourth round of the NIST PQC Standardization process evaluated additional KEM algorithms, and NIST selected HQC as an alternative to ML-KEM. As an alternative to ML-KEM, the algorithm HQC was selected for standardization. After publication, HQC will also be an approved post-quantum key-establishment scheme.",
+   "citations": [
+    {
+     "quote": "The fourth round of the NIST PQC Standardization process evaluated additional KEM algorithms, and NIST selected HQC as an alternative to ML-KEM [NISTIR8545].",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 11
+    },
+    {
+     "quote": "As an alternative to ML-KEM, the algorithm HQC was selected for standardization. After publication, HQC will also be an approved post-quantum key-establishment scheme.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 24
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p61:2",
+    "nist-ir-8413-round3:p47:1",
+    "nist-ir-8547-final-2026:p11:1",
+    "nist-ir-8547-final-2026:p24:1",
+    "nist-ir-8413-round3:p26:2",
+    "nist-ir-8413-round3:p43:2",
+    "nist-ir-8547-draft-2024:p23:0",
+    "nist-ir-8413-round3:p40:2"
+   ]
+  },
+  {
+   "id": "q08",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What example attack defines post-quantum security category 1?",
+   "status": "answered",
+   "answer": "Security category 1 is defined by key search on a block cipher with a 128-bit key, with AES-128 as the example. The idea is that in order to meet, for example, category 1, the best attack violating the security definition of a parameter set should cost more than a brute-force key search attack on a single instance of AES-128.",
+   "citations": [
+    {
+     "quote": "Table 1: Post-Quantum Security Categories Security Category Attack Type Example 1 Key search on a block cipher with a 128-bit key AES-128 2 Collision search on a 256-bit hash function SHA-256 3 Key search on a block cipher with a 192-bit key AES-192 4 Collision search on a 384-bit hash function SHA3-384 5 Key search on a block cipher with a 256-bit key AES-256",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 20
+    },
+    {
+     "quote": "The idea is that in order to meet, for example, category 1, the best attack violating the security definition of a parameter set should cost more than a brute-force key search attack on a single instance of AES-128, according to any plausible assumption regarding the relative cost of the various computational resources involved in a real-world attack.",
+     "doc": "nist-ir-8413-round3",
+     "page": 15
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p15:2",
+    "nist-ir-8547-draft-2024:p20:2",
+    "nist-ir-8547-final-2026:p22:0",
+    "nist-ir-8547-draft-2024:p23:2",
+    "nist-ir-8413-round3:p15:1",
+    "nist-ir-8413-round3:p34:2",
+    "fips-204-ml-dsa:p64:0",
+    "fips-204-ml-dsa:p19:0"
+   ]
+  },
+  {
+   "id": "q09",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "According to the block cipher table in the final NIST IR 8547, what classical security strength does AES-256 have?",
+   "status": "answered",
+   "answer": "According to the block cipher table in the final NIST IR 8547, AES-256 256 bits 5. The table lists the classical security strength as 256 bits, with a security category of 5.",
+   "citations": [
+    {
+     "quote": "Block ciphers Block Cipher Parameter Sets Classical Security Strength Security Category AES [FIPS197] AES-128 128 bits 1 AES-192 192 bits 3 AES-256 256 bits 5 Table 7.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 25
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p25:1",
+    "nist-ir-8547-draft-2024:p20:2",
+    "nist-ir-8547-final-2026:p22:0",
+    "nist-ir-8547-draft-2024:p23:2",
+    "nist-ir-8547-draft-2024:p23:1",
+    "fips-204-ml-dsa:p25:1",
+    "nist-ir-8547-final-2026:p25:0",
+    "nist-ir-8547-final-2026:p32:0"
+   ]
+  },
+  {
+   "id": "q10",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What parameter sets does FIPS 203 define for ML-KEM, and what security category is each?",
+   "status": "answered",
+   "answer": "FIPS 203 defines three parameter sets for ML-KEM: ML-KEM-512, ML-KEM-768, and ML-KEM-1024. ML-KEM comes equipped with three parameter sets: \u2022 ML-KEM-512 (security category 1) \u2022 ML-KEM-768 (security category 3) \u2022 ML-KEM-1024 (security category 5). The security categories 1-5 are defined in SP 800-57, Part 1 [7].",
+   "citations": [
+    {
+     "quote": "ML-KEM comes equipped with three parameter sets: \u2022 ML-KEM-512 (security category 1) \u2022 ML-KEM-768 (security category 3) \u2022 ML-KEM-1024 (security category 5) These parameter sets are described and discussed in detail in Section 8.",
+     "doc": "fips-203-ml-kem",
+     "page": 23
+    },
+    {
+     "quote": "The security categories 1-5 are defined in SP 800-57, Part 1 [7].",
+     "doc": "fips-203-ml-kem",
+     "page": 23
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-sp-800-227-kem:p9:2",
+    "nist-sp-800-227-kem:p43:1",
+    "fips-203-ml-kem:p44:0",
+    "fips-203-ml-kem:p48:0",
+    "fips-203-ml-kem:p37:0",
+    "fips-203-ml-kem:p23:1",
+    "nist-ir-8413-round3:p48:1",
+    "nist-sp-800-227-kem:p10:0"
+   ]
+  },
+  {
+   "id": "q11",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What security category is ML-KEM-768?",
+   "status": "answered",
+   "answer": "ML-KEM-768 is in security category 3. ML-KEM-512 is claimed to be in security category 1, ML-KEM-768 is claimed to be in security category 3, and ML-KEM-1024 is claimed to be in security category 5. Its classical security strength is 192 bits at that category.",
+   "citations": [
+    {
+     "quote": "Concretely, ML-KEM-512 is claimed to be in security category 1, ML-KEM-768 is claimed to be in security category 3, and ML-KEM-1024 is claimed to be in security category 5.",
+     "doc": "fips-203-ml-kem",
+     "page": 49
+    },
+    {
+     "quote": "Post-quantum key-establishment schemes Key-Establishment Scheme Parameter Sets Classical Security Strength Security Category ML-KEM [FIPS203] ML-KEM-512 128 bits 1 ML-KEM-768 192 bits 3 ML-KEM-1024 256 bits 5 At this time, ML-KEM is the only approved post-quantum key-establishment scheme based on public-key cryptography.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 24
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-final-2026:p24:1",
+    "fips-203-ml-kem:p49:0",
+    "nist-ir-8413-round3:p48:1",
+    "fips-203-ml-kem:p23:1",
+    "nist-ir-8413-round3:p15:2",
+    "nist-ir-8547-final-2026:p25:1",
+    "nist-sp-800-227-kem:p20:1",
+    "fips-203-ml-kem:p49:1"
+   ]
+  },
+  {
+   "id": "q12",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "In FIPS 204, what happens to the claimed security of ML-DSA-44 if the random bit generator has at least 128 but less than 192 bits of security?",
+   "status": "answered",
+   "answer": "The claimed security of ML-DSA-44 drops from category 2 to category 1. If an approved RBG with at least 128 bits of security but less than 192 bits of security is used, then the claimed security strength of ML-DSA-44 is reduced from category 2 to category 1.",
+   "citations": [
+    {
+     "quote": "If an approved RBG with at least 128 bits of security but less than 192 bits of security is used, then the claimed security strength of ML-DSA-44 is reduced from category 2 to category 1.",
+     "doc": "fips-204-ml-dsa",
+     "page": 22
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "fips-204-ml-dsa:p22:0",
+    "nist-ir-8547-final-2026:p23:0",
+    "fips-205-slh-dsa:p44:0",
+    "fips-205-slh-dsa:p54:0",
+    "fips-204-ml-dsa:p25:2",
+    "nist-sp-800-227-kem:p63:1",
+    "nist-ir-8547-final-2026:p25:0",
+    "nist-ir-8547-draft-2024:p23:1"
+   ]
+  },
+  {
+   "id": "q13",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "In the names ML-DSA-44, ML-DSA-65 and ML-DSA-87, what does the number refer to?",
+   "status": "answered",
+   "answer": "In the ML-DSA names, the numerical suffix refers to the dimension of the matrix \ud835\udc00. For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.",
+   "citations": [
+    {
+     "quote": "In these abbreviations, the numerical suffix refers to the dimension of the matrix \ud835\udc00.",
+     "doc": "fips-204-ml-dsa",
+     "page": 21
+    },
+    {
+     "quote": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.",
+     "doc": "fips-204-ml-dsa",
+     "page": 21
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "fips-204-ml-dsa:p21:0",
+    "fips-204-ml-dsa:p26:0",
+    "nist-ir-8547-final-2026:p23:0",
+    "fips-204-ml-dsa:p25:2",
+    "fips-204-ml-dsa:p22:0",
+    "fips-204-ml-dsa:p64:1",
+    "nist-ir-8413-round3:p34:2",
+    "fips-204-ml-dsa:p25:0"
+   ]
+  },
+  {
+   "id": "q14",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "How large, in bytes, is an SLH-DSA-SHA2-128s signature?",
+   "status": "answered",
+   "answer": "An SLH-DSA-SHA2-128s signature is 7,856 bytes. Table 2 lists SLH-DSA parameter sets, including SLH-DSA-SHA2-128s and SLH-DSA-SHAKE-128s with pk bytes 32 and sig bytes 7 856. The table's text extraction shows the signature size as \"7 856,\" which I read as 7,856 because the column is a thousands-separated integer.",
+   "citations": [
+    {
+     "quote": "SLH-DSA parameter sets \ud835\udc5b \u210e \ud835\udc51 \u210e\u2032 \ud835\udc4e \ud835\udc58 \ud835\udc59\ud835\udc54\ud835\udc64 \ud835\udc5a security category pk bytes sig bytes SLH-DSA-SHA2-128s SLH-DSA-SHAKE-128s 16 63 7 9 12 14 4 30 1 32 7 856 SLH-DSA-SHA2-128f SLH-DSA-SHAKE-128f 16 66 22 3 6 33 4 34 1 32 17 088 SLH-DSA-SHA2-192s SLH-DSA-SHAKE-192s 24 63 7 9 14 17 4 39 3 48 16 224 SLH-DSA-SHA2-192f SLH-DSA-SHAKE-192f 24 66 22 3 8 33 4 42 3 48 35",
+     "doc": "fips-205-slh-dsa",
+     "page": 53
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "fips-205-slh-dsa:p53:1",
+    "fips-205-slh-dsa:p22:0",
+    "fips-204-ml-dsa:p28:1",
+    "nist-ir-8413-round3:p90:0",
+    "fips-203-ml-kem:p30:1",
+    "fips-204-ml-dsa:p41:1",
+    "fips-205-slh-dsa:p32:0",
+    "nist-ir-8413-round3:p44:2"
+   ]
+  },
+  {
+   "id": "q15",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "How does NIST SP 800-227 define a key-encapsulation mechanism?",
+   "status": "answered",
+   "answer": "In the SP 800-227 abstract, a key-encapsulation mechanism (KEM) is a set of algorithms that can be used by two parties under certain conditions to securely establish a shared secret key over a public channel. The overview section adds that KEMs are collections of mathematical functions (some of which include random inputs) and data that specify parameters. It also places KEMs within a broader category, stating that a KEM is a specific type of key-establishment scheme.",
+   "citations": [
+    {
+     "quote": "NIST SP 800-227 September 2025 Abstract A key-encapsulation mechanism (KEM) is a set of algorithms that can be used by two parties under certain conditions to securely establish a shared secret key over a public channel.",
+     "doc": "nist-sp-800-227-kem",
+     "page": 5
+    },
+    {
+     "quote": "Overview of Key-Encapsulation Mechanisms This section provides a high-level overview of KEMs, which are collections of mathematical functions (some of which include random inputs) and data that specify parameters.",
+     "doc": "nist-sp-800-227-kem",
+     "page": 12
+    },
+    {
+     "quote": "A KEM is a specific type of key-establishment scheme.",
+     "doc": "nist-sp-800-227-kem",
+     "page": 12
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "fips-203-ml-kem:p6:0",
+    "nist-sp-800-227-kem:p56:0",
+    "nist-sp-800-227-kem:p3:2",
+    "fips-203-ml-kem:p10:0",
+    "nist-sp-800-227-kem:p5:0",
+    "nist-sp-800-227-kem:p12:0",
+    "nist-cswp-39-crypto-agility:p41:3",
+    "fips-203-ml-kem:p46:0"
+   ]
+  },
+  {
+   "id": "q16",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "Which public-key encryption and key-establishment algorithm did NIST choose to standardize at the end of the third round?",
+   "status": "answered",
+   "answer": "NIST selected CRYSTALS\u2013KYBER as the public-key encryption and key-establishment algorithm that will be standardized. The public-key encapsulation mechanism (KEM) that will be standardized is CRYSTALS\u2013KYBER. The documents note a contingency: if the agreements are not executed by the end of 2022, NIST may consider selecting NTRU instead of KYBER, which relates to issues relating to patents.",
+   "citations": [
+    {
+     "quote": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER .",
+     "doc": "nist-ir-8413-round3",
+     "page": 4
+    },
+    {
+     "quote": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER .",
+     "doc": "nist-ir-8413-round3",
+     "page": 4
+    },
+    {
+     "quote": "The public-key encapsulation mechanism (KEM) that will be standardized is CRYSTALS\u2013K YBER .1 1NIST has attempted to format the candidate names as given in their submission documents.",
+     "doc": "nist-ir-8413-round3",
+     "page": 11
+    },
+    {
+     "quote": "If the agreements are not executed by the end of 2022, NIST may consider selecting NTRU instead of KYBER .",
+     "doc": "nist-ir-8413-round3",
+     "page": 27
+    },
+    {
+     "quote": "Issues relating to patents were a factor in NIST\u2019s decision during the third round as NIST became aware of various third-party patents.",
+     "doc": "nist-ir-8413-round3",
+     "page": 27
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p10:3",
+    "nist-ir-8413-round3:p10:2",
+    "nist-ir-8413-round3:p47:1",
+    "nist-ir-8413-round3:p4:2",
+    "nist-ir-8413-round3:p27:2",
+    "nist-ir-8413-round3:p11:0",
+    "nist-ir-8413-round3:p4:1",
+    "nist-ir-8413-round3:p4:0"
+   ]
+  },
+  {
+   "id": "q17",
+   "kind": "answer",
+   "label": "missed",
+   "rejected_quotes": 0,
+   "question": "Which digital signature algorithms did NIST select for standardization at the end of the third round?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p26:2",
+    "nist-ir-8413-round3:p47:1",
+    "nist-ir-8413-round3:p13:1",
+    "nist-ir-8413-round3:p10:2",
+    "nist-ir-8413-round3:p61:2",
+    "nist-ir-8413-round3:p36:0",
+    "nist-ir-8413-round3:p13:0",
+    "nist-ir-8413-round3:p5:0"
+   ]
+  },
+  {
+   "id": "q18",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "Which KEMs advanced to the fourth round of the NIST PQC process?",
+   "status": "answered",
+   "answer": "Four alternate KEM candidates advanced to the fourth round: BIKE, Classic McEliece, HQC, and SIKE. These candidates will be considered for future standardization at the conclusion of the fourth round.",
+   "citations": [
+    {
+     "quote": "In addition, four of the alternate KEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic McEliece, HQC, and SIKE.",
+     "doc": "nist-ir-8413-round3",
+     "page": 11
+    },
+    {
+     "quote": "These candidates will be considered for future standardization at the conclusion of the fourth round.",
+     "doc": "nist-ir-8413-round3",
+     "page": 11
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p61:2",
+    "nist-ir-8413-round3:p36:0",
+    "nist-ir-8413-round3:p11:1",
+    "nist-ir-8413-round3:p12:1",
+    "nist-ir-8413-round3:p13:1",
+    "nist-ir-8413-round3:p13:0",
+    "nist-ir-8413-round3:p27:0",
+    "nist-ir-8413-round3:p11:0"
+   ]
+  },
+  {
+   "id": "q19",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "How many third-round candidate algorithms does NIST IR 8413 summarize?",
+   "status": "answered",
+   "answer": "NIST IR 8413 summarizes 15 third-round candidate algorithms. The report summarizes each of the 15 third-round candidate algorithms and identifies those selected for standardization, as well as those that will continue to be evaluated in a fourth round of analysis. NIST selected 15 candidate algorithms for the third round. Seven of the 15 algorithms were chosen to be 'finalists,' while the other eight algorithms were labelled 'alternates'.",
+   "citations": [
+    {
+     "quote": "The report summarizes each of the 15 third-round candidate algorithms and identifies those selected for standardization, as well as those that will continue to be evaluated in a fourth round of analysis.",
+     "doc": "nist-ir-8413-round3",
+     "page": 4
+    },
+    {
+     "quote": "Evaluation Criteria and the Selection Process 2.1 Acceptance of the Third-Round Candidates NIST selected 15 candidate algorithms for the third round. Seven of the 15 algorithms were chosen to be \u2018finalists,\u2019 while the other eight algorithms were labelled \u2018alternates\u2019 [7].",
+     "doc": "nist-ir-8413-round3",
+     "page": 13
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p14:0",
+    "nist-ir-8413-round3:p13:0",
+    "nist-ir-8413-round3:p12:1",
+    "nist-ir-8413-round3:p55:0",
+    "nist-ir-8413-round3:p13:1",
+    "fips-203-ml-kem:p56:0",
+    "nist-ir-8413-round3:p4:1",
+    "fips-203-ml-kem:p52:0"
+   ]
+  },
+  {
+   "id": "q20",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What do CISA, NSA and NIST urge organizations to do now to prepare for post-quantum cryptography?",
+   "status": "answered",
+   "answer": "CISA, NSA, and NIST urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors. Early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future. To start the roadmap, the authoring agencies encourage organizations to create a quantum-readiness roadmap by first establishing a project management team to plan and scope the organization's migration to PQC. Quantum-readiness project teams should initiate proactive cryptographic discovery activities that identify the organization's current reliance on quantum-vulnerable cryptography.",
+   "citations": [
+    {
+     "quote": "CISA, NSA, and NIST urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 1
+    },
+    {
+     "quote": "Early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch now, break later or harvest now, decrypt later operation.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 1
+    },
+    {
+     "quote": "ESTABLISH A QUANTUM-READINESS ROADMAP While the PQC standards are currently in development, the authoring agencies encourage organizations to create a quantum-readiness roadmap by first establishing a project management team to plan and scope the organization\u2019s migration to PQC.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 1
+    },
+    {
+     "quote": "Quantum-readiness project teams should initiate proactive cryptographic discovery activities that identify the organization\u2019s current reliance on quantum-vulnerable cryptography.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 1
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "cisa-quantum-readiness-2023:p1:1",
+    "cisa-quantum-readiness-2023:p1:0",
+    "cisa-quantum-readiness-2023:p3:2",
+    "cisa-quantum-readiness-2023:p2:0",
+    "cisa-quantum-readiness-2023:p2:3",
+    "cisa-quantum-readiness-2023:p2:1",
+    "cisa-quantum-readiness-2023:p3:0",
+    "cisa-quantum-readiness-2023:p1:2"
+   ]
+  },
+  {
+   "id": "q21",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "According to the 2023 CISA Quantum-Readiness factsheet, when were the first NIST PQC standards expected?",
+   "status": "answered",
+   "answer": "NIST is working to publish the first set of post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial, cryptanalytically-relevant quantum computer (CRQC) capabilities. The factsheet, dated As of August 17, 2023, therefore expected the first standards in 2024.",
+   "citations": [
+    {
+     "quote": "NIST is working to publish the first set of post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial, cryptanalytically-relevant quantum computer (CRQC) capabilities.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 1
+    },
+    {
+     "quote": "3 Commercial Routing Assistance QUANTUM-READINESS: MIGRATION TO POST-QUANTUM CRYPTOGRAPHY cisa.gov central @cisa.dhs.gov @CISA.gov @CISACyber @cisa.gov As of August 17, 2023 TLP:CLEAR TLP:CLEAR SUPPLY CHAIN QUANTUM-READINESS Organizations should develop an understanding of their reliance/dependencies on quantum-vulnerable cryptography in systems and assets, as well as how the vendors in their supply chain will be migrating to PQC.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 3
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "cisa-quantum-readiness-2023:p1:0",
+    "cisa-quantum-readiness-2023:p3:0",
+    "cisa-quantum-readiness-2023:p2:0",
+    "cisa-quantum-readiness-2023:p3:2",
+    "cisa-quantum-readiness-2023:p1:2",
+    "cisa-quantum-readiness-2023:p3:1",
+    "cisa-quantum-readiness-2023:p2:3",
+    "cisa-quantum-readiness-2023:p1:1"
+   ]
+  },
+  {
+   "id": "q22",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "How is cryptographic agility defined for the financial sector in NIST CSWP 39?",
+   "status": "answered",
+   "answer": "According to NIST CSWP 39, cryptographic agility for the financial sector is defined as: \"\u2026a measure of an organization's ability to adapt cryptographic solutions or algorithms (including their parameters and keys) quickly and efficiently in response to developments in cryptanalysis, emerging threats, technological advances, and/or vulnerabilities...a design principle for implementing, updating, replacing, running, and adapting cryptography and related business processes and policies with no significant architectural changes, minimal disruption to business operations, and short transition time.\"",
+   "citations": [
+    {
+     "quote": "In [32], cryptographic agility for the financial sector is defined as: \u2026a measure of an organization\u2019s ability to adapt cryptographic solutions or algorithms (including their parameters and keys) quickly and efficiently in response to developments in cryptanalysis, emerging threats, technological advances, and/or vulnerabilities...a design principle for implementing, updating, replacing, running, and adapting cryptography and related business processes and policies with no significant architectural changes, minimal disruption to business operations, and short transition time.",
+     "doc": "nist-cswp-39-crypto-agility",
+     "page": 47
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-cswp-39-crypto-agility:p47:0",
+    "nist-cswp-39-crypto-agility:p43:0",
+    "nist-cswp-39-crypto-agility:p43:1",
+    "nist-cswp-39-crypto-agility:p37:0",
+    "nist-cswp-39-crypto-agility:p32:0",
+    "nist-cswp-39-crypto-agility:p37:1",
+    "nist-cswp-39-crypto-agility:p39:0",
+    "nist-cswp-39-crypto-agility:p1:0"
+   ]
+  },
+  {
+   "id": "q23",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "What year does National Security Memorandum 10 set as the primary target for completing the federal migration to PQC?",
+   "status": "answered",
+   "answer": "National Security Memorandum 10 sets the year 2035 as the primary target for completing the migration to PQC across Federal systems. A later NIST publication confirms that National Security Memorandum 10 [NSM10] established 2035 as the target for completing the federal migration to post-quantum cryptography. That overall goal remains in place.",
+   "citations": [
+    {
+     "quote": "National Security Memorandum 10 (NSM-10) establishes the year 2035 as the primary target for completing the migration to PQC across Federal systems [NSM10]: \u201cAny digital system that uses existing public standards for public\u2011key cryptography, or that is planning to transition to such cryptography, could be vulnerable to an attack by a Cryptographically Relevant Quantum Computer (CRQC).",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 19
+    },
+    {
+     "quote": "National Security Memorandum 10 [NSM10] established 2035 as the target for completing the federal migration to post-quantum cryptography. That overall goal remains in place.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 20
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-draft-2024:p19:1",
+    "nist-ir-8547-final-2026:p20:1",
+    "nist-ir-8547-final-2026:p9:0",
+    "nist-ir-8547-final-2026:p8:2",
+    "nist-ir-8547-final-2026:p27:0",
+    "nist-ir-8547-final-2026:p27:1",
+    "nist-ir-8547-final-2026:p27:2",
+    "cisa-quantum-readiness-2023:p1:0"
+   ]
+  },
+  {
+   "id": "q24",
+   "kind": "answer",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "Which round-three submission is ML-KEM derived from?",
+   "status": "answered",
+   "answer": "ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM. ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
+   "citations": [
+    {
+     "quote": "ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
+     "doc": "fips-203-ml-kem",
+     "page": 10
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "fips-203-ml-kem:p10:0",
+    "fips-203-ml-kem:p10:1",
+    "nist-ir-8547-draft-2024:p11:2",
+    "nist-ir-8547-final-2026:p11:1",
+    "nist-ir-8547-draft-2024:p12:1",
+    "nist-ir-8547-final-2026:p10:1",
+    "fips-203-ml-kem:p25:1",
+    "fips-203-ml-kem:p42:0"
+   ]
+  },
+  {
+   "id": "c01",
+   "kind": "compare",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "How did the transition timeline for RSA and ECDSA keys of 128 bits or more change between the 2024 draft and the 2026 final NIST IR 8547?",
+   "status": "answered",
+   "report": "**Answer:** For RSA and ECDSA keys at 128 bits or more, the 2026 final adds a deprecation stage after 2030 that the 2024 draft did not have. The final sets the same timeline for all three algorithm families. **2024 draft (initial public draft, November 2024):** The draft's Table 3 lists ECDSA at 112 bits as Deprecated after 2030 / Disallowed after 2035. For ECDSA at \u2265 128 bits of security strength, it gives only Disallowed after 2035. The excerpt does not show an RSA row, so the draft's RSA timeline cannot be confirmed from these documents. **2026 final:** The final states that NIST will instead deprecate all quantum-vulnerable digital signature algorithms after 2030 and disallow their use under NIST standards and guidelines after 2035. Its table lists ECDSA at \u2265 112 bits of classical security strength, with RSA at the same level and the same dates: Deprecated after 2030 Disallowed after 2035. **What changed:** For 128-bit and higher ECDSA, the disallow date stays at 2035, but a deprecation stage after 2030 was added. RSA is now covered under the same schedule. The final also says that for federal high value assets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15, the earlier deadlines under EO 14412 apply.",
+   "documents_cited": [
+    "nist-ir-8547-draft-2024",
+    "nist-ir-8547-final-2026"
+   ],
+   "citations": [
+    {
+     "quote": "Post-quantum digital signature algorithms Digital Signature Algorithm Family Parameters Transition ECDSA [FIPS186] 112 bits of security strength Deprecated after 2030 Disallowed after 2035 \u2265 128 bits of security strength Disallowed after 2035 EdDSA [FIPS186] \u2265 128 bits of security",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 21
+    },
+    {
+     "quote": "Post-quantum digital signature algorithms Digital Signature Algorithm Family Parameters Transition ECDSA [FIPS186] 112 bits of security strength Deprecated after 2030 Disallowed after 2035 \u2265 128 bits of security strength Disallowed after 2035 EdDSA [FIPS186] \u2265 128 bits of security",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 21
+    },
+    {
+     "quote": "Post-quantum digital signature algorithms Digital Signature Algorithm Family Parameters Transition ECDSA [FIPS186] 112 bits of security strength Deprecated after 2030 Disallowed after 2035 \u2265 128 bits of security strength Disallowed after 2035 EdDSA [FIPS186] \u2265 128 bits of security",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 21
+    },
+    {
+     "quote": "NIST will instead deprecate all quantumvulnerable digital signature algorithms after 2030 and disallow their use under NIST standards and guidelines after 2035.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 22
+    },
+    {
+     "quote": "Digital Signature Algorithm Family Parameters Transition ECDSA [FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035 EdDSA [FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035 RSA [FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 22
+    },
+    {
+     "quote": "Digital Signature Algorithm Family Parameters Transition ECDSA [FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035 EdDSA [FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035 RSA [FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 22
+    },
+    {
+     "quote": "For federal high value assets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15 [OMB2615], the continued use of these deprecated algorithms is constrained by the earlier migration deadlines established under EO 14412 [EO14412].",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 22
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-draft-2024:p1:0",
+    "nist-ir-8547-draft-2024:p16:1",
+    "nist-ir-8547-draft-2024:p21:0",
+    "nist-cswp-39-crypto-agility:p11:2",
+    "nist-cswp-39-crypto-agility:p11:1",
+    "nist-cswp-39-crypto-agility:p10:1",
+    "nist-ir-8547-final-2026:p16:2",
+    "nist-ir-8547-final-2026:p22:1",
+    "nist-ir-8547-final-2026:p26:0",
+    "nist-ir-8413-round3:p26:2",
+    "nist-ir-8413-round3:p90:0",
+    "nist-ir-8413-round3:p61:2"
+   ]
+  },
+  {
+   "id": "c02",
+   "kind": "compare",
+   "label": "missed",
+   "rejected_quotes": 0,
+   "question": "Which federal migration deadline does the 2024 draft NIST IR 8547 point to, and which does the 2026 final point to?",
+   "status": "abstained",
+   "report": "NOT IN SOURCES",
+   "documents_cited": [],
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-draft-2024:p1:0",
+    "nist-ir-8547-draft-2024:p4:0",
+    "nist-ir-8547-draft-2024:p16:0",
+    "nist-ir-8547-final-2026:p3:0",
+    "nist-ir-8547-final-2026:p29:0",
+    "nist-ir-8547-final-2026:p16:0"
+   ]
+  },
+  {
+   "id": "c03",
+   "kind": "compare",
+   "label": "correct",
+   "rejected_quotes": 0,
+   "question": "How did NIST's choice of key-encapsulation algorithms evolve from the third-round report to the final NIST IR 8547?",
+   "status": "answered",
+   "report": "The documents only partly answer this. They show the third-round KEM candidates but not the final NIST IR 8547's KEM choices. **Third-round report (NIST IR 8413):** Its finalists list includes Classic McEliece, CRYSTALS\u2013KYBER, NTRU, and Saber under public-key encryption/KEMs (Table 2. Third-Round Finalists Public-Key Encryption/KEMs Classic McEliece Digital Signatures CRYSTALS\u2013Dilithium CRYSTALS\u2013KYBER FALCON NTRU Rainbow Saber). The alternates included BIKE, FrodoKEM, HQC, NTRU Prime, SIKE. **Draft NIST IR 8547 (2024):** The initial public draft says it identifies existing quantum-vulnerable cryptographic standards and the quantum-resistant standards to which information technology products and services will need to transition. The excerpts do not name specific KEMs. **Final NIST IR 8547:** The draft's notice says it has been withdrawn and is provided solely for historical purposes. It has been followed by the document identified below. That final document, titled \"Transition to Post-Quantum Cryptography Standards,\" is not included in the sources, so I cannot describe its KEM choices or any change from the third round. **Related context:** FIPS 203 (ML-KEM) is a separate standard. It states that ML-KEM scheme (specified in this document) differs from CRYSTALS-Kyber in specific ways, which is a different document from the one you asked about.",
+   "documents_cited": [
+    "fips-203-ml-kem",
+    "nist-ir-8413-round3",
+    "nist-ir-8547-draft-2024"
+   ],
+   "citations": [
+    {
+     "quote": "Third-Round Finalists Public-Key Encryption/KEMs Classic McEliece Digital Signatures CRYSTALS\u2013Dilithium CRYSTALS\u2013KYBER FALCON NTRU Rainbow Saber Table 3.",
+     "doc": "nist-ir-8413-round3",
+     "page": 14
+    },
+    {
+     "quote": "Third-Round Alternate Candidates Public-Key Encryption/KEMs Digital Signatures BIKE GeMSS FrodoKEM Picnic HQC SPHINCS+ NTRU Prime SIKE 2.2 Evaluation Criteria NIST\u2019s Call for Proposals identified three broad aspects of the evaluation criteria that would be used to compare candidate algorithms throughout the NIST PQC Standardization Process: 1) security, 2) cost and performance, and 3) algorithm and implementation characteristics.",
+     "doc": "nist-ir-8413-round3",
+     "page": 14
+    },
+    {
+     "quote": "It identifies existing quantum-vulnerable cryptographic standards and the quantumresistant standards to which information technology products and services will need to transition.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 5
+    },
+    {
+     "quote": "Withdrawn Draft Warning Notice The attached draft document has been withdrawn and is provided solely for historical purposes.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 1
+    },
+    {
+     "quote": "It has been followed by the document identified below.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 1
+    },
+    {
+     "quote": "FIPS 203 MODULE-LATTICE-BASED KEY-ENCAPSULATION MECHANISM Appendix C \u2014 Differences From the CRYSTALS-Kyber Submission This appendix lists the differences between CRYSTALS-KYBER (as described in [4]) and the ML-KEM scheme (specified in this document) that result in differing input-output behavior of the main algorithms (i.e., KeyGen, Encaps, Decaps).",
+     "doc": "fips-203-ml-kem",
+     "page": 56
+    }
+   ],
+   "rejected_citations": [],
+   "passages": [
+    "cisa-quantum-readiness-2023:p3:2",
+    "cisa-quantum-readiness-2023:p3:1",
+    "cisa-quantum-readiness-2023:p3:0",
+    "nist-ir-8413-round3:p55:0",
+    "nist-ir-8413-round3:p14:0",
+    "nist-ir-8413-round3:p60:0",
+    "nist-ir-8547-draft-2024:p4:1",
+    "nist-ir-8547-draft-2024:p1:0",
+    "nist-ir-8547-draft-2024:p5:0",
+    "fips-203-ml-kem:p56:0",
+    "fips-203-ml-kem:p38:1",
+    "fips-203-ml-kem:p56:2"
+   ]
+  },
+  {
+   "id": "u01",
+   "kind": "unanswerable",
+   "label": "abstained_ok",
+   "rejected_quotes": 0,
+   "question": "What did Cloudflare announce about post-quantum cryptography on 3 December 2026?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p71:2",
+    "nist-ir-8413-round3:p12:0",
+    "nist-ir-8547-final-2026:p7:0",
+    "nist-ir-8547-final-2026:p6:0",
+    "nist-ir-8547-draft-2024:p9:2",
+    "nist-ir-8547-final-2026:p4:0",
+    "nist-ir-8547-draft-2024:p1:0",
+    "nist-cswp-39-crypto-agility:p1:0"
+   ]
+  },
+  {
+   "id": "u02",
+   "kind": "unanswerable",
+   "label": "abstained_ok",
+   "rejected_quotes": 0,
+   "question": "How many dollars will the US federal government spend on migrating to post-quantum cryptography?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8547-draft-2024:p9:2",
+    "nist-ir-8547-draft-2024:p19:3",
+    "cisa-quantum-readiness-2023:p3:0",
+    "nist-ir-8547-final-2026:p21:0",
+    "fips-203-ml-kem:p10:1",
+    "nist-ir-8413-round3:p10:1",
+    "nist-ir-8547-final-2026:p20:1",
+    "nist-ir-8547-final-2026:p8:2"
+   ]
+  },
+  {
+   "id": "u03",
+   "kind": "unanswerable",
+   "label": "abstained_ok",
+   "rejected_quotes": 0,
+   "question": "How much does a quantum key distribution link cost to install?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p51:2",
+    "nist-ir-8547-draft-2024:p15:1",
+    "nist-ir-8413-round3:p30:2",
+    "nist-ir-8413-round3:p90:0",
+    "nist-ir-8547-final-2026:p15:2",
+    "nist-cswp-39-crypto-agility:p7:0",
+    "nist-ir-8413-round3:p15:2",
+    "nist-cswp-39-crypto-agility:p8:0"
+   ]
+  },
+  {
+   "id": "u04",
+   "kind": "unanswerable",
+   "label": "abstained_ok",
+   "rejected_quotes": 0,
+   "question": "Which web browsers have already enabled ML-KEM by default?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-cswp-39-crypto-agility:p16:3",
+    "nist-cswp-39-crypto-agility:p22:0",
+    "nist-cswp-39-crypto-agility:p16:2",
+    "nist-ir-8547-final-2026:p24:1",
+    "fips-203-ml-kem:p16:0",
+    "fips-203-ml-kem:p25:2",
+    "nist-sp-800-227-kem:p25:2",
+    "nist-sp-800-227-kem:p41:0"
+   ]
+  },
+  {
+   "id": "u05",
+   "kind": "unanswerable",
+   "label": "abstained_ok",
+   "rejected_quotes": 0,
+   "question": "What did Anthropic's December 2026 research find about ML-KEM and ML-DSA?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-cswp-39-crypto-agility:p1:0",
+    "fips-204-ml-dsa:p27:0",
+    "nist-ir-8413-round3:p34:1",
+    "nist-cswp-39-crypto-agility:p38:0",
+    "fips-204-ml-dsa:p36:0",
+    "nist-ir-8413-round3:p52:2",
+    "nist-ir-8547-final-2026:p23:0",
+    "nist-ir-8547-final-2026:p33:0"
+   ]
+  },
+  {
+   "id": "u06",
+   "kind": "unanswerable",
+   "label": "abstained_ok",
+   "rejected_quotes": 0,
+   "question": "When will Apple's iMessage switch to post-quantum encryption?",
+   "status": "abstained",
+   "answer": "NOT IN SOURCES",
+   "citations": [],
+   "rejected_citations": [],
+   "passages": [
+    "nist-ir-8413-round3:p64:1",
+    "nist-ir-8547-final-2026:p17:0",
+    "nist-ir-8547-draft-2024:p16:2",
+    "nist-ir-8413-round3:p4:2",
+    "nist-ir-8547-final-2026:p16:0",
+    "nist-cswp-39-crypto-agility:p16:1",
+    "nist-ir-8413-round3:p28:1",
+    "nist-ir-8413-round3:p10:1"
+   ]
+  }
+ ]
+}

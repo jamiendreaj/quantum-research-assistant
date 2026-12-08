@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpZu51mLawkPGMiJYnNn",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSpAgKEAgUGAI4AUIIdGhpbmtpbmcSDJd/9CtMq3HMlZNNLRoM8Nq5nxihit1/xjUaIjCSmO411kos23TwJHtbGzwiWjiJkxJ40uYi5jqnnw5Q6TirqUeK1PCkwf8mHLwS4P8qwQeg6S4DrYGKmkP+lW42Q8redyjZdWAa8INFK8x5Wddi3biO5kKZqc0KKkYOyCMmtD3yeCcat178Vgene9NInO9jAucPi2yHoSG6SBIGReH0jtuCZ5ZCBXyP7i8lssqIuFsOBxMIHuH1MWvDRW0ndeqkL+vifwuOplR9WH3/7SmjCI1kzorwofXxXuQU65oePtv8yYx9eR1NeHFIDnUVdGu69lqd2dy1Xdu4oW8pDpdNxpobGVI1QSqcJjibHs7FK93JKbchpamNJOm+4LYaLKUhw/Yq1wnzNQg1whGssAeVMdyQSGeIql9erbHfYC+WSBfN+uFKbWmCmjntg6PsmegKdn9lU8GW6Lu2kGwRZfVbXK8rr6qvmk9SKNJoX5dUE37FIgVH1pKLSG6m160WXV+ZYkVca6uoRbk6rYIkZLIGODsoeNePyun/x/p3pqROn94NVktyiUVVGGO6CTQOSjd1AZM5rZASK5Bkrru9CEl4nOgMZgH/ua5Pix9COnD8SpR4zgxUbC6vZfUFjdNxsiKGbF7YsLUTrHVJxsePpcuPL6pb2BZl9Ien+T7cJT/KVMTT8xda7zoA88M+pVwd/duZCS6ELYywiBgD3L1a5zfQoZoQHJGHaIm6Jat6ykJYEOFa+bpGb9/dn6WAhW1+Al+0+2omUMhVMCLyMDGIvmDvS9fgIXmuEZ4Duj9AeR+9xo+fMQ2hxS33VROEhp+RAf7rorFHNAwAFr0K9hcvNcNOV2GrFjvfNJrDNO+meCEE8W+PkbJEDVx9NCY+jrV54aawT2T6UlO9vXie0WFD7sHlJw00ys2QUEooHKfSzoxEpn8f4JbtVR86IS1Rt3r2OLFOwOvL/I2Fg+UaBTgSvl+7uJNEMl+Uu/IexnBmGshlijcrju9d3azd1xIz1Jg//eF2nV9Fgs4+1PclJZ0fuYjrw9rG6gyu/vpJ285i7Xbv/zBymC0IcDTaNzigaGRdrVbNY64ikftAtej5XCZQm5UqT4LA3XWx9yD8c2dEcrHQ35Qq8/tgqH3EaJZqHgrnF8DuPK8CeSJkza5FUBrn0g96IzwuEkfvZNG1aNn1tAOqzD6AiBrQIshz6eGteq/XwEC/UzM3dB44rDB/q8zhy7h6F6g224EfxdyKSmjtcVF2u3+7MGFYh2CyvWgFVozg8vagIP+Kquz/WHRN2SHKthvBpE5oOKZzlWSb8wM6INGnbbP5EroSP9DFMzaBYvovcnymK3qvtQa8r3GJoI1xVnrnwguS2RV+oN0DzJF9ARhMAbfsGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The number is the dimension of the matrix \ud835\udc00. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In these abbreviations, the numerical suffix refers to the\ndimension of the matrix \ud835\udc00. ",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 814,
+     "file_id": null,
+     "start_char_index": 728,
+     "type": "char_location"
+    }
+   ],
+   "text": "In these abbreviations, the numerical suffix refers to the dimension of the matrix \ud835\udc00.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " More specifically, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The names of the parameter sets are of the form \u201cML-DSA-\ud835\udc58\u2113,\u201d where (\ud835\udc58, \u2113)\nare the dimensions of the matrix \ud835\udc00.\n",
+     "document_index": 5,
+     "document_title": "fips-204-ml-dsa page 25",
+     "end_char_index": 507,
+     "file_id": null,
+     "start_char_index": 397,
+     "type": "char_location"
+    }
+   ],
+   "text": "the names of the parameter sets are of the form \"ML-DSA-\ud835\udc58\u2113,\" where (\ud835\udc58, \u2113) are the dimensions of the matrix \ud835\udc00.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " For example, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.\n",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 881,
+     "file_id": null,
+     "start_char_index": 814,
+     "type": "char_location"
+    }
+   ],
+   "text": "in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6223,
+  "output_tokens": 391,
+  "output_tokens_details": {
+   "thinking_tokens": 171
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

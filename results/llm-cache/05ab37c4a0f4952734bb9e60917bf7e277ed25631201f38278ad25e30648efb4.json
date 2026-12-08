@@ -1,0 +1,40 @@
+{
+ "id": "msg_011ChpZx8hbkrasHv4HQmpwg",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSkgcKEAgUGAI4AUIIdGhpbmtpbmcSDAxlAClsoam3vXNlwhoMlODfo1A48hY8Z5Z2IjB+KFS4EtbGz4FEiuKU5vHAN2RlECkG9xdMfveRajZ3r0TX1M6BgD/nmHsG609lP7IqrwaKESBHB/9vaAu1FY+IdNcWGGlfLAmxpF9oPOzG1qdVUDsGQ3XAHOCsWK3m/Txt/C/z2lrBerjgFDSJ4fnDHlneEUufWrj6wudn8Q19lcjlsIbRfBcJN/ow6rmIeJfYizoKtxunkiRPakmazYCN8knCmaqKQf6cQEH+y6SkWdwlyeorgAXds9AkZbX5Oo1DiVQs0at0JcycV99bA2/eq3uPsPtBTaXODBpRUpiaM8rGBRBc8lrcDB8d3iBw3w15QiY5hjYQCT/0tNkw2Kac5bLmNuzsogbd8chQZwNhGQW/gMS2jmNVC62RCc2cdpa8LvgmpBqPxY7CEzIAqNMK/yFzz06xdR7EuEmIooYPHilQRSbyXRUNKSH9TbIz7eB3eT+L6ED5pjAowXPOgbDsmrbr1v+654nlJ3zkk6gh39UTjLgVzDWzJ+V5jAWl1wM2TCjXMVMpKwtMQjhar3RR4nB3EzEBEJiC4oZEIHeYqHM8WSEPvUvFluTlVYeuI19z1nhOWPv3G4+1BK2ew3/9FOWjykH9fLmNOPyyVjbDFe8N5p62yHRy7yPL0M6qYjJPWGl/+06zkyjk+AHWTPhBXWvK++7qi6n/6K2a3XZAaR+lPCCQ8Bop75d9/iE9vBnbhuOXRRUV7E82J8ansCS1E+o3uSlZiXzuf960CLvRFS8GbfWKE/u6yzI7J8eDV4pF8PJmh4keFsSGO6+oIUjARbE1tFFn/TnX53O0VdbED+GcvucKzshr5FaBMr/p5EWWp/gj5MtvmGD8kzkqxJLAXxvfJ7OVFWDQwdeFKHiTgk3YS06kX2uOXGZWvea4RK0hG0wfjS88/LeVc5MTtDAksY0FilWB2GM0hvHZp5ABqBZed1T+sLVUfjtwRHDDgAGjyvQgl7LK9Nmj9k5hGjGEmNX7pUkApJB5Eblo8bDolPTJ6o2z3+pxcvluhoL3F1lQnQEzlhnQno1b3W/e3TKR1oisJE1kZPuNxl+mSu0x0cdjms8EOMHmleIaQrjuDkPbpsCfdVJWW+fJncfDB1M3l6RXj8/XNbLmtVSX3zM5H53+UW4i3A9ojyt2vk+8+k9Y8xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NOT IN SOURCES",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5312,
+  "output_tokens": 108,
+  "output_tokens_details": {
+   "thinking_tokens": 96
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

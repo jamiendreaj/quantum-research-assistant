@@ -1,0 +1,40 @@
+{
+ "id": "msg_011ChpZwzi8rCdcx7PwTC8b3",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS1gkKEAgUGAI4AUIIdGhpbmtpbmcSDHJOLas2EAI0D7FD5RoMhnnRiNPVFD7+KArZIjCMhm3SVoWCDXh4Ddz1MwqIo7/cS2Q8/+qIGn863pFki0pVoS1XbWQLkX6jd0wo36Yq8wggd96mq3v6vrj75OGKogoX81WYjWEJXBsyy0jZBb35e6dqZVMT/3JUoKdQ954ipCtlIkGcSDSI2fBdwGTQCFA483VcUWmXyFNvSSbGFpWC1emmSHccUYtC5NfoO8d2wrPlEcl3HxXuPS+AGn0k6Twj3pV9pZT1rSCkPBzwfA2WitikxAYJOzCAQzwtpgnAA4AlYvJW7IULBTE8DdELL7LtmGRzkQH3b3aKhSz9I3SFY5z5hmUak52OUXJanpzLHU3EpvHeebwMSrmvOxgTQkDrC+muLgJJdNEBbswBpOL/xDfg1DBFqtnx3hpNAjqOPCUt99noc8SzDdZEen3g0aEFTqn4RbeMyozOIkTF4BOkVPD+CXA8RJ9M8GtCDa+Hs6Ci5iBfoNTD0EbmeC89d6Txr//5R4P2DhGsANS2zlTcgzSFjw3GDHPylYnabmpK8hBZf0Vme3Z/PYtjjmChLCCSrktNe+CFQb4BelixMrSwXYYfeR3WQCLlhDQVlapPleIYWytXwGnjbyv0PiSgsHPIBZOCFz9KBF28kMCy1h+0NCgfdWxm6w3a2gecy2JUL1utXDi22w5h2xFqRVVPLSjGlyDeUjcxhUrNLKe3F5uy9LoR3aZ9QFohzxjDCIQd7CVbYQEJ2RqeZusbaov/A8jntugUyFfrstbbQmMR3f8649gZjhUzFEtSSVjvE8keowo/2Iz79C6iqKVzb5ENhqyryKu5PbrXVQEVw69WX7jMiVAdHpFzdXXioV/8a3KDWrLQEBghLzksljaWM69RkaToCIhpNC/nT5qNX0VB9GrRy1UnwEggHjccIyTksV5ujDNoFq/PA+YdfmRP94GfGyYvXo4DLNp/3tcKGDKdopg8QwwWm6kgMnBx+jt0rhv8iOToPzOT7xWJqBMjrwpVTBmydyhOOLo8yi3UUdRT5mA2dI5vRbpPxtULj/2Ar9W+m5CRqupS3a0sVNKT7mSCOZMcBlrv45xGa0GU6wxX9fyA2wj55bMyHCABq08cL8UNpspu7QFkFBTBO8bASa1Pr+TtTUUIwIfGQrUlcBlqIBaJpWLDyng9doEKcEx8q1JwbKrs8Ov8go2/K2BtgDPnHqlI8lpI+ryOgGVwiDOppo/y5tavYGsYoKSO5H9M06s1mYgzWK9MBSq3z9G3bc05qrQSs8iFgQ1IUWFO+MuQiZ/aw6uJQX1jr38Oltk43PITtqBYBSaHzjUdnkEBULBXqVhcdEy2XGGQZuU/XSfm2GorDYEqtA+8jmBjzM7GJPetPiUS3JLX5uF28iNdEL8hk7c47Ro9glFTEQbeiXtX/wT3ziIgvO7vz4/U5PogbhCCYsjunIkoupPXYeRTmL1rPwihfUnMY5FK2qinRp1o3jiLoECKKIcxwODT2WRVl3APh6uke6xlEk0CRdMINW8qkYPzdLcN2Whd8Yjq4pbO7ig+vNqU9VEYSgA35barTxb7rdIvU73VpMrjyfT71Lgv/qFiEeJTHYrZ0F6/m88veZurJ+dXshgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NOT IN SOURCES.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5378,
+  "output_tokens": 225,
+  "output_tokens_details": {
+   "thinking_tokens": 212
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

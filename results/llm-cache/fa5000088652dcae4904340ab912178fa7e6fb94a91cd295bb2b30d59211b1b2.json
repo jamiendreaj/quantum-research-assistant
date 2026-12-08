@@ -1,0 +1,115 @@
+{
+ "id": "msg_011ChpZs1DkeDRSC2r5u3Xh5",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSqAsKEAgUGAI4AUIIdGhpbmtpbmcSDOO++6z8N29TpmO1QBoMlusYnCLkhYAkcAEDIjCpeo3odsPJp2KnJ+HOwUx0DaOKiMkgR8Wj0EBPWnbvglx4cO50+HemHkrhdiTCfCkqxQrIHEcrJ9k9JRJYMiO/WjqZKo8MoVWYxjWmDusiqemKjFom48haTH3s7CxDZFb6AvrS5T1Tu7mc5c3eqdt29Xee6ZjnnFKSgF7gmkWA5vNa7tKRC+or3/5/RLuYH57AaqSCoKzL0fzpPWxdxWI6pNqlaRPuH+nYsxI+7UeGyMU/N8JYDlFPMAfRAITtClWpX8BX6iAmyEbZ+VRGhUMJaWzzi9vCaz3bw4/fdDRxkhg+tl603/NT2NEIwx5+YDHsCCtoodrztylKGOFfn9NBBPJvmRq2EkopR0cPQ06o+s78a9D77iFfRi7FI9xnbPf6Z5eR3S/eSYQFpAAF22hwbNCTKPwn+2Tfvh08OabpyeLffLMTiXe0EQsIKNQIRs0QpD2we53usViopbDHKsTlKwDZMQMnvDUBa7moaogpMEhdSJPjQBk4bkkN/JG+unxNffl02ouHxaQ0J1PIkqHc97d0lRpf6v+H8MxMVuG/ejlJhiijJMZSA8IpdcWdjFbkPTeNgRtXA+xG7XYYy5EDh7Q4oOyREaofvtKzhxoDMY88Arjon1dr9O9F/fDhDzptbTUhZ9peCN+pEKYiHRbES8NW46j3R/IljCQ+eT8HhpgdtdIr4CUZ/sQ0aqqGBe2tEm3u8etrvKnq1nO14s4VIpYQNbTwTHpMwYbszb8tKDaayhyHsRDJCJ3gCHHdw6gBI17Ly4C76QmXafnB1re60Z51K1+S/fwQLMDmtN0TJ7hZ+LIPPKeTZtHMaZuUjeqIwCz7IqjdUSMpBnPlNl0M9rGVvFeaAQQ4AsLWLXREhQ+ZcrQKlfmcIpcWSME2nS9HfsK9HeGMV7c+CG2sVSJlV1q7AkMnUcrzV1hY2WKSz/oSl/MfmikRjm7G2VHq2ljlVWayaNjhrEgYF6Y5JOYqQS1yU37ABJpwURNDSG18ivmivh/+WVDCAwFMdRYsYzH7OQ2SGkIHLppSys86/x7cxR4/FQYUOQHW9sn2lxnXvGayZ6f0dA6TgdyY0LxcR1lzlUvEt/tRkaQw4ZEwVq1XwlLIas0CHDNCJzVoNt7TNxl6A6eqT/a9Uj8v+RMddVE76kiA6jS5CiU4e3BfYuNvQRuiEMbFbhvlh5PiODShLu6iulGrgLHSGSNj3aNFf/HPmqPG9/eyYiMfT14I1Ko12hfmMVA59vMjfbPlR+9YAA9z3GBZWh+Yoaeog5BW6Hp/6Cl8lUvLiqYzjCfcje1jp8lB74ToCI/EWiBiFhHqFPUfG6D4Bm+CTvtGVYjMKc40XWvvzssNQss8/Vpqgyus9VbGAaFj+lXjkywJN7gfWrwwsbQjYzEsrZn1eEzSxpkqLodk67DKP3t5C/eIoRHzqPKeKPJTYrM3M4N5CcbBFL8GV2TFXDVTBiWV7IrLishAORFQ9NCoB/tUAtTVGOOHkQ08vPSozDXsgJzO9UkvU4y3Xua9TOSRy11Ea4Q8yIKr+WJO4lE9OffYPwLdgNk5sHNXNI7Uk47Gu+fq5O9jDAq//ukuQOQk1ArPnOLLomyfjjPj8s0YAdlWFBcc8eqEbQSJYqKONNuJNoVgC7DUzOs+2GF6czTwzOq8qNSKKRGIkThSNnSZYrE48oCX6On2AgI8Q9GOZ7bAF+UsiyXRdxNxW959U5GMKrTCbXdFwq9mWD4ARP0uvjNGOJC5xhbt5ezyctYW2jiyfynEIp/UF0T4032ScQ5IV3wFparbrcSDqaKBouzbzse825YET1vdVBRuez/J2riky+VYCvvMGT62XZ/nXqqSsV3gYcppaUsGfRJRXibkdRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Under the final NIST IR 8547, ECDSA is ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 919,
+     "file_id": null,
+     "start_char_index": 559,
+     "type": "char_location"
+    }
+   ],
+   "text": "Deprecated after 2030 Disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ", for parameters of ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 919,
+     "file_id": null,
+     "start_char_index": 559,
+     "type": "char_location"
+    }
+   ],
+   "text": "\u2265 112 bits of classical security strength",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Organizations may continue using these algorithms and parameter\nsets as they migrate to the post-quantum signatures identified in Table 3. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 300,
+     "file_id": null,
+     "start_char_index": 161,
+     "type": "char_location"
+    }
+   ],
+   "text": "Organizations may continue using these algorithms and parameter sets as they migrate to the post-quantum signatures identified in Table 3.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For federal high value\nassets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15\n[OMB2615], the continued use of these deprecated algorithms is constrained by the earlier\nmigration deadlines established under EO 14412 [EO14412].\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 559,
+     "file_id": null,
+     "start_char_index": 300,
+     "type": "char_location"
+    }
+   ],
+   "text": "For federal high value assets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15 [OMB2615], the continued use of these deprecated algorithms is constrained by the earlier migration deadlines established under EO 14412 [EO14412].",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4850,
+  "output_tokens": 561,
+  "output_tokens_details": {
+   "thinking_tokens": 295
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

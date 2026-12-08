@@ -1,0 +1,100 @@
+{
+ "id": "msg_011ChpZybRyFoSf75aSmK2DA",
+ "container": null,
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "In the final NIST IR 8547, elliptic curve DH and MQV key-establishment schemes from SP 800-56A ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST IR 8547 Transition to Post-Quantum\nOctober 2026 Cryptography Standards\n17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 530,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "require at least 112 bits of classical security strength, are deprecated after 2030, and are disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Organizations may continue using these algorithms and parameter sets as they\nmigrate to ML-KEM or other approved quantum-resistant techniques. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 673,
+     "file_id": null,
+     "start_char_index": 530,
+     "type": "char_location"
+    }
+   ],
+   "text": "Organizations may continue using these algorithms and parameter sets as they migrate to ML-KEM or other approved quantum-resistant techniques.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "However, in order to\nmitigate the risk of \u201charvest now, decrypt later\u201d attacks on network communications,\napplication-specific guidance, as described in Sec. 4.2, may require or recommend migration to\nquantum-resistant key-establishment schemes before the classical schemes are generally\ndisallowed. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 973,
+     "file_id": null,
+     "start_char_index": 673,
+     "type": "char_location"
+    }
+   ],
+   "text": "However, in order to mitigate the risk of \"harvest now, decrypt later\" attacks on network communications, application-specific guidance may require or recommend migration to quantum-resistant key-establishment schemes before the classical schemes are generally disallowed.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The documents do not specify ECDH by name in this table, so this answer relies on the listed elliptic curve DH entry.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5385,
+  "output_tokens": 641,
+  "output_tokens_details": {
+   "thinking_tokens": 339
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpZtbQ6KZ52uDFXgyiDj",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSuAgKEAgUGAI4AUIIdGhpbmtpbmcSDOsP7VGdaiRsixgJghoMKewzyc0hgLVZSRy+IjB9/E4GqXvlKYstGzTfPYeHq/Bm9hn+lYBdje3JwtV79ENDg2LvTLBpN7Zf0+MXV4Iq1QcvCeeyFIX0s+movDIVm4XBekB8MKPAQT85rlqm5FQVN1tZAg56obnaUkxUurHLeMdFQvQA9/JTpbMlvFyMmMgBqSFwAV8QniEK/mrAFIsgm3K2CkgBs04BqLJaJi17Kwb6fdiTHVldx0BFI9TlnRbaSRUCYOT8w3rTQygWlQ807DYAXQtkmjkDCN3PsPDjFGNxdb7gVoMK9cHTkRGYZJLPfSB26I44RfX+liYe5eeSnmIAcUFRVPie5A9SG/IhodFOqPfNPPq4gNYOExxV6gWAfhPePidkjC9kM5kgrFujG0hSDy43ObvQLgGMkM7CDxeOfYOqOiErLOkKxhHV6728zF3pXi3gB8RMNnWunrhk6ObjGgq7fA82aXOw9Krte+lsmpzIm1ThkcdFwlf8jHBqZH6WtRwRHFclsOJw/h4TVQ9QCjY3JLqtPn5l8yIa89tzrWME5E6hxxrBJ4/JCo9CD3tp8FZhZn1cozwvM720KlOc+vxwpBMhZfG0Rdz/U39imXZnbgmYKPtn2l6RUMqjocdj5fekggrHoOgQwHjE1+GvsNks6aqlvSC0taD3VQ+D43HVUdoApjL85L/1KuLH0O5c6aJr+/fhLQmV32zF5OJnTxkI5/t04DSs7OD9E2tqt4Ry3DWTye5za3YkUHQVxAoxusT56fptadLy2aKzfN0IHT07YuISp968Q8usdSDNo/wDYwj7R9OsG5cS9adfNEzNtPQmWazLIYfzPPj6hKlzxp7sBa8O0hfXnivSRdoKCjxiOkq9liUhtwkjoa7y29M73qCu/rJNa9FW1N4tpleDBm3tWqNE0YFq8n0f5Dydy6HrGn0cJPT4qHRard+PdOFLe8iHUo1gy7z8s9/R0sL89aaT808I7yjnQbP2NB6MYLJZNT3RHt7w+q2lQW3pD03/CxoY7aDpQaXBkGjR1MEGl6Jbi3KFmm88EOUUnoMFUzlNQpfgiIPfhCrX+WibAtqZFYgpRyvngp5uZtihbOun7AF8oOdeU9MHjZYxCjUb1fFfDTF6PN1+Sq80HW+48EOSJQn2FmiM/s0fyo4sUIXxaFjdoRNcRw37K0S93/KftzG4LiRB6i0UyX5AFmj8nUFcAJtz+Fr7zdTV8S2lxEVpFQ1mPwrZeyCdUGV/SV6lL+inT4xYHbZV72DRHM/lcsja3gIsRgfkNLjraJuPwxV5PtZL4dkhHiAcVYtPnuX2o1Uh6+j8zi2wo2OXUeRpPP7VmHcntmIEHOJF/kQdiLHkWf4bIH+E5CXLOgu/ffmnnXbMin+sHENRrjAG2tAfsTeTmBMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "FIPS 203 defines three ML-KEM parameter sets: ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM comes equipped with three parameter sets:\n\u2022 ML-KEM-512 (security category 1)\n\u2022 ML-KEM-768 (security category 3)\n\u2022 ML-KEM-1024 (security category 5)\nThese parameter sets are described and discussed in detail in Section 8. ",
+     "document_index": 4,
+     "document_title": "fips-203-ml-kem page 23",
+     "end_char_index": 1014,
+     "file_id": null,
+     "start_char_index": 786,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM-512 (security category 1), ML-KEM-768 (security category 3), and ML-KEM-1024 (security category 5)",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". These are ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "There are three parameter sets described in Sec. 8 of FIPS 203:\nML-KEM-512, ML-KEM-768, and ML-KEM-1024.\n",
+     "document_index": 0,
+     "document_title": "nist-sp-800-227-kem page 43",
+     "end_char_index": 145,
+     "file_id": null,
+     "start_char_index": 40,
+     "type": "char_location"
+    }
+   ],
+   "text": "described in Sec. 8 of FIPS 203",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". The document also states that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Concretely, ML-KEM-512 is claimed to be in security category 1, ML-KEM-768 is claimed to be\nin security category 3, and ML-KEM-1024 is claimed to be in security category 5. ",
+     "document_index": 7,
+     "document_title": "fips-203-ml-kem page 49",
+     "end_char_index": 809,
+     "file_id": null,
+     "start_char_index": 636,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM-512 is claimed to be in security category 1, ML-KEM-768 is claimed to be in security category 3, and ML-KEM-1024 is claimed to be in security category 5.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7253,
+  "output_tokens": 421,
+  "output_tokens_details": {
+   "thinking_tokens": 199
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

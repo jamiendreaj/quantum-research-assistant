@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZvUsEvg4dhDz5X2NAB",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSpAcKEAgUGAI4AUIIdGhpbmtpbmcSDFY941dCeGjvOEQlihoMt8ymPrn5b+vMcVBnIjDg9PPdZtm64h5SiXiDxI5NpYNrFerOQupWaDhtExa9xezV0lg15R/L+t0r59aFJhIqwQZyHBuZ1CzI7olwiK+rqaAF+ZDVmBUMHVtfmxN4RCTyGnSRL79imrD9BhoWpwiz+etHGTXmWS3WN5+L14PrbAYn1NdnTCWQaMUEKhYlGiJmYm6+QCoCkyYl82VrdJHAJ05nrVYOQqvXVmN4zxaz/YuXdoKwy8/f5KhNaoZIkVvZg9QcG7/UqEmHRWrF+mK4RDzmGwHpssgp+dMpUxxQORBok/+KQdmi7DThM/1kBIvK2U9q+MR6zkhBbOHSU/FjOIEvXQTtxHfsaVJ8zfa7VGq9bxm0T84tV0Kum+u94sSb8KVajejwcHyKLBOdBZSX75lZD2mUK+vwdAf2ncKS/d2q37q7o34p1wQTDI8RcBQ+wiA+5Ei9u6ZUQbM+cbGlqsP4xLq2uI5W0GTqq09mw/nzF95L5s0MczSexxfNu7V81AGsadE33rIqvA8zXAD4WmQQvmMTgg1sUq7nn+hXcYvMrYdGy0e4ljDFyP2vGx9X2jdOyhfheQNyz0nVcw64zZvv94ii/736kBcbUd+VDDb2JBB+qLp2m/HuM7sD9XCWgMfycnhbVNUMOTpEPPuEavdhJGreRYLxmFza2VVpSBpSZ1UOm/6fOCArRjPuqsCTp6jXP+Q/+anBSk7NwlYOA3Rxsa+6KNmkLD/YCF5cA18egqWL6cV65Ry2NqVcVqnKfEz25dkgrcPTFLDiTGVsT7RC6EEcFlArJcOIL/PsRQZFla4bH1W7pZeyU4sljiOfz80yMZrtV3kvT088dxMmor1ixDyMZC59A9LsMN2hX3CFpxHDWAUkjCvl6VzBo6xhlYScBui+HjNpu6O2HFLMbXcAj1TOmfhBKZ3ymZIog3e33eDiMhTpF2ZRa86FXyBYccq19Z9KkGzZRDVCIGubPGxxJz/q1xqoR+w0pRCjt6Am5MYVnVVu/+T29Unci3pssbwADzWRxKdPUu9mIHxJ2XkKkGhM8eWFk8dy9Pdv1Wfhi7M/7k2owARcA8hI85N/3tha4CoN7ZBgJbcNOLIrWsYcRgEosdBqo6EG/pjfhu1P32oDWGjOG1LvRAz1qPymsGrziHlJzq9ji0kzpOE1agETKKji9LPj/QmjeoLT2zU+QhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "In NIST CSWP 39, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In [32], cryptographic agility for the financial sector is defined as:\n\u2026a measure of an organization\u2019s ability to adapt cryptographic solutions\nor algorithms (including their parameters and keys) quickly and\nefficiently in response to developments in cryptanalysis, emerging\nthreats, technological advances, and/or vulnerabilities...a design\nprinciple for implementing, updating, replacing, running, and adapting\ncryptography and related business processes and policies with no\nsignificant architectural changes, minimal disruption to business\noperations, and short transition time.\n",
+     "document_index": 0,
+     "document_title": "nist-cswp-39-crypto-agility page 47",
+     "end_char_index": 1176,
+     "file_id": null,
+     "start_char_index": 593,
+     "type": "char_location"
+    }
+   ],
+   "text": "cryptographic agility for the financial sector is defined as: \"\u2026a measure of an organization's ability to adapt cryptographic solutions or algorithms (including their parameters and keys) quickly and efficiently in response to developments in cryptanalysis, emerging threats, technological advances, and/or vulnerabilities...",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": "\" The definition also describes it as ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In [32], cryptographic agility for the financial sector is defined as:\n\u2026a measure of an organization\u2019s ability to adapt cryptographic solutions\nor algorithms (including their parameters and keys) quickly and\nefficiently in response to developments in cryptanalysis, emerging\nthreats, technological advances, and/or vulnerabilities...a design\nprinciple for implementing, updating, replacing, running, and adapting\ncryptography and related business processes and policies with no\nsignificant architectural changes, minimal disruption to business\noperations, and short transition time.\n",
+     "document_index": 0,
+     "document_title": "nist-cswp-39-crypto-agility page 47",
+     "end_char_index": 1176,
+     "file_id": null,
+     "start_char_index": 593,
+     "type": "char_location"
+    }
+   ],
+   "text": "a design principle for implementing, updating, replacing, running, and adapting cryptography and related business processes and policies with no significant architectural changes, minimal disruption to business operations, and short transition time.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5610,
+  "output_tokens": 320,
+  "output_tokens_details": {
+   "thinking_tokens": 98
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

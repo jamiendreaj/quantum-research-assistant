@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZyzFuaD7U3y21YZJEk",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS7QYKEAgUGAI4AUIIdGhpbmtpbmcSDNGCDa95N+gkX4KPqxoMS6XGMIcmGEMrTPbnIjCTiDSWLRoKA3nI7/Flooj4SwWlKjHqoJRHRAvZ0MfdmBI2K7O3HudAkBGW4BnMZtEqigYrpuP5ChNyMJlzyMvRDKgMqangb3G4ufTSbwJvCGdvtBvOBsxo/dxcwMXwTf5QFDwGlLNUJRYFbKEbxXXv0wzB7gDEyxa1EAUhuP54bweQ24FTzhro0q/biCc6I7V0TYGTuhDBfkxGoOEqcrP18BCcwrh66aQ+hX0TeIjGGTcFU9jiqpDToRiYZPArQCE4EC6VGfLFJYnWZnc76Miu33vjlu1L52aC4TFShGHguGugl4DI1FTLiFb1vdgh5q0H0AyBmW8JUM30RUsFTuHTV2K+MPzbGJC6hbOLqFPHLwAIr2du+leRLGgpp0Kku7CZrY/VRY+qkj7VDBrQfRNEIyHBgK9iZLTjE2vDR7DrdpJtQIQe06YJBm2SuxnhgyN0+VqYK74nY3tJ6cshjfB10g0eyPl5hOYW5HY7QEv1EKzfu3wIKuzNb6rLLF0DnXpCOWcC6zPYDuZsO+w0fgS/LXc6UUsB5lZDkBA2vwUMVex8rJFJGfZaqkzDP7qqXDrYqIQWyaY94K/VgiyUg18tvHmOCuoRusKbChfOqPPdiDddYRBYV6WTZxKhVXzC/kv7cOPzq7VhXrGMEMdtnVVQPxbsiLlqQGGmqYc0kNqEhutGW2q7P0ihEtPRunN5VNfSRPg4D/K1P/YeKKUaurSo4AniekIIQWNSYQl498GLKYBlQCNxzlhcY5AyH/myUmkg1Af2W3iRLI9gs59quW0kTuWEmQVij38LQGuWq3yKv13RawO8NQ89NzHL2evSHNKmqD46h5auFmLux8vEMFQt76CGmszBKGcU/rwrZjiPVuzUQBZgzZf+tF/bOjCPTvmvT8MAoAOErFtlxBQsCOCT/PYMADELgjBjL66htsmNqIAeirW4T6mtyms1VRifUoxNiutGobbLebQIQ4bSuqch0fXkX1cCV0f4PPdXcIiM7gp19odWQN4GeSb2aN5dO6MlxHPb8onU3rezD8zwJIK5OfnslBOhikKl8bt2RfKE463s5YPWYCCk4iopHe7d0xXNNzwoAb12plHUhwQTGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The most sensitive federal systems must adopt post-quantum digital signatures by December 31, 2031. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "nder this\nguidance, federal agencies must transition high value assets and high impact systems (i.e.,\nsystems for which at least one FIPS 199 security objective is assigned a potential impact value\nof \u201chigh\u201d) on an accelerated schedule. These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 381,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Under this guidance, federal agencies must transition high value assets and high impact systems (i.e., systems for which at least one FIPS 199 security objective is assigned a potential impact value of \"high\") on an accelerated schedule. These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 371,
+     "file_id": null,
+     "start_char_index": 13,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 and OMB Memorandum M-26-15 direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5458,
+  "output_tokens": 398,
+  "output_tokens_details": {
+   "thinking_tokens": 86
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZvGBFeC1mz4hQ3fz9d",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSjAYKEAgUGAI4AUIIdGhpbmtpbmcSDES8X07MDf/YGcARCRoMfFJWKiVqqHyjwG/qIjDIrt5xDnmeTZfv0cHw8lYkLGeW5BY14vnMOx/ILUl07CU9ngDNlFl7Vshbb8Xk5uEqqQVadoW8RcMJcIM7thUk66PBrn6p0/Pu+TP52pkXGOAIMdYzm3bRszOyUenBYLFxk3UXokNJKh0xhCj+Cz8VfjXBLqGRl+rnYZL2bt+aZXhaWHqV19805woaP8KzJFw8N3Z9i1jOo72TWpfIQ9lx9/pZs2u8sfK/A3grBQQNMWf6duf3c2K653Ea+6M7qojk5hp9lGcFIFtVzhB9VRqiDYJ95iVdQYmfhbXVYtvxVBCIIvm2ZR81qy54d0D6zLB+6Z6MVnRWLEM5Y1AdiaxxfQnwLmz/eDtgPz3s21YJkabz5Y3n5EXIW2v6xtbCk1VD0ZAqaZwjQTAW/NVbkkc3/XYt6HwavMBBKCtQPpewmDPypi7n09mUPeMZsjZc1j6B4bHMkJQVkU1TMi+m+P96pBplBwhGuOobLk6NhVzglf5hrQkL3RUmAA00dSQ8ofDSDNhVvENBxTRIlMsqXOkPoIfWIZwNOqeGVVMPIbBL1edamHqjqf4I3aDhmoCiHuGekOC83YkxMMv5KBJic6xxlwHYiXAuJxaOsbBrcLD2teELP6Hci/oeZ8j5+bNTlR4LRzQvtmlY6Ns4CNxAKnfE69PfQe3+bpEUv1XbkOpespkmrXOR7P9ogwIZ1QGLTu7o56XHnfqb2Le+ocIRjHtOsdHVcC40YTCkDKZ0vgr+6I0tYpGtto57sl3kORe49hrtTKd7fwT04dHm07UDKRLaGtkTl70PscQZsf8TFtBxoBvcOnwZ2X0sCeCvmshjUzl/uhPtniL9iyvZREVtGG3iRYjw3SlRH7giv7NZspry5Lm6qg3t7HD9hR2vTl/yb+PDqOvMoGymPB7MpXvVkYuOgQxbl5Q73I7uTI/sgT3tgdCZkumc8sguLYB7Egzj4SYwBkL2yrlPzqPxgoQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "CISA, NSA, and NIST urge organizations ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "CISA, NSA, and NIST urge\norganizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk\nassessments and analysis, and engaging vendors. ",
+     "document_index": 7,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 518,
+     "file_id": null,
+     "start_char_index": 330,
+     "type": "char_location"
+    }
+   ],
+   "text": "to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " They also note that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "A successful post-quantum cryptography migration will take time to plan and conduct. ",
+     "document_index": 7,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 330,
+     "file_id": null,
+     "start_char_index": 245,
+     "type": "char_location"
+    }
+   ],
+   "text": "a successful post-quantum cryptography migration will take time to plan and conduct.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5440,
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "thinking_tokens": 53
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

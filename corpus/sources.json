@@ -1,0 +1,11 @@
+{
+  "nist-ir-8547-final-2026": {"title": "NIST IR 8547, Transition to Post-Quantum Cryptography Standards (final, October 2026)", "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"},
+  "nist-ir-8547-draft-2024": {"title": "NIST IR 8547 initial public draft (November 2024)", "url": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf"},
+  "fips-203-ml-kem": {"title": "FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM)", "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf"},
+  "fips-204-ml-dsa": {"title": "FIPS 204, Module-Lattice-Based Digital Signature Standard (ML-DSA)", "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf"},
+  "fips-205-slh-dsa": {"title": "FIPS 205, Stateless Hash-Based Digital Signature Standard (SLH-DSA)", "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf"},
+  "nist-ir-8413-round3": {"title": "NIST IR 8413-upd1, Status Report on the Third Round of the NIST PQC Standardization Process", "url": "https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8413-upd1.pdf"},
+  "nist-sp-800-227-kem": {"title": "NIST SP 800-227, Recommendations for Key-Encapsulation Mechanisms", "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-227.pdf"},
+  "nist-cswp-39-crypto-agility": {"title": "NIST CSWP 39, Considerations for Achieving Cryptographic Agility", "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.39.pdf"},
+  "cisa-quantum-readiness-2023": {"title": "CISA, NSA and NIST, Quantum-Readiness: Migration to Post-Quantum Cryptography (August 2023)", "url": "https://www.cisa.gov/sites/default/files/2023-08/Quantum%20Readiness_Final_CLEAR_508c%20%283%29.pdf"}
+}

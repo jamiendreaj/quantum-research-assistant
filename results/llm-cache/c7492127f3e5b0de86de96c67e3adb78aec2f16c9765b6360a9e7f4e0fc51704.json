@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZyNutx6ajScPWLyoqE",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSnQkKEAgUGAI4AUIIdGhpbmtpbmcSDBP2bcThmP1ipqP0KhoMCcMRfuXUTPVPxL+TIjD0z3XXFYKyVGJUwWSSHi5LKIi+B330Ro0qM723OHCaiMDfT1VgBc9dqhZpPXtJY2gqugiHU02tiomg/yjVxv+472N1Q9yDSKoevnUZTuCVXSude29TVhwN+AeMNW3ookwvkCbrPD0BHXDJZzgO7sSCZZ8SCkHnaV6NVHCeiir50AskfJbj9sUZ0KKBPwW0jZRdgU+5NWsSCft8etV/oNtB2rOXUofDRjGZUAUXSMKZ3BXMrQpQnvc4wB3468/qfFOHyTZW9gqxBRsjDwE6OhxVd+uDnv/HtGXDXBLnUf8eDqI0cQx3pjoXTEHdNqJ2OoEkWUYLgl3HKz1FYK5+0/9Fb61DfANmppNFjjrgSxKHpzqS9phxjvCQDNhTOgzz8ybluBR8ZFCO/6p4NOAMtmL2/G+5DzQwKwfP8MvkgymBxdnMDPPpZRs6KLgZUSIvt1yVzdpRB1j1NpHHFmq6Ajw0NH/RfOeZTkIaNBiCzB2I0FiCb4o2VMK7sqUZ1cAG3bCUXKopAiwvBFUR9dH9VDTpFuiENUv46zBLIIMqEqnUC3hEKNXdl6b5varVy2z5kjer3z+mHpKLDL4V+3/1L7bN0IdcklFBnJvCgMg+4E/c1NyLQk9a83gpH8tRUIubpuvKD3ifFfSJrNegfVjQWrygOE8RFkTdHSwGmtLVBk+Uw4p+XklIQgakJ5ziIyHImF1TU0yUYsn5BvmwmsoSKgcAQsHm0PkIBFkB0mzPi6Z94JU55shxfx9qsFC29D1u91D6dM3vNjt2qQB1HeNb67uenhcSfWoYwYKYv12wbuWQ3YB5C1SkOjiVVu9vl8cbEhqBxo9lxn3XofVVYLZrg3+mQRHxxr9nG5rGw6qWk/JYxWNEuZMe/n794nsZl7jJmd3Rom+HdsuGTLBH9QLnqIPhbeaOs/3IQSKoQxyxQajcev+X+x4tebpGATNkG/rXRd3dpfxhNsBMiGtBdMf2Ax/ry2kQRgq0zmq2M1sMb463mxAOUAu5YA5hPcVznAziLrIfYtzx4A2BehHtUKA/KIx1Rov8GjqJcum8P4/JpgANF5V+rvqyuqLeyiaPPYmHXx7SyFN3ihg7Env4senpgc2GSxSnHUP0ePMKd7mnkFlSNAWBRRjM3gZq/CU5FxJWuexV42PFEkC1rc9/r7NJLRemHvPF4l145hK41R4YZMC4LMaZRp/Aa7ApRlBjEsYqPgKpoku/OMDrlWuaNUfWo6a01n1Xp//UNFoaOYHrRcURa8+rESMXA2pMWgI5r8Vn9jzgTPLuiFBCDupGFlI5IesHt+CXBk043ikEXCaLepHDpO/ECs1gNeFU45RSqke6eQKdzbqRwdaPND8dYot8GNfNIejaGhYdtupCqe3Z45Wb183+qebDXAeHtKXk3nT7fjz4y6IxpMTFJzS41I1UIAPlRQR9lm4Kr0mO0HVzWZQBvQMih9dp0dEfsbmZ7urM10JF1YC8QSPcOnuh8NS36shwNsEXNtnGdegyIQYUhhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Under the final NIST IR 8547, ECDSA is deprecated after 2030 and disallowed after 2035. The final table lists ECDSA parameters of ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 919,
+     "file_id": null,
+     "start_char_index": 559,
+     "type": "char_location"
+    }
+   ],
+   "text": "\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". More generally, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST will instead deprecate all quantumvulnerable digital signature algorithms after 2030 and disallow their use under NIST standards\nand guidelines after 2035. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 161,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST will instead deprecate all quantumvulnerable digital signature algorithms after 2030 and disallow their use under NIST standards and guidelines after 2035.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5099,
+  "output_tokens": 394,
+  "output_tokens_details": {
+   "thinking_tokens": 210
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

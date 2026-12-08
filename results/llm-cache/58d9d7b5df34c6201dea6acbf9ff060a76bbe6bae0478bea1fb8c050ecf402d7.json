@@ -1,0 +1,80 @@
+{
+ "id": "msg_011ChpZtoAmWugkMwugUZdHg",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSwAcKEAgUGAI4AUIIdGhpbmtpbmcSDCFtBDQIv5Ysut5AGRoMldkxfd8Bf9/8bg9hIjCUNhpGbEUK948XVx+jGG5zuX9Ayd9oskLDZLUzzvA04TwjD5ODWPGUmn0FvDp8HcIq3QY5KS55jIGX/LyKROIzVVNEA/ur/+EbWpFbGBRHFHEaCiIluOatTFqsdv0WsGXqvXOSUanZ7h17saJZEV6ZV0sm0MvlhXId7jerpbvmHC7OH6KOVIYQ9yUAt5VfVdHvIoHy8YUj6h9aBxBaZoaK2/KozrjLqVWScR/nHpZQmCAL+OJu1y/5h7H1gGZCroQ5cZnpCG3ZM9Vx4AXOobfNef0uW73Qikj5I0bx9ifLz/EEPCZLdFQ1lkKPKs9M1TU2M3/87p+kxMS4tKeijiW69O5b0J38Bs7M89nWAYieni3GUlVOQxYBqqMeLyp5odzYIrFSHFmxtJFHqe4H4zA2MhWihxSw9nhM7pMkVzBxWB/R6q61rHUJlngZjoCyvgfPrWD6lEYWMMjlrlw3qxFelygFJtPf9GKq6tcaVK0Cx/iBHBybtONeyvzXEH2k0oaLEwNoImiCrhWU9BlAbA0QfF/iy4WOcKiMqRvRV8fZKzO27BDyYlj5XNmDpApRMvH+DYZtFyEfIj1o9nwUTgZuLxMc0+OPH33RmKvmUefvyIto1pqvtXjVcoGbZuM1WiqXR3pe/NQiQXvuZyqYVt8AMwVcI22IO62dcSbFj84fbnxhoGl+l4wNt5dtB6+SDVPBU/Gv3P6W+nHwY8OtQ8musy/lyZo5VZ2a0fqzwtjqSAwPZ6ofpuNdxqPgp7TAj4DL6M7fZIKEzw95nrA8kSHfYfDybPCMtNcn7d21bcISSfAK8/uYi70t8T3aIDnnf8quxG67l7ntorb/XpIIUq/xtMiDdpwbBvffdCugOZg1iWD2B8XzkAUL0wB+goFmggerbx+t2A/mB8gPNXOktBYsuPNenBGZrWSd6zk8oGDk9JKf5Fx6bP5Er56Oyy2yF/JMwVJgwIXO9WzyWHmejIfr7F3iuGB+0a48DBoXhRxa6rNqg6ysAa3ixeRDQKHtMuTBaL+Tlwa9FEWZRMeIMlugha6rRqeHI7rPlkr08l3Ch5w16ln2uKlJ1GaqHCt7KikuwYWax6WQuMIc0cVegqC4kXsOfyvORGJvabEywohNAyMAgTnK6C9p1QkpwMyYLCL/lYbkWTbu2n7QcxNHBKjJhORffXMAwdfI+fwfVA4runb+aMWXn62JwKJCN47rrggYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "ML-KEM-768 is security category 3. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM comes equipped with three parameter sets:\n\u2022 ML-KEM-512 (security category 1)\n\u2022 ML-KEM-768 (security category 3)\n\u2022 ML-KEM-1024 (security category 5)\nThese parameter sets are described and discussed in detail in Section 8. ",
+     "document_index": 3,
+     "document_title": "fips-203-ml-kem page 23",
+     "end_char_index": 1014,
+     "file_id": null,
+     "start_char_index": 786,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM comes equipped with three parameter sets: ML-KEM-512 (security category 1), ML-KEM-768 (security category 3), ML-KEM-1024 (security category 5)",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". Its classical security strength is ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Post-quantum key-establishment schemes\nKey-Establishment Scheme Parameter Sets Classical Security Strength Security Category\nML-KEM\n[FIPS203]\nML-KEM-512 128 bits 1\nML-KEM-768 192 bits 3\nML-KEM-1024 256 bits 5\nAt this time, ML-KEM is the only approved post-quantum key-establishment scheme based on\npublic-key cryptography. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 730,
+     "file_id": null,
+     "start_char_index": 407,
+     "type": "char_location"
+    }
+   ],
+   "text": "192 bits",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6142,
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "thinking_tokens": 136
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

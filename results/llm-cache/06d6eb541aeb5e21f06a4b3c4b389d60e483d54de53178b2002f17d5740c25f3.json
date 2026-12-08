@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZubbHA869D4fGfHKXf",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS/QUKEAgUGAI4AUIIdGhpbmtpbmcSDHfMZgHUPvgQv9g8EBoM0V1unIjCq/yErOblIjAAF/1vY/rTIy7zhZJt8y30UIaI/QL2n6PSJ9FKnBe2CYlSvIWLvNHr1OZktdqS0TEqmgXK1UFyKKah2B8RcpbjGs9w8IPBFMVBBAPm4l3aPdEaGFfX94iXwHIt0XuaMBiHse2tlqm6GOPHhTcRon38G16AfQbwizvzbjrb3BAFqryfmi9d2Fqhety8a0Hf6uBhYypDhfGzzzFSZf8fUhAV61cfl5YW7x1HponO6vXPDoOxdbM9Rzz5U7LFE3lL/4YuZmJ/DfFzp4TqjDiAmjGMZaPmWst4rjt7cWgvTay2A+l2l2mKUeLL1O1QzUihRagJU3Y7bPNpJjdU0vF26xCOnkwmcAsoL5dxrwzbTvWrsFewToPqk2VFe+rMrMIPsIrsh8Ne+gfobGRLl6ZC+Yo08hV+9YHd8XHnMUcgwik3QkWQHL9/P4T25kpSEaiRMrJ+cEkNCm1/5/U6Jbyj3hw7yYCiasbGtAxddqhrUFrvsV0YeQQketAYA6lKIYet/5KBQLQpSqzQtOQqEpgHsbl1DlfSa8mykymTkiqJKcdygFxKbbZ5m8Vikx2SYx6HGpGiYGfZ/H6WX3mx8/aJhkGsJfr7/nqCK54PwvCXgDbP0d+yYsDNba1X5Bn9+67GAto1XZvYlTu3M2G4X8etFhRukm1Nts0rNtBWOYj+wPGK+OE1FFbDwUT4eTjY4+mr1bm6wUs5YZLVpkwnJxN+jzn6B0GvlwkTUrMWuwoW/z4AszT/GmGbjRUBqPDzM6JySdbFCCxVuRE5M1B4w0eUs4Yvv6Cpup50SLH3AmEuvJ9If5CwWVFc0LJjzqBYxWzWkowG34Lu0aIyI5LcP0dhA3iOTYBND+PS/Jx5I4+YKnn/VTeKsXqlbnKvc4PIXIUz1V0d/beZHIi4bG/SHHKS0ZEMTdWspbdPBwxR0zzCOgIAPmrOi35EZEOcf2HBU9UYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST selected CRYSTALS-KYBER as the public-key encryption and key-establishment algorithm to be standardized. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The public-key encryption and key-establishment\nalgorithm that will be standardized is CRYSTALS\u2013KYBER . ",
+     "document_index": 1,
+     "document_title": "nist-ir-8413-round3 page 4",
+     "end_char_index": 1118,
+     "file_id": null,
+     "start_char_index": 1014,
+     "type": "char_location"
+    }
+   ],
+   "text": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "4.1 KEM Selected for Standardization\nNIST has selected one KEM for standardization at this time. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8413-round3 page 36",
+     "end_char_index": 861,
+     "file_id": null,
+     "start_char_index": 764,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST has selected one KEM for standardization at this time.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5288,
+  "output_tokens": 193,
+  "output_tokens_details": {
+   "thinking_tokens": 57
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

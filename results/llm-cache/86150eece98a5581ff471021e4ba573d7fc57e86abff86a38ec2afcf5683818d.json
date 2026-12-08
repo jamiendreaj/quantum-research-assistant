@@ -1,0 +1,70 @@
+{
+ "id": "msg_011Chpa2UijR9R6c8Xw8DsWP",
+ "container": null,
+ "content": [
+  {
+   "citations": [
+    {
+     "cited_text": "NIST is working to publish the first set\nof post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial,\ncryptanalytically-relevant quantum computer (CRQC) capabilities. ",
+     "document_index": 0,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 1063,
+     "file_id": null,
+     "start_char_index": 834,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST is working to publish the first set of post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial, cryptanalytically-relevant quantum computer (CRQC) capabilities.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The factsheet, dated ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "3\nCommercial Routing Assistance\nQUANTUM-READINESS: MIGRATION TO POST-QUANTUM CRYPTOGRAPHY\ncisa.gov\ncentral @cisa.dhs.gov\n@CISA.gov @CISACyber\n@cisa.gov As of August 17, 2023\nTLP:CLEAR\nTLP:CLEAR\nSUPPLY CHAIN QUANTUM-READINESS\nOrganizations should develop an understanding of their reliance/dependencies on quantum-vulnerable cryptography in\nsystems and assets, as well as how the vendors in their supply chain will be migrating to PQC. ",
+     "document_index": 1,
+     "document_title": "cisa-quantum-readiness-2023 page 3",
+     "end_char_index": 435,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "As of August 17, 2023",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ", therefore expected the first standards in 2024.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5538,
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

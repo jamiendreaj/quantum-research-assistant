@@ -1,0 +1,115 @@
+{
+ "id": "msg_011ChpZt7rdpb7kTc6Ta84YF",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSiQsKEAgUGAI4AUIIdGhpbmtpbmcSDGB4ADLw3ElKIrfq6hoMtNz6x73pDFyisbbpIjBm0fv0YBShc4drCiySekB26bwlsQewBCp4jm0VwbJBM9OU+dkjvgj/5fy8K6vQ8GEqpgpXUabDYgseynZw7FM3fPj+7+aj2iNCwkurlCgmQmr+TsMspSu2RztjHsCkNxmQy2hteszJD4CFA5wJgTHP69m+3MqRswIbhF63hDMhRHcz3CFQQf14E6pXwgF7Ltm2QqFoo2RHQI+cClkYDKquf9UzgE8JYFgjpkn9Ut0fDZ/1S+jIb9u1+P8TdtV2LWNygLG6QvPHRfbtLgUT168NvFvJWDGFE2IoI5W7vapR9AhzXPLDxCjdNacQekZAfFOG2KjsZSliwNgB02h60Ma0vR86DSqPdVD6xrI0bD3FLHQc1BG5n6n2g9Xw1D3UGs2D59SZ1amt/KSYwqJulYOA4oLEd7WZUoMOL+vVqVv3iEeEUY4jHcLlfbgH0lKlXnmNYn1wEcwdA0TU+J+dGuoPH9rftSHvuBApBQmaYySCjuzlAEOjPEAkgnjKTcHGkLJDJ2S1hSIovKEXcycUod03BxRC1NwLc+fXFDkb7ep1IVKPNfeOj0IUu3BboEMpa8nn/ifEPX6w8E1e046U06ZxzpAKIjirUEuhzQrk5q/Rud/bCWQ237rWgi0bbZou697a6pB576G98x/JXYCQ/akLsSgCBNxl+cGPGBRJf8TFIzbuUbyRALx/Vyx+oLy+Aqt/HcGrNRFbBgr0PuDTQwybZwzyK9XDh/Ju5001KnPL40b1uKfbmTUUACqbefuv0yPu0a7d9gVl9jmHgbJudRWOVN9o4ugGntBdcM/QkUzXJvUiLLgr5rkYgkIf8ahjxlwppjEUgLYPXFR6p8K9C8s7RHmi94IxAFWmTiHocjASdIE04qvWp7H2rKsZnmurvrSKSXKqoKfx6VID9aYoO6QBzM7ajKYzrriZ2ehEyKPxUUNZaH/hKeC16bymrNpILHZFHdfBu6xfJjviNHPc3U+Bo6RNVryH/mmK8p56EPOf2NvCksEqUbLavrzzc1GPGAJ9jxIf+Z0mFzZbsVCCLXtxfUhuG7G0st7TGJpxDDL9T2Vopma+ZrMYLOFsFN6jjEi/vUfGpev1Ubf6O4K8pNffVJfNLM6GZhODgpSNLNvDS1SmqYyfau7aXLKnwIUIkWnCpa79051eINVTuSwyaFxWxoO6No4ECaqCEwS4HcAqSqenyvFAU1QVxkYndsNngYsrsyi+bphRuuY7g0WeTYZJhsqg5246yLRSdoNnsnwNG29YBpRmHYUCnKBeulbQJXh+ssb0+ciw0jzLGmYGz/o7eXjVBqufCBww2fG96X4mgNQvSrcUd3j+GO5LJWQC+WoTAMFVIpBnxO7o9Mp7i4dNv8kJoyZ7cvfEAYYMe1HJ/v4bLQpVIyTKlL6lB23TqkLLFTuf97qT8JdfYTQzQ/l/7m2bsepSbJUukDnpAClwVZA6dWX6ZSDQKnevrH6umHqnnTdaLoPKuJ5em1f0k+iROBA60OZ3mEFd2YwT0vALMkatJE9LcRUrfA0kkGdISzd9OAwsZcjXZ1sCeM73mJLEoWi+yFeV9WDgO5ctuc8dkUXH//rqqn+0nseHl3eg9L0+RAcXOSkWNS3sf5MPSO2ASosp8rgKKh+L0tYEz36MLUNWCWaUJRo6Hj01QIdBz4og5G4ToMy7lJCVKvlKYQPK7p3QB1jI4SPOhndKLeQbFvgVVImSyVx64Zq1l6J5QeV4advJqwc+HULqt7XvbWm5sIF4COPOzYof2ALm6PztNR8ovoFFyeRkkGt1J5Tp02lrbUgqTTb2Q6raH6n4kom8BMkx61nU64ALGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST selected HQC as an alternative to ML-KEM. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "As an\nalternative to ML-KEM, the algorithm HQC was selected for standardization. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 1053,
+     "file_id": null,
+     "start_char_index": 972,
+     "type": "char_location"
+    }
+   ],
+   "text": "As an alternative to ML-KEM, the algorithm HQC was selected for standardization.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "After publication,\nHQC will also be an approved post-quantum key-establishment scheme. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 1140,
+     "file_id": null,
+     "start_char_index": 1053,
+     "type": "char_location"
+    }
+   ],
+   "text": "After publication, HQC will also be an approved post-quantum key-establishment scheme.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " HQC was one of the four alternate KEM candidates that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In addition, four of the alternate\nKEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic\nMcEliece,",
+     "document_index": 6,
+     "document_title": "nist-ir-8413-round3 page 11",
+     "end_char_index": 1195,
+     "file_id": null,
+     "start_char_index": 1066,
+     "type": "char_location"
+    }
+   ],
+   "text": "will advance to a fourth round of evaluation: BIKE, Classic McEliece,",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " along with HQC and SIKE, per ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In addition, four of the alternate\nKEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic\nMcEliece, HQC, and SIKE. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8413-round3 page 11",
+     "end_char_index": 216,
+     "file_id": null,
+     "start_char_index": 71,
+     "type": "char_location"
+    }
+   ],
+   "text": "HQC, and SIKE.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5209,
+  "output_tokens": 498,
+  "output_tokens_details": {
+   "thinking_tokens": 275
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

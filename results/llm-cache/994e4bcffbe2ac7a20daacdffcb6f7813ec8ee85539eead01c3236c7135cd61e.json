@@ -1,0 +1,75 @@
+{
+ "id": "msg_011Chpa25Yi47vEuSEESCQwS",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS9wYKEAgUGAI4AUIIdGhpbmtpbmcSDL+z+jN4uSGKYEJ5ohoMffcC6gEJNPjt6yZzIjDfpaXy8s72BA4ZZkhhgP9eDsRmqWoXhzI5aKuEQ9BmlAJ2ZpwV1+veocEDJByceG8qlAaX8FYTznsGXdwlNu+a4G1rYH5rxBo9vKlheHaYEakJRsCJoQ4KEWH52iBgJ/MHHx09rVsBNcGHrk+VDPJcfP/4SL4rSStDnv4EvK5rd/c9RqdCHALmCzwuHv1KAI5zH4uiw0SHtZckxE0srXISdbHzEYajkY8AVMOB6Tvg+SQKIalbarEisH4OcSMJx66CFlRR56aXW11iFFH4I7Z1UxsH04IWYoAQO9VHHdtINpfNYr0YQAkfhzFGiMFlB/20Tiwa79uXZ/cEWO9Odf8+3JdRoLzuiDAo7tm7l4WSK/nxfcUdofBiKWznEEAnyJtV1LXKCpkMb18ZFhviSbTKR1Tn+KWKL7TZn+IYF7Gok39I7jRNcioMbaqPb+Qc9cOXndBzZrFsZ2mbc/0/7kiLnqxsFidiCNsrh/BoryeHVe25/JfF8jnOpy3/Ee4PWfCiMNgrFJUwo0ThxeEE8DsuPsOdt3ju/mBiFPAtDPNqoiYGbxadGPaSHCLZNz4hGKpg1qiTxRaZZbVGL/WgAs78rdnjsykGgJjwMO/dwIkX6d9tbQCIcEjJO8F9lV8Kn4nWf/FPrAYabaiKZxcJn1FCzP3Ndxk0wBXTeOb61BDg0fojgfYfnNbUSoOkh4t3zqgAuDrPurredlkM8JIjGIdPzW3xIjIxwCWwK7IHQ6AO+Ydb2OIFF4U2JhiyG2ue5do9jI3puIpVxLDt/K2OZ6//8VZWrDeObLYkEb9n5S6/avZv4Yq2r9quh4AFds416OmSHUgsOY56IBCMSXC4CXNGYxu6xQ6ZZNOii4bj6pYzBtZydyzDuS0Xebw4C3j4GfWDLxJuvZy7CMISn7MDHP9hKYpCUmPcneqYHi61iXJnoDmrojRFFOGHqp/qfayYekSNpMv5z2Czkg6TLs7nmHEqxbPc5KNLbi6QhfZEaPT5+Ot5h35uSKw8ABYAwOnm75gJ7HBwh5K2Q8PE2yjDBbVzACUt2VbQCd8cGh2YWR6i79JcGBM0xK6Kt+3ZKIOl/sLRV9522TAOhNRdWP0kfRfBxBbcuTyFXxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Four alternate KEM candidates advanced to the fourth round: ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In addition, four of the alternate\nKEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic\nMcEliece, HQC, and SIKE. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8413-round3 page 11",
+     "end_char_index": 216,
+     "file_id": null,
+     "start_char_index": 71,
+     "type": "char_location"
+    }
+   ],
+   "text": "BIKE, Classic McEliece, HQC, and SIKE",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These candidates will be considered for future standardization\nat the conclusion of the fourth round.\n",
+     "document_index": 2,
+     "document_title": "nist-ir-8413-round3 page 11",
+     "end_char_index": 318,
+     "file_id": null,
+     "start_char_index": 216,
+     "type": "char_location"
+    }
+   ],
+   "text": "These candidates will be considered for future standardization at the conclusion of the fourth round.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5318,
+  "output_tokens": 215,
+  "output_tokens_details": {
+   "thinking_tokens": 105
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

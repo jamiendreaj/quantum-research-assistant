@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZsc9DXbks1LApJKns5",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSqggKEAgUGAI4AUIIdGhpbmtpbmcSDGIZjAzOgLGJ1M3yMxoMJh+ZL9/s7leTQTXLIjDTYOxBlW9ZjA0foUHZ/DPSE7z2uNoZ9eH37CQ3n/VpnRjjpA6/ISJ+SQqclP2GcOIqxwfW+yOsJwBcVgiPovgIV2UFkCdvbsc3k22G50epgRZf3NMb1zQeKdzlK6iMsWRWHq21DYPFp0b5iUUuzxOCCkZtGQXQxz8XIWgiqWny8mh4vbH/hEak1iqVa0Ut6D8QcvJ93GSWV7TRQ2T4VZ5JwR6Ivghs2tJQATlcXtLwvfZ5xX9Qb/IEO2bc0rrkTIq6VONBqzNamxZ5AUF6T9HSoi+Ve2L6b/drxWs9nDslQLoCOUzxGU1egiYv98spvNvfyTgMzpw+yfZbMLzIDBchRBcwqLgKGTFQkKpdppaARglAUctKBmSyYm8aAxmILSI9eDYsfV+NBP5tmvknTsook+27eE/bDA0OsNVPDovCL9zo0rAMD13h5y5NWnEXSHW91K3C10QAVO3l+cNt184rCbpzOwQWqP5KXhelezW7fFRr+X8UQ4tR7gxxziR48ShF8qvveDBrHsHbYr/4RadQyi2NgoQzRi6O/itsP2iJelDH5csGPWzpr0AdIQnWZmt+gnRfkJAQugq0jh7OgNMtZgKG8PZi45RpfJTDmZcDin/ri5/XvgVZi61/IYhc8kDpQ6HEftgEnZyjIgiCIWnKsezlfrkgppAoy8Oh7t4uavLrqFxfsRVMp4c01v2Lpuv+l4fuLTg+dtcncsqdZlowtmyNiZApSAGxJBmoO0MIRPVUB8kjg/5aF9sEtaprlAd7CtsNOJ5GE7SUsgoHjTI2EFWJeLkvtWVry2dI2fAFsD/6zrbNbXtZcoZRvx/88GdFz9gbEoqwfKBhVpKEpcQ7SJhfE0DgGYWnPFCHx7RE7fWepvFOiu4eC2WDQm99C8933cz9J3HpXJZfvCjBdrdmsEtS2jBgvN05EnmHMPZHK7W9gJ+bWi1Euwr5qbbJz/NzDH7upujzt5tAK+ajPgJfl8dThxfVRLDhUOJhMccO+qj3VlD8tj6h68mTI0v6sVT5Bph7RuKTvM9AYzvwANOibBjSSl4ca+Ukta3Slevhu4aWtqbv+NKNphYLnJcjuNG9ULcmet1YZhl3KquYn/qH264gxvT6bDiqvzPVms6argCtSlaS6WcUYfjumUEkCAbYPFKw449jbwASw2Li/skhyBjyD1Cf4MYi+Y1xtu63iuX3PyjBTTGVBSAkEjh9HrSldcUDS0kBJLs9YfJ/KhiXI2bO6IUX74XL8HPq0CmHjxm92NTs0yUQtonWzHEP8AyrM3bhOZ0Uldw65VVxpQdbFUtzFzAC4L8wWDIF+N4OzmhKRbnTxNQAB1Ho/g2Txdd9joVVa1UZsqXwGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The most sensitive federal systems must adopt post-quantum digital signatures by December 31, 2031. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 371,
+     "file_id": null,
+     "start_char_index": 13,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The same signature deadline applies to high value assets and high impact systems, which ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 381,
+     "file_id": null,
+     "start_char_index": 237,
+     "type": "char_location"
+    }
+   ],
+   "text": "must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5388,
+  "output_tokens": 414,
+  "output_tokens_details": {
+   "thinking_tokens": 145
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

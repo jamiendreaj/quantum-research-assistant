@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpZyq7yxvBKPWQrV2bdJ",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSlAkKEAgUGAI4AUIIdGhpbmtpbmcSDOb5h5eJ5HEX2s1XOxoMbg2AFUxhFXwOnLHHIjB4Q4kbW8RLJrbgviq0CPf2UTdXehvtjd/ykUA+jTJTN+brBjW3vkU366HKNVn0jmMqsQhQswTSQg4ilWfw6crTarBRb4fKNlZDHYCe+xP4jce9ztkNTgXHI/0TjLuMg/V8JP56Y4fbMuG1Hy45lyJTUYBEEUH6GzJboBKRudN6tPrnAFxeIIWsgoxj4qHndLY/XGMpuEFRrJUa52oq3IueAUi/Tw7skady1RD7ZKAennOMw5IzV5Fog+r/+AkfvkxdoKU97AYymI/JBPJblEGSbka9o4/B2tqMhdqSj0LvObFZv42xIqRCPA2YYUWvgNj+0P7h6TerOoz0+Yx3lEX1fA6G7Vg/xUnk3pJ7gPh0/baUyMwk6k2CDi/bDKFleFlk1cOj8H4CVETETO6w9ite6PrIz6I1yiVwZ+Lomk8P9Pmf6yeaEaybWoKvrB6U+cHbIIZXoI/qWhON3XFz/RJl27fCxWx+ot0VkD4RYInYt82Cmz+OVfUI9jXO16Q6P/fgt/6S95Rocz6wYdLo8anwW7RnzgC5k2cp+kTbDTpJfZNavk7idQ1qeuzqnqIQBbTALeXLaXkHTTA9O9KqZr3CrAbApZTIkA/tpdpZIti8JWcv3LQtZ2l79aN4cbrxY2g/O5IYlQQJvDKjsJufWV9N+OdPFbB7rq65bDXePr5q9BahHMBgKod6JAI0xmOBo2aI1K23WGu2o3znFhbnpdaAjUkbKn8iVafE1dzc7hChIhzvfeyK42STW/5FT1TNVOktU4XMOst0w/RAWxW4BWzbamgFboIoRxdn7mTDsKn+zmdYedRwu2P2tKdbFb40uN3IAqO4W8/7g6ez6kTzDIONGT0SzthUvOBgP5BwLSQI9U0C+pKj45lk/8fah+C0nishvpKShgoDgdLzP+vofqThhd87DWQHSFdvtwfAHMQLsoOUvUVaUNGUIqFbO2AEJ3PgTnhl+XhNKls7ARgz/i/WQbMUzA8kh5xQxXRagGfjU6l2kyeWcEXYRPyYJsE/t2CAV+aHjwPtKyUiiaQ/ioxAFfSJmktlyerp3MhmFT+TBZAuZEthllNLeKWz9QrPqHFLoAlGHjoWONYhVcLSS4R8i3+KGnYHrh6I/ZKxLLXLeloYn756N64qHBnzOqyFLT+gLSEhQhfGgEFRhxJvC+oirxqnJEU5odUx6F6pCzqLBT4oyDNyjyBiH/riZqYvwg/1F+CsQWqj73OjGZLX/ioTE/3qSJvPtOpcJKll8EOdQjLLH+NrGfreiYIhmEAxrFp9vaE/KAgx1p93Rb9SAw866rltnBdXh2MzvoBBYljzMnFkLtC9fsyCxXFHE+fj1js4awldky3vBTdGEX78Pb+oLITlPSs1BU6yOEZWut8Zngt3vn5o23g8ansedXbZD9ErZIs5n52m+jufRbuKIZE5QsHNMh+NZNpiCauvyjX/be/ZHx4BUHkYQJPY0phzXKESZvnqQv0Ce50l+gxkI5wXyWnzSxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The government's most sensitive systems must adopt post-quantum cryptography for key establishment by December 31, 2030. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 371,
+     "file_id": null,
+     "start_char_index": 13,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 and OMB Memorandum M-26-15 direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " Under this guidance, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "nder this\nguidance, federal agencies must transition high value assets and high impact systems (i.e.,\nsystems for which at least one FIPS 199 security objective is assigned a potential impact value\nof \u201chigh\u201d) on an accelerated schedule. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 237,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "federal agencies must transition high value assets and high impact systems",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ", and ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 381,
+     "file_id": null,
+     "start_char_index": 237,
+     "type": "char_location"
+    }
+   ],
+   "text": "these systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5552,
+  "output_tokens": 469,
+  "output_tokens_details": {
+   "thinking_tokens": 182
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

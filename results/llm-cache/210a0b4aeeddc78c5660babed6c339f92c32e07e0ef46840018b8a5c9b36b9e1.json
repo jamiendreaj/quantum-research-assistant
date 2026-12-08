@@ -1,0 +1,55 @@
+{
+ "id": "msg_011Chpa2ZyF6Gzgts3v7GgCt",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSsgYKEAgUGAI4AUIIdGhpbmtpbmcSDKYDA5uIYnGrWQw+hBoMiLRZtYBi7p+YLCZhIjA8NaUsIbzqLJmKP4BcREEKjIltwUAqtTGk97VWtlHV6h7A5cjSwbwTxHRuwEuNpTkqzwX8hpx5D1YjUFC1GFZO3zOQAFZrmUL8pL1sOSWZChM3TSC7+ZK1kvI8e4pFiUw8WHe8I9z3CJE50SzoCmz4NvzEx6RQ2frhlbyeC4MdVLbriA6kF4aLQhyH+JNsiY2VmuG4SegAIkpfQnH8OMAaPlRCSEOTSo68Jm8r8hyRzmhBjQZB7CfYRKkV6GHy/RbbsEin6jO2smslsEgCi3OLHN2nliFm5+8OY9VpSnsrorQmMKzXEPNkt93LEvIzr0cdyZzLyowV3YIdWcBUPf/VlCKSFXc9Z1DhN4AtNJreQVoGRGV9Q3oVbwoafWGCO7ABmN/9DOeKjDCwOfbD41ANK71Kfk8re5cbaAvM4/JWROoSMJ3TQo5sVuHGyQNz0NUiASrOye3EvSiw+3kShIpzqRdbyqGS9ozeLu5GZ2r5DEuiQ25toImrzv9zOVqtnaRj+eHrWcWQRtYs5890KDaKlBN16BQtLbzpO6cW23PVDmUiHkl+p1bzK6iLy01uGE7DlN02qzPR3VbIGz23m9FGX9N4LNPE0ubHRNmwSc9KHZFbVu7qVeWE9YxG1zrHJT/l+ynBPWz9dsqp9njoVPv8QChnBBT367/GypSAjyHrEIHF+DxnbbIiFIlNka2D4mfAizS8HvGmDNbFUvcjFCnWka7w8WbpZwU41+ro2bw/OnmAlLbt5ebQEgmXqG1t+oNfpcxwpExr/3uee53gLntowefOz/WsZdZ/r1RzlFfbXk64OGqRJIZX2INYddAHyLboIS69xsg4JAs+Av4uZRveeSpoKbT+DQfteQBkb3V2xTtWqk7AJSsMP9MJ4Xm36hKfPMRfiM2R3gDIRFH2aSBbefi21LTYMPRUrLkNTO67URnXafltoSxmSA5qJYPLCfH+IDOHI9fTQ6axyzugBMCRX5efWwe1+Y5Ho11G567ZhPAnip0Ygi/UZJ2O9302sLok0BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to NIST CSWP 39, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In [32], cryptographic agility for the financial sector is defined as:\n\u2026a measure of an organization\u2019s ability to adapt cryptographic solutions\nor algorithms (including their parameters and keys) quickly and\nefficiently in response to developments in cryptanalysis, emerging\nthreats, technological advances, and/or vulnerabilities...a design\nprinciple for implementing, updating, replacing, running, and adapting\ncryptography and related business processes and policies with no\nsignificant architectural changes, minimal disruption to business\noperations, and short transition time.\n",
+     "document_index": 0,
+     "document_title": "nist-cswp-39-crypto-agility page 47",
+     "end_char_index": 1176,
+     "file_id": null,
+     "start_char_index": 593,
+     "type": "char_location"
+    }
+   ],
+   "text": "cryptographic agility for the financial sector is defined as: \"\u2026a measure of an organization's ability to adapt cryptographic solutions or algorithms (including their parameters and keys) quickly and efficiently in response to developments in cryptanalysis, emerging threats, technological advances, and/or vulnerabilities...a design principle for implementing, updating, replacing, running, and adapting cryptography and related business processes and policies with no significant architectural changes, minimal disruption to business operations, and short transition time.\"",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5645,
+  "output_tokens": 255,
+  "output_tokens_details": {
+   "thinking_tokens": 60
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

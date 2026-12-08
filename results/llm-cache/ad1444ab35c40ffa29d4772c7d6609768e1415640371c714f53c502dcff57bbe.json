@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpZtT7mT9SvwE9oBD7Jg",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSgwgKEAgUGAI4AUIIdGhpbmtpbmcSDLOAhvDKXtsMEVdoqRoMKKr+HF9ThGOV5gOOIjCh510g6S4gsfTd4Hu8XARisPVo+4HMZ/FQfRhedyeRDJNsY4Ea0/Mhy0qnSvjEVx0qoAc+QOi6Jz3dny4/CE0kuXbK4qKNY6F4/q/sS+ZiJS6qkZXh654+VTm329Az4pQbf6lAIpHmnC39/aBaLoOpQYPRhbF1TjC7R7ZREsLTFfZQqYn5ZXKZek4fKxOUaYM8cbQ9CTMBOuBbHyhC4wJwisjXQDJ9f2jhfGGzvOCcgKTmdiXS6bG+uPf+u7tuxIDJcFgpJlQoVNSHKPNI/bAD8uuyUHRq3snw3Rieh9Q01W3GiK2opX8K89fW24pWaGgcIo+xw3QIv69mFMWxCYuzMqFXvIeUuo1WrsgoETEP7c4JRiNjOY/2mfEUolkG82MsV7Binxuol3uCtv3UBZJtZea8bGr8kIAuOYfeAoB/y/a9QVN0nUr7Q/9Hc3j2Kl2/a/Gx0WPsWyW3ATAuNOT8clOrwDQFPrKT7QAJvRpoLAf7tWqebOzjpnlmwhJcokcXi2/mRkktd+NdlnWUPYy0jiRgqjOO2CkWFtFGPw+Zdzf+uQMz1dRfGwIWbjPZEJa49Z+N6owkhLNRCtyDUrhWFTpXO+a+11if/cBEplVbaVcd6RpFE8WQUqA6wB79rxpAU7Rq89+hZ4a/DowzE8sWWADnDgRa+esYHyo/2twpjUnLbSgV/QQTuvnBDVVa40vh85JOCGUbUpSndMVlYo/24K6Bz9PAel4AiXRet9Eq6OrMiEniktpeqZPbN6Ki3BOQfUqQBZl7N9GsHrfifNkjCJpoBBH8JDVvvDkHddbqYsi0bfpfQT/aBSlnp1BLnWqiQhBoGinE4uBNouzAm2u/Xznw2UOR0fWU0KYiCBGXSb4zyEHfikkWAnpTOPrqmcCuiN8XwJGqZICIz1130AbXMsbFiNAC2BivQXZDWboIzm7Gyp3p3znhN9CaWiMbOquvQgzSLOfPt79qwMVyCs37U23Ke48jCC+t4NVHWLWAB86nw7D4NuYtBMXFcnKKNAxufNuYFfEYRTxA+Y+uyxNNg8qA+eJsQQiqKvnGEaXKhutznBV8nn2YoDFUFEbkAO4M1Q0034TTWzv6xl6GYUqH7uPDrxa1OSvgsy0od7mwfokmsyLJQ3lIzomGpwkTXlDiAlIeaYnlLiGD4DfAQ7bapZ1p2N6NgqP0xq5LZrL5I1XcNYU23Cikl+AomCDx6+z70D+roAwLy/V44WCjLR9uphmc925bW2Vs8AtfjPLGsBebNfDH5vkkA6Os08gIzALs8tqAb1qFll9HM8f5x9ybxILaGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to the final NIST IR 8547 block cipher table, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Block ciphers\nBlock Cipher Parameter Sets Classical Security Strength Security Category\nAES\n[FIPS197]\nAES-128 128 bits 1\nAES-192 192 bits 3\nAES-256 256 bits 5\nTable 7. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 25",
+     "end_char_index": 439,
+     "file_id": null,
+     "start_char_index": 271,
+     "type": "char_location"
+    }
+   ],
+   "text": "AES-256 has a classical security strength of 256 bits and security category 5",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ", as listed in the table of block ciphers (Table 6).",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5456,
+  "output_tokens": 237,
+  "output_tokens_details": {
+   "thinking_tokens": 155
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

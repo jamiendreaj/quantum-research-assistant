@@ -1,0 +1,80 @@
+{
+ "id": "msg_011ChpZzabeBhHprXn1xeQKD",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQShwgKEAgUGAI4AUIIdGhpbmtpbmcSDJtUzp0ecxRoEebgaBoMwv7xZ8a6dRCKHm1tIjD+HA4rJUDCDnGYiWkZADWZiqmVg6eJL02+4RTaa8+xIBlDvP7OYVKaiuwHG0McFs0qpActs3mWRUvVtIGrhFAmZ8YhUEq77DjbcS6xWwILvI4n74Jjc6DxwpyM4yCCq4qPCDVwTtqHMts4TubRdGow9ZIsc6GV3vEzHB4xKrakag/VHmm8WsPifxWtwG+oq20Zp6kyz3pTC/aZ90/5fh+llt8MCYwztI2HmjKy3OFWr1BRBxqFUAkwrByiYKPCDOkqBPOfR3qe8TYYYDtXER6LQZw8/alS+mitb+G4DA8BT3Y7ZuG43cvEHeDMygMHxLf+ybG3bHu7wIKSadi4HbbWvXG91u2BXo92WOSC6/bO7EkwhNtrKiZNFT7Geqob+SZMRxZM39CSnSRqHpxy5vJ5Kx1IgJIn+iNnNfcf5Yeoch2K6h49a/DCmRmvRxpZxOHeaStT8by+D9pvjk5Q0RVC4LiXo/+Kp7C8nuJ6mMS4XEebIbSYZvEFIiOS0RaLTFDLYHZWzOh4GJc8HwrGrmaBq/md5xM02ZPPuDKO2zUfCiUihUZuAqFnozvSKpRDUSLl+18ir7xoKVEeYJDVnIwUWYXbCkXoQGtcU6SFbyHg1h8kp0eK72lAzh2XomfqEfmgLj660V1MQ9Ul9SlgSjJg1Mq0Z4xT8cS+lPgIJem8cqEWVRvZsF+Rb8hGT8NC+MfKFtdtu5eqLZzwa3MSN/KzKzTlURUqf1L7LRkhcvfk8tShFyhbMkec3OFntMTit+Jycfvpc/Q6i/e5/Kq6LiMd8fLq2/RssW4rXDYaoJEN3rKsAyN2oMQ+Fo6cNWzZ1bOWDTRaRUpVg8eUiM/IoCYyZy/hxmkfzqVfybwTRXPdnswIUcjdhGHNyqArjEib5ONIYxT5Bl9iBlLhJSkAt+xi40qvdiwJ6bEZAMrhgc5HF+J9kOzzXw0CRhkewIP9vLGEXhmKasddWUsSrDsCtH11iOUK0+OYhrMVBmIFsxigoZyNN7YMNqI8p4qitxbskMJ1a0VltNI3djzInL3DDpvptI5zov22uARdTYKNRbJPhhlt1+ikKAe8g4Bxms2Y6owZElyDrACIHCMdc8HK0GSHjqOpfRPx/IeZiFJ/u7EfMk8fcXxtgh33vYRImAfod8/8nRx+xjN5l9MP1hbyaVg0cbqLn68x/4Qt5c5g1sPwdRoCAF/Tp4rYqZSP+rhK9QeZZkNGG3wh3iYPj+StFuYJ3CEXGiH+X71qINTr/h2pcX3lNoWlZoCktaMuuRIokskjTnD1Sr89mPFt7JUFiBtBBVBnUtMNiBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Security category 1 is defined by ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Table 1: Post-Quantum Security Categories\nSecurity\nCategory Attack Type Example\n1 Key search on a block cipher with a 128-bit key AES-128\n2 Collision search on a 256-bit hash function SHA-256\n3 Key search on a block cipher with a 192-bit key AES-192\n4 Collision search on a 384-bit hash function SHA3-384\n5 Key search on a block cipher with a 256-bit key AES-256",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-draft-2024 page 20",
+     "end_char_index": 920,
+     "file_id": null,
+     "start_char_index": 558,
+     "type": "char_location"
+    }
+   ],
+   "text": "key search on a block cipher with a 128-bit key",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ", with AES-128 as the example. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The idea is that in order\nto meet, for example, category 1, the best attack violating the security definition of a parameter set should cost more than a brute-force key search attack on a single instance of\nAES-128, according to any plausible assumption regarding the relative cost of the various\ncomputational resources involved in a real-world attack. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8413-round3 page 15",
+     "end_char_index": 386,
+     "file_id": null,
+     "start_char_index": 32,
+     "type": "char_location"
+    }
+   ],
+   "text": "The idea is that in order to meet, for example, category 1, the best attack violating the security definition of a parameter set should cost more than a brute-force key search attack on a single instance of AES-128",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5250,
+  "output_tokens": 286,
+  "output_tokens_details": {
+   "thinking_tokens": 150
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

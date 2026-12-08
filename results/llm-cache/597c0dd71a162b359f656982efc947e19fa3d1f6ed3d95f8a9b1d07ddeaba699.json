@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZsSBSFbVQzSyNev5P8",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS3gYKEAgUGAI4AUIIdGhpbmtpbmcSDDkalR/3ye+2zj+YZxoM2UeJZY7uyycgzVyFIjARfChi1dWdAsVd2bk1EAX1WTJaHcBWECMar1aqBMKdFmX0cYohCTsiMgycbQnIlj8q+wXKi4lalx1mfuBp8WkaALdWr4eKVPX5uBmoubcKxCMKA67LkVEod+Ja2HzOop3hSQ2MWOVat4pWWHKc7jnk8riW5d1B4ZfcZVWbhzxnTG26FAuDzPav0qVaU+zXTP+FlyHfZz3neby/uDSQXsmS4GPkmiKXdBfm99HclfiQd1JJLN2wFREPMP5E9gzrHrCW/e0kALKVrO3HhviF8bb8pkRX53Gux3wyJyZIcmpuSfx+wS9ApB6eSaVjs0LsRW45y5HQnLO4ynywyx/oVzyZaC+2/LEq8sLVjLCILd5/UkacKa/qydpUB7EL1t1UyG44LGES9aU648nfe5Bu+PLb4xKzCd7eI/13cq/ZTPnB0V/od0KjJquKm/rZtd7/4OmPkDNPQMjnFGiZM2d+bysK5QoSOTXGBfrtHx4SWnVFz+Cn3X8iLtb0E6pZAsh0DwmQrHlq+fdgrQv3KjmJfcfcbFlNK4TEz7nZ/BWpdmrTEv92XWmjbZi1ilzFi1dOxg/MFgudi6oSLDzNv7S+o2YF3vgIEZdYMTfJDwTSZ+ff4hvYT7z6il9FdZL7Sl8PXgdnxxNMrVHDP35a1wiO4np4oJxmYGSoX3X0tnM2rFqbOhtLSziMPZ9gECV/R/Z+G+fxlzMUS3MqzdqIdROMt3UKortgRbzbBmCPdjtF01W9iuEAltFJWpzLTmpclUu3phRPsHhxWqALfoz40Kif0NzglIj0T61TUUQSFMv5Z3wOGLpuq372n6PuQwSYXuPzziRT0YRcmFmn+GR3tnJGRChM+66X3eYowdpBm+VFE48scnukLQDV3O52sX83PtNuwQ/j/SgaA/Z+27XOV6DwXh4BImqLyhCdtSv2xlcjX8n9GIotGTsZTVnVxuBmLzUKO13c6Ax64obuOtoIozB6zEA60jqhwiXWyMHWeYCJh9K0kqsWwh6becfRo79fVG0ByuUuon+m88IddoHQshM88xWoEwDM1dxRXRdAOdz6gmNkpFqUevRYc1iR62jRXzzWGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The most sensitive federal systems must adopt post-quantum cryptography for key establishment by December 31, 2030. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 371,
+     "file_id": null,
+     "start_char_index": 13,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The same deadline applies to high value assets and high impact systems, as ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "nder this\nguidance, federal agencies must transition high value assets and high impact systems (i.e.,\nsystems for which at least one FIPS 199 security objective is assigned a potential impact value\nof \u201chigh\u201d) on an accelerated schedule. These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 381,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "these systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5528,
+  "output_tokens": 361,
+  "output_tokens_details": {
+   "thinking_tokens": 83
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

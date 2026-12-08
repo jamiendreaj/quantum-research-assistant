@@ -1,0 +1,135 @@
+{
+ "id": "msg_011ChpZsD8rxDxhegwzoX1Yh",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSiwgKEAgUGAI4AUIIdGhpbmtpbmcSDOLKk/83/U/b70cMThoMBUIrCZCJAMMNorqLIjBo9DrUFdbMdS8HckqMedw9s1ZVblhUblCNIbPPY2MYilmQPY1D4jAxqkckh/Rb+4MqqAexAjVtsCcB87ABPRk+oPiTL8JfIv56nqlbxisads0bYWs8eI4NPE5q8GKab6/yfcvpZKL8C+6UaqRYaImxyfOyO0o3JXC8m3HqLsTLNSpANRRjPvo9VhaGTa3v5dfM4FnVKQq49/Ta+7HhwGBJQynXNTj41igRh3uLxIy4vtiJlQOcxrhaY8mPkyBsxmwo7q6OX4r8JpXc9he+KCl5zkL5E4wUiwcxRWiirsAa+24c0C0EijPJXTMtvRaEFsSbad++Yh14j9J5LlnOejV67GrEiGyS82MiPMRnruDCYHG+QJcq+COzmkBShahFGGEVi+L6oLKwMLH3euvFkey7IGv4KxirrNgg9sajM3UEVAEZp/KUAj0ABdyMktlG3teYZU3X2YSLJZMU+QEdyb9qVuWd175TQg6s7/IzuuMYuOEDaTr6o7hmDMrtQPIxoCSiLzOmJBzkKQAjzaKXm+Sf7FVJuC53T2b1VYNAOHAT380HLtEy1kli1jm/Yv7Mki4IuGOpHP/u2dP/qo8cTbkCqeZP0qxkSGUmrjho4/+bH358ptkAsEqvFMAKg/dL9mHsTw+ACifORJImmeM7nFZseIxxRA4aZoIOlwcU2+WPHwVa4+Vf7W1cpFtM2yeN23ejCwD4Ry41mqtyaUIVUzT6opXOmSjx09vQWm/0d4jKo9GcE6fe1ZR/VMPnf0ik+vGtDjzKDX8CBUrXt5n8kFrswEmERabzJ3l82BUpBnpi1Tzbc7+D1drYbtwVjFG9EUbZUojK7y2H2jIohLcZsLTycVva+c9NpGV1H4nrOw/+cfsUmYYE7OuvhxuFRoswUaD4uYeFbm+ZywI+AXRuDqcotBUjA7M/Jl3AyzgJR6VMebQMSD2ZJ/K+4qjeIfB9SKSoqN8lxL1HQolEP4QOT2w5hXOlGuP6kwSapBDGldgCMuW+SstGzifa6TyGMmq1xNs6m/kOGj7Ht5DNduiA9U1ZJOsDLv50Ov76akmh6lfLnTqkhzX1Gvy1lhvLS0+2wcqGKFRWdl7VAFg4WeRw24YghRyATrkDVTLwVrnaiv0gdiv3onSuci/wCqtqNCr6KWzk1cl+sY7hPrSP5jlRXOoinSm7Riy8hLRUiX2LImHlLAYfSo3H1c43qFkWhXL9LZC+519UF1HbZMK0XS+glvnIbNECGsb4jUC7ei4hDfqzrZocePfMUZEOSG6Ym8UU1LnUYnhor7E/4pdZVIT9t5PU45olqimXiW9Nhx0YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "In the final NIST IR 8547, Elliptic Curve DH is covered by the row ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST IR 8547 Transition to Post-Quantum\nOctober 2026 Cryptography Standards\n17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 530,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Elliptic Curve DH and MQV [SP80056A]",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ", which lists the transition as ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST IR 8547 Transition to Post-Quantum\nOctober 2026 Cryptography Standards\n17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 530,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Deprecated after 2030 Disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " for schemes at ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST IR 8547 Transition to Post-Quantum\nOctober 2026 Cryptography Standards\n17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 530,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "\u2265 112 bits of classical security strength",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". The document states that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Organizations may continue using these algorithms and parameter sets as they\nmigrate to ML-KEM or other approved quantum-resistant techniques. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 673,
+     "file_id": null,
+     "start_char_index": 530,
+     "type": "char_location"
+    }
+   ],
+   "text": "organizations may continue using these algorithms and parameter sets as they migrate to ML-KEM or other approved quantum-resistant techniques.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " It also notes that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "However, in order to\nmitigate the risk of \u201charvest now, decrypt later\u201d attacks on network communications,\napplication-specific guidance, as described in Sec. 4.2, may require or recommend migration to\nquantum-resistant key-establishment schemes before the classical schemes are generally\ndisallowed. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 973,
+     "file_id": null,
+     "start_char_index": 673,
+     "type": "char_location"
+    }
+   ],
+   "text": "in order to mitigate the risk of \"harvest now, decrypt later\" attacks on network communications, application-specific guidance, as described in Sec. 4.2, may require or recommend migration to quantum-resistant key-establishment schemes before the classical schemes are generally disallowed.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5748,
+  "output_tokens": 501,
+  "output_tokens_details": {
+   "thinking_tokens": 160
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

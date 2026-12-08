@@ -1,0 +1,40 @@
+{
+ "id": "msg_011ChpZxNngDpHYRxvqSEV3A",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQStwcKEAgUGAI4AUIIdGhpbmtpbmcSDH+W0juunZhuoPQObxoMVax67JbjQ0DBPZJuIjAj/s2t1WLZWGgRj136cuVVL39q6CtiXch57PPTHoG/+dAQcbF/AU9kieDVlTn6r4Yq1Aa0lTLVITaU8t8hxl3bjI2aBwBZhzuatZPVqVr6jaAN9J+jsrmPuO6fEedBiJcmKD6lMACakiBfIUyhKytz6xeH1sGI3vsKgYUgkHKPEoH5fSA14TrZrVJ69vDGXLyzRfAYgaN2OWFS/IJ8cpQOXJr6aWpQ6XNIINFXBkCJRGPaFOY0xhuwepg6cgpGCiCKEbrhjMZCZveQC/eqhWjfT0jI688DNSNk+YR/U/JMuHEB7aKvh/dYcJFlYfLfr9hRSKLS2wdieZsvEKx9kL1Io4zWf6GoxH8h34DmvGSS5cZSw+rVs34wYxYXyuxS6f3l9I6RySsTmD54x+Zj5IPKzmY8f2nN9AnE7TvhzwdTaieTlWtyV6lRYDD8cMxwaQWB19yFGIHfmM3n3LeaiWUtulymuWnMZgZioKthGxs/ykEg0EH4PdK+qbpXMgq5ebMk1JEbK6VudzSLopoiHBUu/KWcSCrOzXNf1SbeES1wslg213K2PWGLjz1JJI6QWmu89P/ZPociRjaaw9Yo1VL4DKRL81GpiREmJiXHbljxNZ5MT2P25JalvVL57rnrtTv6nHZKKGXxaBRhYs3OTsDctDKbziFIBzHumCGyZrftfmJOxDmuEDGTIprAE+AZR9l7XKPKBgnXkWLUyGMGqoNSkyFmfxX3PzraTaH2u3OXpaPUEsatCv4Wk4V5weKsUpUbmtT1V9lbpNKmYq23UQzsqJw014gwOKUSKTljxTOWqpKyNGvJQDrh/so+Sbwz19xC+mn6DeilqvP33YkBBrtq6oi48wsPXnOGgcs1x6KP0uiGFe4hp/40M+1ASEKMLulf/C6skEcoiW8FOAqjLqUT39cFFG7XoGWY63Qq2nJdR/Cyrbx2RetXOAqO6ait0JLaSUzlsantRmhsCQButZn4r4Dk/z3anXkbCfwyX73JMauOGNb4CVuAEJYJh2vLYWamhWajlIWNRelAr+63zBxJCi2mgMoBdIWYx7yP77bJ65Hf9GyEvxkIbzUIjJN0xR/4qslAjU+cKDpfiQhHe2hBTxQNLlX2wLXlANIIpjNbdwYPEYZtLP/tBVyNOUd20jLvjsWiZKdq+gd82/CsZulf1TnZhPjP9mQCZCAbJ76/iW7oD2ucR7QYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NOT IN SOURCES",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5746,
+  "output_tokens": 124,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

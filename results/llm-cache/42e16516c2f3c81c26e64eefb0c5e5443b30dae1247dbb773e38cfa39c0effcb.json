@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpZzm2SvAzC5M9faBsJ9",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSmAYKEAgUGAI4AUIIdGhpbmtpbmcSDAt/iS3zx/w5CHJcJxoMwreppOu+fMtAa5BXIjCVu97DwxSSxsLLgyZsL1uSBqOitmqqQsQo4hc/mz9FNnpUejlxK6JWTi5Kr27rVrIqtQXh88YeXRRdRkO3yy/5PuvfY4N4EjcwLzsISqfEcpLI5A95/yN8/8nIoCWpOIPyMkBVlPYIgafjfMGaM9DUdXXSXxG5ap1V1acYYvp+n96AJZcJnNsrLvT9GWZmCSvK4IZrX35GYaCfX5a6Ze+jYSRfb7n+sIu240i8lDbIHFL7m91vp/TdwK/3WTbLWL5dsLw9ywCj/qQRscEUyutziluMXPHLQpDhuHp77ArowX7GXvPpdruirqCSjxvTUOxwFrrb88RwgDob8bLRFppeIG+My1yU3VODJebzT2SLit1H08h2BBqDYfm8iQFnc/nelIP0At6UQzlAYbvNZXpO/8DMy7y4ElCmGhuEZ69j1WFqAertoBGyUv7Hz7nzJYYn+x1G0Xcymn+EPZTJ1By47Vq/MRTFLKCtBZYewYFOwbT9ib4fFQg9l3+wA2nNW4FakujxcXfLNuofH68DJLYhK/uoTzr03azI6gSGS9ubdArAI2qJIqs0fcsewuc0prRkWLBJrU3ZKDZelhwjhXCbST21S8c2IcEiOgUAi4QDyQ4xKB5Oo8Hzq4rbZbhhUCeSLevTNCgpt5M6cXPRjtMcbsX+wpAiFtbqP7AW/M1FBfnlzJcSkNivV/+ja2fggwTMCStVtZi6dMB9H761/bjlErPZkc/QYLBJDb648WiQyISCpVw+F8X/lBvTUpDzTE8dWaywb4kRqmfuphPl+Jluj1Q2K0/JU5Tv6LK3nNylVZUZ1C4TYCI9as+m2QoeSjwo0gSLrdb3e2X4MFX0Sl34RXr+i1ucx6Hl8mnJNZHd0TU8P6pu896JvfLExCrLyTXa4/C4QXdOdCJSqAkQwVNZ5aLer96hLuEAikCkGQ87jXq2zL1/WjblwHRUhiHxAFkyJQpCvmtjt4iPrzknNTiddF2oKzbumaoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to the block cipher table in the final NIST IR 8547, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Block ciphers\nBlock Cipher Parameter Sets Classical Security Strength Security Category\nAES\n[FIPS197]\nAES-128 128 bits 1\nAES-192 192 bits 3\nAES-256 256 bits 5\nTable 7. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 25",
+     "end_char_index": 439,
+     "file_id": null,
+     "start_char_index": 271,
+     "type": "char_location"
+    }
+   ],
+   "text": "AES-256 256 bits 5",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". The table lists the classical security strength as 256 bits, with a security category of 5.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5520,
+  "output_tokens": 134,
+  "output_tokens_details": {
+   "thinking_tokens": 56
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

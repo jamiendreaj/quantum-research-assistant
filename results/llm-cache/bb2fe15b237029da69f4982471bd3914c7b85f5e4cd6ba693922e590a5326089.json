@@ -1,0 +1,55 @@
+{
+ "id": "msg_011Chpa16geFAUqmhb8LeVLx",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSpAgKEAgUGAI4AUIIdGhpbmtpbmcSDPkGBOuds+nN/SY34RoMSFZKpV56hv1SCdt6IjBSsYG6P2Eq3t48HQXOKG0/Mk4Bzsn91T+/8NtU69ZEzhTJrhQXgr4TFfYSzIRDQ2wqwQfbAif5c8bseBCaCdftWa40na0zE+nVuW/2no2ZLSLIAEhQbEq8WW0TZw8BZiBemjsvDJOv31mWaEkWHlYagWLthp2MvoGAoCYtVyaEnrSz+sHKSfpH66igTuUhXB/1xqnKJ0IJR7Y7I8guELaTcQM7YWFpP5rKLGQxkuxS2xxujGFttC7lPXtm8OPKEgDWr64JFsqiroNXLZoOG4le+HTPtAuGo+c7/8Hb4I2qyoyWQUe/3wqSRyQVfP1PHo8MOpBKUknVQx0fDJSkEpqOWpOYdG0i3s3b7l2mUjMbApuHA8enCr/8VLXBrwE1k+Yys5OScN0zUN2stlIXq/qQ1v5u5IA+TFeR6CKleEJihw4xzBn9GeOLrEIa6sCMwHxSAt+h3fWXxNh9Gb29VLT1+RzLO0wxi+KIrLb/1jnqkcBD3qYt+ogU7hLaBK/kmfDPa9yFsUpx5aYzylTHkt0fMg33R/rSFH1v7qxO8HlTa/gAQHgvHd/Xb6gcn7Jdy+AdeYv6Ad/czJs/zsrp9QE80Lne19QZJ8vK61D84JkybIDShnOvv1LU53LfDQtQ2NW6n86UpvDpEdW2FNXvVEaLN4Mr08KUhCnJd3tI9sYm1KtUtVJTvqTDjGwnyEjmPWGe/7gSdCSxJWHNtoq9yt0iALo9Md3rFsSdSaBsP+BHDOPWdqL+w6xKs4/LpOpJYeAVv1p5yhJptlJxbifAAMxxH5K7+hSUvcFFRztUm0N8abnFhi5HAf7rceH7BAoLmXnuC9CR9bFG/qlX4Pzc3hgbiHv6JvK31mThoKVTRn/qmB4ZzKOZ7DyuQUrYydbnXfMICXrQb4Mle+p9A6KfOdEWK6ZKj/dbJYtBj8QFLgBqjWNLk8x8ONUb35xJkntSYp6zXWjXT7fWSaLlVNua49WTwh5ZSolt3nbzmA6TR8QATo36nqhOdmQV7MemUUfKNXMsO5WRhSXjanlYhxL7TZRXQacjKqIMddqUaYp8vScRvI/NISUWNDNhFBnVIlnZCvxOJEuZJdQcqpwNACDgNhJqLy8xpNuhVWSSxeaL8E/+koFgTWyxObqpK/ghK715LkjOdB3bbnz55L0pQme81DtE9BFlh7RWYn0BkXdWdHj8nMSuBFj4l+epPcYpqcOjNZlDLE0OkrNCfUOPkg3YE8rNn1dMpjwBU1o5hSwyr1oQPNDhTrAf4mpSRbqG/bKE2NLxgF7TjwLb3D/5N0zqd9G3ds6YV7PfSzc/+XRN2eMkorCi2RQKW83vsqQ22T6SzV/lnntOGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The claimed security of ML-DSA-44 drops from category 2 to category 1. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "If an approved RBG with at least 128 bits of security but less than 192 bits of security is used, then\nthe claimed security strength of ML-DSA-44 is reduced from category 2 to category 1.\n",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 22",
+     "end_char_index": 964,
+     "file_id": null,
+     "start_char_index": 776,
+     "type": "char_location"
+    }
+   ],
+   "text": "If an approved RBG with at least 128 bits of security but less than 192 bits of security is used, then the claimed security strength of ML-DSA-44 is reduced from category 2 to category 1.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5879,
+  "output_tokens": 263,
+  "output_tokens_details": {
+   "thinking_tokens": 153
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

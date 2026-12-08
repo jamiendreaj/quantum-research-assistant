@@ -1,0 +1,120 @@
+{
+ "id": "msg_011ChpZzH6BYCnDdhtvRzABa",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQShAkKEAgUGAI4AUIIdGhpbmtpbmcSDCTkyp3P1oWSv00yZRoMIh1UgGuTgcHPf5NsIjByPq11/aS0O5DFIw0+0RZ386T1oCBsdJadK+zn+DJbaj99+EWeAPlT1spmj+i8bMUqoQjZh8SFcC8BcJmTZA0+HErViwPc6Wn8EP8piDhqX02Vffb36oWEh0+vnHjP2pKf+iIZSVOjTsREyRqsWf1/4dI2+tEX4kvnHu75mJzTkfGtchUkIslAAcSQHBBcSh50/Kz+Qm99v5zjVpG+6dtUSujXfi80gYICdvFol5JedWn7+Xx/KwR9QnL1N0OcKNRyLjt76eMgqx8SHwOf1NDYR0O9l22TRxAVy3GV0NxmsRz3szTy7jVCa7zOMhNQdl4JDMw8WG26Xtzmvmg6BqjU/34mdX1PPqWgNnI64PHXYJGA3ySc2O1+2dfNQ7qjcthyNuJleVN2uWCSCZCMTOqUnHYOrjlsEN4u7qg6mbBXmm231uyoJLI2Hw6srmxWSQOrF/KerV8hZwnuKgmR9mbu7ER7hqNaFrTv+KIOdHT5RyVEoU8eidMiSp5oRNZXomAK8ydi291h5+d/M+XwuLVTSMfLeyab9XJU+PLopAycgLArcWwUFfFOs4L97cPA30IRukw05vID0XRPJ4KjirUlW8SUtYi1s6jaIFzcIT2iot+2AUdrnMbLp3RjBujP2zhIRFxFussp3N059KscPqOm04CCfpLKgZPKSJXW4NopPHNnFgPrqfzR9SoZovg4beP2VH9JEd0AmLuIw3w5qbbk61JUP3k8yJ4mPS6/gMKlBenPfCqJCU/Fs7OMklNyWyU7FtSlU39eO1oo8msBTA/Cm0/kSu45Mlb9v2o+GEWKEz99EjwNJPgYZzw3xFzDVi8D2OBWIcrmwu97akWNu0XkD9J6ozNPTPnFX6L47sfCLxm517DSNYBq/YknxXf19eSeTVSU2eWRdmUDu9wNdRgMTmnv1Fe73BzKxPJtNY+QH/PR4uWQ02ow0tHUeuybmG6gaM9qbY2KQPXz5q2onITVwxXZIDZR8/jlXlOUx2G4zowlRx+97RoAuKZ0gf3o7uVtNITNJlqX8LGb3NDDXvluWV/h9Y+bD3peXehWGorXNIg8GtNV1O5X2xvPDmo3fDKf8b+G+r7p2c78ayYHYyw0b+kUEI75hYYLsp4yddwWCxFhqHMKUiUvCGf9gB99WtTHnq5ZdhvLlb+CvkJstMH37JuhhAa2SYMsfkS8LT/Z/0NJVFW4xdFUe/YoC/V36mCsQWBYvJsoYx+0yWEzDj111EgH2CINosAfZeTRypCnDA9Cwphf18QJoXD9s5XVbHG5PaYgTup048KfyHfqtnDxP61U1JfrGL9ytgKyFdn3HgFuZ+xG9OvDM3FpErbV4UGRWrsn254k1BEpdFp712yIz9yMZmU6G/ZzgdlNcuK5YZqvUrqJzf71XbDyWpXaW6wZyXjl4Xd0keND52endFrkU+5u1Lf1O0XZzQT+ZA+05ZG5ZGdLjDojV1Uzz3eu7WYHlB3oGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The \"harvest now, decrypt later\" threat is that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Encrypted data remains\nat risk because of the \u201charvest now, decrypt later\u201d threat in which adversaries collect encrypted\ndata now with the goal of decrypting it once quantum technology matures. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-draft-2024 page 9",
+     "end_char_index": 948,
+     "file_id": null,
+     "start_char_index": 754,
+     "type": "char_location"
+    }
+   ],
+   "text": "adversaries collect encrypted data now with the goal of decrypting it once quantum technology matures.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Since sensitive data\noften retains its value for many years, starting the transition to post-quantum cryptography\nnow is critical to preventing these future breaches. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-draft-2024 page 9",
+     "end_char_index": 1115,
+     "file_id": null,
+     "start_char_index": 948,
+     "type": "char_location"
+    }
+   ],
+   "text": "Since sensitive data often retains its value for many years, starting the transition to post-quantum cryptography now is critical to preventing these future breaches.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The threat is especially pressing for ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "This threat, often referred to as \u201charvest now,\ndecrypt later,\u201d underscores the necessity of acting immediately, especially for data with longterm sensitivity, such as government secrets or medical records. ",
+     "document_index": 4,
+     "document_title": "nist-ir-8547-draft-2024 page 15",
+     "end_char_index": 500,
+     "file_id": null,
+     "start_char_index": 293,
+     "type": "char_location"
+    }
+   ],
+   "text": "data with long-term sensitivity, such as government secrets or medical records.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "While signatures are not vulnerable to HNDL attacks, transitioning to post-quantum signatures\nis also urgent due to the longer duration and greater complexity of the",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 15",
+     "end_char_index": 1195,
+     "file_id": null,
+     "start_char_index": 1030,
+     "type": "char_location"
+    }
+   ],
+   "text": "While signatures are not vulnerable to HNDL attacks, transitioning to post-quantum signatures is also urgent due to the longer duration and greater complexity of the",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " transition.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5313,
+  "output_tokens": 443,
+  "output_tokens_details": {
+   "thinking_tokens": 184
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

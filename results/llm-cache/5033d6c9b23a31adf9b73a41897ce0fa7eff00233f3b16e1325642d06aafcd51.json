@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZvmXbgmHTXaXHReufx",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSrgYKEAgUGAI4AUIIdGhpbmtpbmcSDP1/lzZtE2I+DkUc7hoMGK90gh5E0tH3zwH7IjA2VzjqcOAg4F9fDSxWjoplQk5DcYECbB1MFi514ImpStwB60Hup8N2xA9HFUtqQsUqywVw+KzdCDtYQH2OL+grkVPkaYv2ugwowDTRT0KYp2PhPJHKLgHo5a05B9+5dKnPgma3sAPrON8jm7qxW/k87lTDjQkxDbR8jzz3r9MiAUxPcxDlZi61ROTlsbAAPRRwoo/jwZKMXB0LR+9RSKt1yadN2F40iLLkuYjv5tzgjBK2pS/z+6w7B5bYghUCv5zuKl3o+DyR/DkAMXDqQighINey5wJSFNK3h62swbZrbS/r8jyJjcZFXQoYrCSTVsAZnHaMQk0l4Ahf4yN+C0RJjZRgF40qiHeCfgfrLoc9rraZ/L6CauG0OGVHie8qeOgCg6CoBiR/YDHrRni1Rv7sco8dYcQbWjuspEump5m6FPf5wUXsb/D4z0Szdx17HIi6UL+22Pr+YCpAFrDUz4vUVpAtYgrlTZXEF6oHFAH9udML5pEKmiktIyQI2oiVWBC+A0fbPhNU3LKLICAEJMEB1OZtqBAWn4L3nUrnBoAxSmc/+k7Jeg/hAQauvzBdQtFUADkbSEiSWBTZDN9oMF//N8N+VnbkyPF5QWS5TLEIcg8pj1OCAnvYaAmsINlfSg4rsnuO9FosIAvt+1LoFJ4hErW+vvtkI3v7jkA398F8X4j/WTVdulFlWvm3x4c0obfJZ0oayrtIByywET+O/fPdMZLYlGI+juyN/q41jzGq/Ya81AFfapHkJvtpPl1aSxW6fV/V4lHq+HIcNM3nOTc/bjgfGOdCek8MDluYSHLNqRsryeiLLUqr7LcCBH8/4pYGSysxKxBRrEgxcto5/3qeApyoNntdShxHcEIFZDkJedtEoL94jHyF8XAzmDBP3+Bq5J9ktSpehSPkKP6B4sDRFqFVXyxNcX6zT5MfVtnf4pBwQ+S8lhDCXoOnfPP1GzC+zDtsgnOMPPuNaLoBS8CiNOSVSpPQAiRIZEOAZI8dD1givzyW+Oqg/TgLwJ1GGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "ML-KEM is derived from the CRYSTALS-KYBER KEM. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM is derived from the round-three version of the\nCRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization\nproject. ",
+     "document_index": 0,
+     "document_title": "fips-203-ml-kem page 10",
+     "end_char_index": 193,
+     "file_id": null,
+     "start_char_index": 39,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "\u2022 The ML-KEM.Encaps and ML-KEM.Decaps algorithms in this specification use a different\nvariant of the Fujisaki-Okamoto transform (see [24, 25]) than the third-round specification [4]. ",
+     "document_index": 7,
+     "document_title": "fips-203-ml-kem page 56",
+     "end_char_index": 411,
+     "file_id": null,
+     "start_char_index": 227,
+     "type": "char_location"
+    }
+   ],
+   "text": "The ML-KEM.Encaps and ML-KEM.Decaps algorithms in this specification use a different variant of the Fujisaki-Okamoto transform (see [24, 25]) than the third-round specification [4].",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6759,
+  "output_tokens": 275,
+  "output_tokens_details": {
+   "thinking_tokens": 75
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

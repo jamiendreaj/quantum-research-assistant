@@ -1,0 +1,115 @@
+{
+ "id": "msg_011ChpZswVJWzS3nYa4NbPZX",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSlAoKEAgUGAI4AUIIdGhpbmtpbmcSDOisOs1EpFkMk8or/hoMT3hWaZOPpeVHKqRhIjA7pLnc22jLVOuea0bkh3CwSjCaoKp8vj78XuKT8U1YM/FPLyBuJo3w2D+O3VmKZiUqsQmUNVbGuxfF0JQ1XbA6NLo8jBH+Nm5x0MJHgaFnLfGHGHlTqtYQQyRs4dCIzEYvgn7CpSDAiXNR1Y9StxvnZIcl/rpErJnc0vNhHWV97DBHVwaBG/oROBHBsnQDRpEZoLR01RSDy8nsJTOumxBcBcpVxZ4FKeGcvKxz8sHuCXXuE3iHLHIYSlnE8ND0JTME+ltnk/UzS08iDPI/fyOa+Q2FGw+5ADeDJLf6eE9l9emPT4oTu2RgfKytBOYBinPcMa5/eb67Dyw1kucRfz8c06jZkOUjVuotshkskHlXwHKb+BMqK9KdU7EYvJg7Icx0QJCq4Byd5b1781sNEzMfY8McNxx5NsYA92gVJlMNNR7D3fdBxGKOdtIss0+v3GcDFD66sxPNsePP8odyuFre/hq27xC6mpb8s+F9F6EAky5loCawuFgOLEhkg7Ia4rV+nXIrHhgmFGmDWgLL06Z6qe4qEYaCqFVdb5KXLqwoqLR5VpAKz0SXRyRMGDIx7l2flJZlewXRXXNH9gAG3NHXtbrqzPpJt4ScHY1kTBSzPdYlgs79u0hr6z8XMfZycf9y9R7w4qGQ7J7alpol1+kAqJ23fCoeeT+FcVQbhpmBO8ZdG84jQmC5lIQN9IvuGxyPptCm2d4nTMrvFuU49jIF2gaTHmJ5Dj+sCFr4RC557dVJH10oIljqQYcl0LWUAZoWwx28Cl/sedwjD2G6BKh5PTT9zqQhCZF/dJpwDmK/qoN65Gobxw4DAOuqrlQoUDADRqjerkHs2UdS4/ZypJDT6kztywwLGLkEYPgt3Zs91OyUD7tm3vTsQw565tnT70zNIjTiW1aLoXNTYDeWKUoEEkqR58DvtC4Nx2EkwO/So4FDvkKv7OAKcV5SaBiGS3avY+mgfkn4cj7EUBLsWz2YIY8mhZH0LyGXenOuQC49rR4oxFkTdfnWmQvXXdO2jBSISXoOF0yNFoy8G+3LTUePK0DdglBlcMc5dF/lHM60eT83WkpkdnK8HzCq/nvfc3oDLKJG0rBbs4eowopPCGFuNlmbWdR6u2lVGjDM9WDpcs3307+SalxCR+vGM/iQNNJXDfOea0Dgspz3ehw2A31D8vWZqTzQSeTMLE//0q1Kaf4+xKPbgo1xx6KnT/cR39AsbuuDJtpGXZ24HG14JNXJ4Hh1dKhwXQk/WHHkTC9nWYlmWduMQDLPYEizDmkt+5AOHLnJo6jm4aEoSAkm/JH39dMUjc+6DEkKH01JFc1kIFENzUc6M0LEWLpXb2K7xfKuCYLxDDLNSKWnAxSOL2+VtxLFVSd5j98Y1D9Ja1wh7Sh/dCgVzfnHcXXlS3K9jH1li9vofoiZAbmN9GqoeUpQsg45yr+EwBycbr8hCq/TnNA3lCvhc8WryiQtI2xBh9pSbjUx/6kXhZFZG1A0bMfU7AIo7JyYCISue8uyB3J2XWhZ/1/LZvVu85ETaQfJf1y6HDxZiR5n6jabsunZZYxTM2EsA7fesW1lliFqBitCTK/FSz1SZdTNWGLF3u1AQn4IkCWLY0RDl8FKRiZsoz50Q3ltnjI4UReMKyTT9wmLb+kqnIHbeXeVUx1U4oeJx8hSQy/EGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The \"harvest now, decrypt later\" threat is one in which ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Encrypted data remains\nat risk because of the \u201charvest now, decrypt later\u201d threat in which adversaries collect encrypted\ndata now with the goal of decrypting it once quantum technology matures. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 741,
+     "file_id": null,
+     "start_char_index": 547,
+     "type": "char_location"
+    }
+   ],
+   "text": "adversaries collect encrypted data now with the goal of decrypting it once quantum technology matures.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Early planning is necessary as cyber threat actors could be targeting\ndata today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch\nnow, break later or harvest now, decrypt later operation. ",
+     "document_index": 4,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 771,
+     "file_id": null,
+     "start_char_index": 518,
+     "type": "char_location"
+    }
+   ],
+   "text": "Cyber threat actors could be targeting data today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch now, break later or harvest now, decrypt later operation.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " It is especially serious for ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "This threat, often referred to as\n\u201charvest now, decrypt later\u201d (HNDL), underscores the necessity of acting immediately,\nespecially for data with long-term sensitivity, such as government secrets or medical records.\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 15",
+     "end_char_index": 727,
+     "file_id": null,
+     "start_char_index": 512,
+     "type": "char_location"
+    }
+   ],
+   "text": "data with long-term sensitivity, such as government secrets or medical records.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Unlike with encryption, where there is a threat of \u201charvest now, decrypt later,\u201d an\nauthentication system remains secure as long as the cryptographic algorithms and keys used to\nperform the authentication are secure when the authentication is performed. ",
+     "document_index": 7,
+     "document_title": "nist-ir-8547-draft-2024 page 15",
+     "end_char_index": 1097,
+     "file_id": null,
+     "start_char_index": 843,
+     "type": "char_location"
+    }
+   ],
+   "text": "Unlike with encryption, where there is a threat of \"harvest now, decrypt later,\" an authentication system remains secure as long as the cryptographic algorithms and keys used to perform the authentication are secure when the authentication is performed.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5307,
+  "output_tokens": 509,
+  "output_tokens_details": {
+   "thinking_tokens": 215
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

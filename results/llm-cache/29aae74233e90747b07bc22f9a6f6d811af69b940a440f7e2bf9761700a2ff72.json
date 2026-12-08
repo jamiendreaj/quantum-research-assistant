@@ -1,0 +1,115 @@
+{
+ "id": "msg_011Chpa2KAWPXe2tH7DNy9Vo",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSgwgKEAgUGAI4AUIIdGhpbmtpbmcSDEeixSQfZPz1hMEHuhoMYoGl7tm8PSz8258LIjCnj75GD8PQAC11LVZ1a0c8Fea8BdUDuGrpob8CowAU5oZ3037vdqspDOnt8pKKu+EqoAeQGcs5cUH85q5HetRhT60qszcgGwQqDlaGjJNsj0VuItAYG/BGjYRaCE5yeS3MmV+HEoUqUQ0FcHnJNA/aLo2+fByn5huKCWOUC+m/XaIZ1UrRblTxZ6IVMomm40vbJPgGQ48VcboiFdAo4u4R7bzYRqc7O/8LJyvEY5F7YC3NkaWRVW07VbwXonHHfG6SQEGyBB6xCdEkncXaQ3JpQK4fqsanNTVJGxS4okkzJEHz0mW2i4HOKRsskhOx8vTgG/Q1SsTqnCek0UXBDIm5ZJAYJChE9TNLsXQNu1zOZZTP776dYYfb0VnbJxK81lUzyeZMOrW6ZdXiuFnF7TMeEPWP4u0l1LHpnjffylVDDMlYS+6wb013EFhf/PaUreem9k2vzQN8C9ay09DLNK15vHwKooh8jZrm3Y98iJE/6enKebd3EtVpakGU06a6y8mzwRCyvifpS8hJ7Apv/++r1zCWAs4NMuMvFN5RW9jiPFsLhp3t8i5UgvpT8dL/XWVV1ZH4OL89MLwMoUuGY7BMabH5i38Qr+LjRObRpQYZV/X0zDmCqq9HrxVCivi5R/WvIsGb4S01WSTfvh/3yRpQ+wDEOWZBnJWwt53nTqtTtJSfFD1GbMdxuDmipdCjem2ciBkFxHPXk/mFYjDSbFKuDtO0UZrfS44ysAPmIXTS6Ff6QP5w24fLJJpa0H6QKDQZsJ5F9vGYJYCzqpNxhioTnkm9miXDT/oo/PVn9bfp4H7jnWesCSHRU9Huy1p2+VEhbZ1rv18pNPp94STkuBO5oa5JfL8zrnmZCGOhLL27PFs19J1Wvbj+oCO7PiR5/9BbjA6AxygibaiQ7f7FB5KOOLxFmZsMsWYXTP0+EWeqypKkBPS6t/CQHDMMF3tScmyf1bPiGqhsr+vEicPbTCX+PCH+HDcn+zQHcb8TeM+dIeLsud9tzcDmDqvOthph3b7LjSHZB5GPOR9s5PgfBL1wci1ouEwGrPHztBinJ6Zo0/f5rcDaWMHVDhkuw7dqbEeBTAq7HjtQbH5QKOPEZ7cm5o/QNxLRCnr+ZsWb47fXiNoVT6sJlHxkFC0jRag6C/DjEAFYAhvxNMniczUmIm3+cjHe8OeSyzdx+NdD4/ES5lUZcWxvE0F71i/YKFM4uDqlS8eNRRHUbbcgxLouyOza7YBEWpcf8njhUwkrf1oRvE0X6hFHRbvIvGUgumgjx4AtULyEWCNrDrX2FLwg/9/B1pgUGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "CISA, NSA, and NIST ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "CISA, NSA, and NIST urge\norganizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk\nassessments and analysis, and engaging vendors. ",
+     "document_index": 0,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 518,
+     "file_id": null,
+     "start_char_index": 330,
+     "type": "char_location"
+    }
+   ],
+   "text": "urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Early planning is necessary as cyber threat actors could be targeting\ndata today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch\nnow, break later or harvest now, decrypt later operation. ",
+     "document_index": 0,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 771,
+     "file_id": null,
+     "start_char_index": 518,
+     "type": "char_location"
+    }
+   ],
+   "text": "Early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". To start the roadmap, the authoring agencies ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ESTABLISH A QUANTUM-READINESS ROADMAP\nWhile the PQC standards are currently in development, the authoring agencies encourage organizations to create a\nquantum-readiness roadmap by first establishing a project management team to plan and scope the organization\u2019s\nmigration to PQC. ",
+     "document_index": 7,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 786,
+     "file_id": null,
+     "start_char_index": 506,
+     "type": "char_location"
+    }
+   ],
+   "text": "encourage organizations to create a quantum-readiness roadmap by first establishing a project management team to plan and scope the organization's migration to PQC.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Quantum-readiness project teams should initiate proactive cryptographic discovery activities that\nidentify the organization\u2019s current reliance on quantum-vulnerable cryptography. ",
+     "document_index": 7,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 965,
+     "file_id": null,
+     "start_char_index": 786,
+     "type": "char_location"
+    }
+   ],
+   "text": "Quantum-readiness project teams should initiate proactive cryptographic discovery activities that identify the organization's current reliance on quantum-vulnerable cryptography.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5462,
+  "output_tokens": 438,
+  "output_tokens_details": {
+   "thinking_tokens": 145
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

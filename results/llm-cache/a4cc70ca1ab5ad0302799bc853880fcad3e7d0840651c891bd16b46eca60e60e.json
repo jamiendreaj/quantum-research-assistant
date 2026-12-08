@@ -1,0 +1,75 @@
+{
+ "id": "msg_011Chpa1DLF5gnkv3vPk9bYR",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS3gYKEAgUGAI4AUIIdGhpbmtpbmcSDBktYMycjwKQeJzdiBoM6EreN8jw0LQOWOwjIjASYHSXzLWzAf2URBEOWBQbWAmD/vOj3CDxOTmaqOUTbrJ3sSBT5OgbjMeCbwPIYKoq+wVznHNTG0/QTB3MyaJDVr91af9oRJg+mhBdsOa3UmcmlQdFdrMppdgZAR5INdsjyBwdPseiBezvcPQ6y/Zefa1SzqX94KtGqKHGhRx00YNy+AZgTWJ0U3L/QOHnIIP2WhbIk9h5cFxvFa+YPtWsao0Ck0d428JSf5g6wnZrJYolQTKshRngpVTYyszzBrYBBjLWXDzsKYBBV8f38dPR7M358yhkZMTzWmNFMS7xeiX/2RwTvsn0545+tEs9XTq7K9rN2qf0Nez2tnKNYrw9v8lOjYY7a5miYnmVHTf++z+kkF4+o33g3/yQIYW8EYJNzMdt49RkRREbZpFE2ICRfaQ7Ut/spZRZ4pMnVBTUIZKXMEbBm1P/0JLrBmr/XUWa2Jhr2q1qhD54L+qFAdJk/AsJDi65ZibxWjf3sDK5G/H+vHkhQM8WNd4WSxMQEJ3Odrv1+PK9c9Q4/w79fHiKVuQbSEz5R/rN/dkPWhg93aRtQtkde9TyeGShMeKeuLnkEv1n9vJAHIrHHNb+t39dGlNpkc9Cv9BKO+sArz7SD8rL4n6JCfTaspeKa1mYGqg8bQ4BnzdBWbOYgbb/WrXNI4txaYO4QgBC36SxlISzWzHeV2QxHsfhxQzmrbKsiURxiS2ZvASbFZ46ihy1rxBTbFk2njF/V4AdsMdiq5C2h3ixDcukNZX0OaqHJz3/wV9q2heJWTN7uPGQGPRKIXkdc5NwddIgkZBVug3W1XAFRctwyqBw10z8xNiuTSkoLE6Rls7husYeS6z49mXstcoK0CKE9uGumIsEmmHAiWPpAcyxNUj3z+FJT8kEtH+WRhPlBzUeFXr3gqsUVS/LBLuxUTxexWNQdrt7qUOP1k/cx30jDibwUxHjeWQX0Gj3rb4+Y6+JRfOft3/6KrBNBNHRuIMjVYm5fnHR19Mgd+To6KPfs/WGenNKk0/d7wyrHnAPzDUxDBMZv1UhtrJT4gvsWvhZR/0sqX0h/i4hFJhLjePxLsJIsekhV4wP+bmPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "In the ML-DSA names, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In these abbreviations, the numerical suffix refers to the\ndimension of the matrix \ud835\udc00. ",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 814,
+     "file_id": null,
+     "start_char_index": 728,
+     "type": "char_location"
+    }
+   ],
+   "text": "the numerical suffix refers to the dimension of the matrix \ud835\udc00.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.\n",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 881,
+     "file_id": null,
+     "start_char_index": 814,
+     "type": "char_location"
+    }
+   ],
+   "text": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6171,
+  "output_tokens": 198,
+  "output_tokens_details": {
+   "thinking_tokens": 77
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

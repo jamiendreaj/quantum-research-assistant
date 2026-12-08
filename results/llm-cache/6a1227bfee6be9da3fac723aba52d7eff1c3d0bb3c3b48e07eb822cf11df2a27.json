@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpZsmgCTfRjF9de1vcXs",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS0AcKEAgUGAI4AUIIdGhpbmtpbmcSDPudFnz+8wxdNKeodRoMYY5fx2OPHJmWZJmuIjBxjwn2nXqkxiSutI6FOV27Z9romBcWQ4qEKSEdX11pL+8ZUKRPnyZZAc+dopJ2vfEq7Qbcdf0uf3AQFjW27we5lM68Pmi+WA67/mH4Vs5NvgnntRv30Z0ckIDrIBCc5g29BrGUzz9uHSqsBYJrlWe/a6aVHAOre2Jrd+5wIGXxhyhin7nPIh6lyhVFvYgiog4vV6ifx6p7zn6+TFXiH/GsW5vQuWOkmUr4XFRV8mQn8uqB20rdo/Nq9WvPW8c3mOJuZe2IZ1Gps7ZdbLYHSmIb+TeulVc0FpPILWkvMAJXzV6ZhtRrXD4qiqGozFoccppK/DMWghR2C2XShWhwO+6AR76lvTemlVydDqTANhbpx0ddFD67qJuSpBoQLcryZq1bRN1otlVGKGVW3YNvs+Ua/k8WSLgExOd5DP/jyKUjBjtbZql1KYXFgvmJqcx7USTEjXpMpAOGnSl9MuyO+Za95hsTxZiMWhRSvk9sCZ+yIwT9+f2xOg5lByZdE3hcRw28gi864bJ7vVBKBCx2JF88o/4JQ8XahcdXLDGZqT4n96VCnEqO+udR/tcvLc/zXAa7Ia2tl8RmlFV2XIf2/Brj8/QJmFcYAUps+4EWTZ4r/Tl0xd/347UrCAFsLbNODlVoVsAzxyUwi1OLvsTZE8JQoYR6Bbri2UUmWx78A7rNworV7I6G8ju585D3/y6Uop0+YKg7A1lbM6+sOIUkn+VovhiM6pQcW3jlnICehJ+LuW8kxDP0CYsMJO9nyEqHPcYLtAIZjH1Rc9e1thCibmyPHF7mqEh3ob++lyno3LOSQ9qd6SEmj+lNW0nvMl9MIjf0Gsz20z4x+1P1ILNsSvYCK5OhdUTojdgX2UObH0msZcd/3Ba0cYSzA1DPwPXRkisudSEwfUJLdJqxc4xEmcvtQ4ZmN76pHl/MHqjBTqOKwCKmT9aKmAjeDp3gx+1reH4A6G6BxUUtLfbh+/Hiw40mCAfI12O74DB+c6oZ/R2ukiLT3ZhWSHfLMQaH35W4dC9s4l6iKC9EEkIvuiKB+Hl97E9CmLuEJO3Y/s/WC9iQ8hN3+92D8UoWXoH/zamaYhpGG5rShtSnHKVXPiwHXkXCUX2qIL7reGT2zL7l9fPkaq8i7LQxpBbXOWhVvLl2mxao+VZuKeJ7GyxkZGokNtWFh6Tf9gTKmJwj9ElFypWpBXV2tUGdyEUXbZ12e/iPFD5OtU8drzHFdevkdMOynw3+GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The final NIST IR 8547 ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "It also supports the\nimplementation of Executive Order 14412 and OMB Memorandum M-26-15, which direct\nfederal agencies to prioritize the migration of their most sensitive systems to post-quantum\ncryptography.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 4",
+     "end_char_index": 827,
+     "file_id": null,
+     "start_char_index": 618,
+     "type": "char_location"
+    }
+   ],
+   "text": "supports the implementation of Executive Order 14412 and OMB Memorandum M-26-15, which direct federal agencies to prioritize the migration of their most sensitive systems to post-quantum cryptography.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The report describes this alignment as well, noting that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In alignment with the requirements in Executive Order 14412 [EO14412] and OMB\nMemorandum M-26-15 [OMB2615], this report serves as the initial step in a broader strategy\nto manage and guide the transition to post-quantum cryptography. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 9",
+     "end_char_index": 473,
+     "file_id": null,
+     "start_char_index": 239,
+     "type": "char_location"
+    }
+   ],
+   "text": "in alignment with the requirements in Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615], this report serves as the initial step in a broader strategy to manage and guide the transition to post-quantum cryptography.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5293,
+  "output_tokens": 338,
+  "output_tokens_details": {
+   "thinking_tokens": 123
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}
