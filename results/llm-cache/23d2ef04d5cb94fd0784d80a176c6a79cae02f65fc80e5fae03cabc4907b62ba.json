@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbfXuNQWiTRGZ7kkMhK",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSmgYKEAgUGAI4AUIIdGhpbmtpbmcSDDjG/vrEa9VrpzJ/HhoMsvVrqGv9c5C0RVW7IjBZEDcEdWfTY6+7Y3GyHDyHOhFFukegh9NBOeBLOUTd3KYahqGQfBO0hGNwVAI5Q/MqtwX+b/UeLUngL5VOLoqLSZH7h33xIXUzsVL/4Ui4aOJNEkC8NIeLmgs66v3aB7C9TNz8vODvJ2/0tp7iUFv+tz8Llh2rJioT8w+FK4bnTCKk1c6kqwy3tIQ6WI8DfLOkyCtz3gswf1X2DGmYPhGAJ3q9yxQScL2qsF2E8Anu8m+9lzG7yyWQbm1bIiuF6+bmgbshgqSgxXs0d7GqaMt7bpzYmnylP+jjIqKYem2/2eNJOKwDwkFXXO5BuHyESWZrxJB7VaV1XuLkpHnuS1nMyb9dtbMtx25Tm8f3mMyK26tuoTCO20LfTfg3HWbV45YQ0Dl+ROfm35HroJNSKvuGqYLOswIBLqTEnCwNnKnkjBZPkhBErSbPoTwW5fAO5DwxigIuR+nU/jaFOVhj8LYT2qHtgAzyXXInDZav0b8NAqAr7YPzJtiZVWft3J5UZwM1VIR+2ScU0uqWzfca5ixZuk6XqW3gn5Gkn9IaRd+scrvBX0PQp1bSPCCyP2xw5oU5bRp9UrOJd6u4pytqSx5qAAW1YALftcuBdoMdZM+VzFi8EDg1FFmT4Pd5VpjqEk3KlnbuWf9MXb/aDU5loSTirNaWJAR5Nj68o0PyleVTPJPAoQuartRoHm6O2L5vsptZ0PW5fjGELxHHcX8pYD3NyENtEplN3Qr9gXZHlR8+WtVq6sYE8nLarvyLzVLGlAUJMUs/eFE1nLZVjhTi0eoX02rtEDL/Hx8VNE20VhGfNy5bt+0rS3KmNNW0Z43rg6X8M64zoyOTDSC0cok6jjwkAYaeSh7BzVBzMRm3cIAfAMGe7Wt9QJ4Y1aEnU/YHUvox305BbWffRbUF2EzmnFuPJA6xhtQemG5cxioFB3/GYURGfoF0UuqEqAmKG5l11OEJ9TrOn4kpw8dXR1Bho9queFrjtfeZdSRUCxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST selected CRYSTALS\u2013KYBER as the public-key encryption and key-establishment algorithm to be standardized. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The public-key encryption and key-establishment\nalgorithm that will be standardized is CRYSTALS\u2013KYBER . ",
+     "document_index": 4,
+     "document_title": "nist-ir-8413-round3 page 4",
+     "end_char_index": 1081,
+     "file_id": null,
+     "start_char_index": 977,
+     "type": "char_location"
+    }
+   ],
+   "text": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The primary algorithms NIST recommends for most use cases are CRYSTALS\u2013KYBER\n(key-establishment) and CRYSTALS\u2013Dilithium (digital signatures). ",
+     "document_index": 6,
+     "document_title": "nist-ir-8413-round3 page 61",
+     "end_char_index": 538,
+     "file_id": null,
+     "start_char_index": 396,
+     "type": "char_location"
+    }
+   ],
+   "text": "The primary algorithms NIST recommends for most use cases are CRYSTALS\u2013KYBER (key-establishment) and CRYSTALS\u2013Dilithium (digital signatures).",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5647,
+  "output_tokens": 239,
+  "output_tokens_details": {
+   "thinking_tokens": 62
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

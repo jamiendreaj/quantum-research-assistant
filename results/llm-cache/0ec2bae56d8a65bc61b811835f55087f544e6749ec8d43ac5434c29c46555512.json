@@ -1,0 +1,140 @@
+{
+ "id": "msg_011ChpbczLWwueE5D5EJG45M",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS0QkKEAgUGAI4AUIIdGhpbmtpbmcSDBlU15hRDThtCkYkaxoMsltmgv/88L+43SY+IjCkSj+BD+R7bivxynSftjOyccPT0Ylh1C81xQSgTCoeMP7PhBbs7cLA8xOWvt4hOr8q7ggUQKbjthQIv5cskFxQEcC+P3txglbiDV1LU4w9Bh1XmZAb13JGFsOdf6SkBnSTe5qsA1Ypeh1GVotyHnUHHOLybOPd9UhhYutd01D7FImmMF9j3F4bcAutMlMjFFJ3ujmC/Yct0BG3XLFZ5eo9thEDW/oe+0qR4LVsu1NC7DsMmIuGG/ShTFSsOeFawovO4FnShR9pqA+mtfCg9rxHdMTyhfV88hC0aYaZMKjrJO0tcupArlU03a7wcFqDJvuZPX1wa08W1WkdFPd9kfUWQpKjoACgEVqg8cByhjh7sWr9X4JuzqUSed1PDblKzzabN6mBjKsiJpSIVSSO1CaedmCZMphd3Rrc0IkPZYW8OknLYps6mrLIZltHvzXUbVBOSYcqp0Hz8SdMA+u0xQjNMvF96JACDyQYYX2WQqef1MQzTmw9xV/UyNOSOUm3+sY4FRpqieeWc+hXCtDzBdvrP0iB82gfHJnLe0ug5unUersRk9gWvMDL6Fin6m9beFk+6gEIT5Ft4SnumxMEmc8kocB4tcoJ52SZyXSHTdQXM4Q1Z5aBJt0WQzC9/2hqvNwg7ZhLN/Yf50gHHEnY4a5a9adc9iy4UU9TIvIVynnONWSdxIs5eDGrxKEfhaall/n/eoMjYuJkgLKtxSiLpz2sEPR+l2g2IMH0perTSX9Zz6NzhG/0+rRb9TPuXTfVI0cz9mnJgW6MWrDbszVrJ8sFtN2gdjJ/27TBxUcLSm2N6EW8bTPgI6Q6WqeWiZSCCgKhq/YYzRwzid2Y6lFdqOG51kqV6hPe5mVC2zdjPKWKB3F4oipV32O2fIajJlHZgFWxo6K0KRt9LLOaYAGYTj6unbpuiVpVWJl68MtWcXdRUCFniszcG/TVtsd8v3uDtsyHGA9CMSdvT1xn+jIuG3ctfAR78mn8xuctKRObrEglG+NwtvLa3jrEHIWsWd7o5Ek+NM3bORK+IAURJmiBk4gq/aZzMvabLA9LyMXyC9axNCsK5YNsMmok9awuMdITez5qasdyahr8rRxmG2aGSDk++0l1VOtncOvuJd7lu9JTuLBZ1SXxokV5xuntH86WVJX1ZtcZwvXXZy3YepkwStNZZi0trPIC51XlAeQlKCZhl4TdgflWmJNw6aw2writcdKrWuO1Nd4Tcpa3s3ixAj9Su3evztLwDdFOjvsTDeETbT+s2mgc8B6nwV+uS0Q3ZLy/cL0IjoG+6LehgU6fgZm9DSBVqmD2kKaYgVt4YsITOQYXe4QuhC40puS8uczdVtVU31CD0CbPH1H3et02t7XAToLVO02vS0IpPGyakWAqKryhgpbivQKI+25NWjTPRWnrKae265IXwZWv6In6OSCLvN8KOeEk800IAbS01R+dEw5QO+O9fi8ysoeYynZeCohj870ltVLdlEL6mE6Pj13rnkFMsiNGtlXXu2U2QcVwxUnJp6qTmQdYroV0KvK3D+XH4h0kV5OPvn9zK/Z63NdnipZyN6lJhnU5YZBJZTSYIFEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Under the final NIST IR 8547, ECDSA with ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 843,
+     "file_id": null,
+     "start_char_index": 483,
+     "type": "char_location"
+    }
+   ],
+   "text": "\u2265 112 bits of classical security strength",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " is ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 843,
+     "file_id": null,
+     "start_char_index": 483,
+     "type": "char_location"
+    }
+   ],
+   "text": "deprecated after 2030",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " and ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 843,
+     "file_id": null,
+     "start_char_index": 483,
+     "type": "char_location"
+    }
+   ],
+   "text": "disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Organizations may continue using these algorithms and parameter\nsets as they migrate to the post-quantum signatures identified in Table 3. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 224,
+     "file_id": null,
+     "start_char_index": 85,
+     "type": "char_location"
+    }
+   ],
+   "text": "Organizations may continue using these algorithms and parameter sets as they migrate to the post-quantum signatures identified in Table 3.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " However, for federal systems, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For federal high value\nassets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15\n[OMB2615], the continued use of these deprecated algorithms is constrained by the earlier\nmigration deadlines established under EO 14412 [EO14412].\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 483,
+     "file_id": null,
+     "start_char_index": 224,
+     "type": "char_location"
+    }
+   ],
+   "text": "the continued use of these deprecated algorithms is constrained by the earlier migration deadlines established under EO 14412",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4206,
+  "output_tokens": 462,
+  "output_tokens_details": {
+   "thinking_tokens": 226
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

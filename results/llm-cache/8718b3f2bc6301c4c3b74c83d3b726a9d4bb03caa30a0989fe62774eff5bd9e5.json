@@ -1,0 +1,60 @@
+{
+ "id": "msg_011Chpbe4jiB7ePDsYufv4Ha",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSuwcKEAgUGAI4AUIIdGhpbmtpbmcSDIIfxxEuYu1iN0gBsxoMgth+rEYRMva9tNIHIjDdxaj8ofS1HwwzUceSIekIJ4ciRNNcdFKwAEXnQCbw+RzT3F6243zn0MV8jNELuU4q2AYfSwxSsp1U1lV9YdTBZjrHtaHvXgAN5OHSDOET3WR0mqfNt8x+unctSV8svNPChkUrn1A8Itf18BVlqDkIYnSeoYhPWuytgbUvvN9fp1peRgaEtBcVWAOHs8aVTCdV/HxXGTBNAsbjtfxrx37QP6aYcrB/FaOLb7xhNHCiUf9tWzdi9jadzYpqwlqv5M9CyHYgiMKOSWuJF0Js8jKxPqn4Zp1E/s+HfaXBd49EOqpNOkvq9GnEOunDG5KLUkXLo4PSrJYDYgIGkevW94Vqf/5plR8YvvPQIBLwZYXSmlHt8e5e77VmW8l0V4N7F/T1HJcBTYuXsDo3R1R6ls2pklNReIpP6lXqIzg7KM2B7djuvv/neJCkgFvkn7yWqbkJ0gaU1GPquIk/Dgh6HARBBav0Dic7yXtzruSIMJ6ZrWDeOP0EJq+slhqevo0oGmDhrWeZ+a7HXBvLp5lLmbVI2wWzQ+IuPjRqJtd0cl2qi644kAuozVz/68H2gy0Rh2iVxqQOtVPiSGYsQvcJpwz0mqfVMWNP4/An3SAz6MeJaE+nmHzqkdmBlcSKrYKdqZZXPY3mvGNoGTIo9QfiWdYR2rFyKWvVm2yaJ+Jex12senqtUgZxFxYhNXw71RCMu24TinZS2aiE7hjIihh4svS2suToVjHAVXmlKjJyO9TZsBCcuDj5bB/UgypQqpzGaffjsuGbeUv+18rFYHnp8Kl0l5Z+Mmp/82F78418W2JZ7+08Yc08LmrIOfVl0zwsqO5ajDQumk0Hf7uFd/W4BG7om7ch09ZrO7pDpbWjNNYt/eaMw0MHzrn4RbovBJBTRJIunQCsjxING0Puhtn14lBt5eJ1hFsch7JDi6MZ8MZ/EiutYE4vlWwOU7eaBGAs7c1K4QkAZ3B4WVsc7wSaFLavwO+mUgGi9F9+9IQg+TbCU/eOV+sEdK1knzn2lEFSLQZ2/oQLH7xLgzOkHLjVDOunS4K+0DcZ+QAVC/M2WZuZs6a8Pmzl/xUcpitS8hie+dlOTzjcqhBy8+Kv611+JdfB89wMXlzbIioM2EOQ2rgqwwGzp3o5jzfhRsT2KQlh/lf/9uVo5V0l3fStnrQVs+AaEcNrcQSaIdN2T6WGw+m5LtzRXCSd0iuP+OFLGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Security category 1 is defined by a key search attack on a block cipher with a 128-bit key, with AES-128 as the example. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Post-quantum security categories\nSecurity\nCategory Attack Type Example\n1 Key search on a block cipher with a 128-bit key AES-128\n2 Collision search on a 256-bit hash function SHA-256\n3 Key search on a block cipher with a 192-bit key AES-192\n4 Collision search on a 384-bit hash function SHA3-384\n5 Key search on a block cipher with a 256-bit key AES-256\n4.1.1. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 373,
+     "file_id": null,
+     "start_char_index": 12,
+     "type": "char_location"
+    }
+   ],
+   "text": "Post-quantum security categories: 1 Key search on a block cipher with a 128-bit key AES-128",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". The same definition appears in the earlier draft of the document.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5482,
+  "output_tokens": 233,
+  "output_tokens_details": {
+   "thinking_tokens": 120
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

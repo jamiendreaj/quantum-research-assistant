@@ -1,0 +1,95 @@
+{
+ "id": "msg_011Chpaqerz4vNsZmzbEgAJ2",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSwwcKEAgUGAI4AUIIdGhpbmtpbmcSDHe8narS7sSXXE+gYhoMD+PxAaIZDx8CzlYtIjC7PyyyzL9xn6X8oMx+T6P+UGTMynQHj+j5cbKOXDzCaoZVydGTOIHhUzIobJzcQakq4AZTUuMFKVloGaKsfvBGz8MqFhVN76hvDtMA7BV1nrflJ9UIMIjBoLIPkzDvNNvOsmQwd00yOaceqGJZC2SBd0ItE+HnUAGNL8rO/9kiB/Hk45RhQvEUdpUsyHUpM2N1ugWqkYlXhnhyrcrMbblfVF7vbq9htqQKkYML1wN8Rxl9tDfndOQHctDHGyY86Br5gyKjQlrfFj/IlVlgFou0Bzz8iN0Es2nInMpdYjwoEZ+Dfs2yPhUaRmVHSJaKSKavPDCR74s2i140vkaVL9TjAWbKk85cayNj7nBIjv1bu6f8n1+9uZ9EjLpDL8zbMacV7NPgm1JL6o42pImmcvCiCEt4+wNADvE8yXiZdRv7QR0PtNFLJHG2zqq5+b9q5uD6Ku9NfJ0euettQk7qduQ4sx861Tq/WNOZFmKy6HfoVWAtjDO/CiA5zeT4WWa5JdkGlvGQcFhB2vj/ZQ4SmssGRqbhJ2h/55nynbMY8v67EFYC1EzfoOAEiDrOZv786dMO9jJA+4X1AjmZA3LCML9eE6VnSJuvIVqVv82BYKJGTs5w4WC07ohUbYpKYWrr9EAri9rinQIlna+QUN4AGm+4x13TKOJ42r1XtVg3PGJ2tIbTr6rv1/CKZlj9oQfkgge7JF07p7JIJBOQriOGQLE9JY6swfUtiWocw2170H1coOzzeWTykNkxvq6VROXVyULqiQ5pbZdXKhU/kJvIe2b/Dt2Sk0vkaHxF8a8dDWnr3erwocXSEkRbZAn2vD6zVG/fU6d0GFdJUBgyQI/+J+xXMU84OvOMK6KQ0TmF82spPvK9+XWazt9SBgusQ21aQutw4pX/CmxRAORTRyTCFWv+x3g4Wt+IlkTlmKtzJUuhtMM3X8z6NZMt+OV+ig8vGgmBp7B8kk62aJwAEcWcJ8bd+o2sWWwDccDnl1AVArArnr2PryMfJBjBvxH6Pk8JuN0gMUnU8qO8ggs+nmzgAGuktIgmcYX4YN6L4kjFuX5GC0bKRiaj43LPdGqdyiMde9vDNE4MAjFs2k6J8znpLrlFovDfvhgqwt8/MELIhOyiYeQ+irQNF9uzzfkVjBYcHEufuPsqpOw6b86NJj7Mg/iYt7MCB4KpxCeYXJ6lzoOIwIqtyp1cfA87kkK+ro/ceHxyvaQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "CISA, NSA, and NIST ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "CISA, NSA, and NIST urge\norganizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk\nassessments and analysis, and engaging vendors. ",
+     "document_index": 6,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 518,
+     "file_id": null,
+     "start_char_index": 330,
+     "type": "char_location"
+    }
+   ],
+   "text": "urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " They explain that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Early planning is necessary as cyber threat actors could be targeting\ndata today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch\nnow, break later or harvest now, decrypt later operation. ",
+     "document_index": 6,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 771,
+     "file_id": null,
+     "start_char_index": 518,
+     "type": "char_location"
+    }
+   ],
+   "text": "early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch now, break later or harvest now, decrypt later operation.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " Organizations should also ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Org\nanizations should also begin to ask their vendors how they are addressing quantum-readiness and supporting\nmigration to PQC. ",
+     "document_index": 5,
+     "document_title": "cisa-quantum-readiness-2023 page 3",
+     "end_char_index": 960,
+     "file_id": null,
+     "start_char_index": 831,
+     "type": "char_location"
+    }
+   ],
+   "text": "begin to ask their vendors how they are addressing quantum-readiness and supporting migration to PQC.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5440,
+  "output_tokens": 364,
+  "output_tokens_details": {
+   "thinking_tokens": 124
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

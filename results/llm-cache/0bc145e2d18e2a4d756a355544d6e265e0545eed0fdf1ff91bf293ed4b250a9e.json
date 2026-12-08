@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbjQGM4FJxZwCWe23yH",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSzgcKEAgUGAI4AUIIdGhpbmtpbmcSDCNmM4YGGxpOdY4hDxoMbCXIkm8E5Yc3pIA6IjD6RaNHqxmHCWIvBUao09RQqQLxba5/OQd3Zi4KbJO/fj+alTdB7F0a/r32+1LfV7Eq6wYEsmwISA9I/IzVQQnscPZ1C4116B0g+RfD6ZAJHnPEZmkHxji4TIv9KXg7JZoUxZqNM7lesBqjZtRSTk1uKdB04Mruc/q6qipXaeCw8i8wNKirk+stCpipjnPiSN6c7fEXEDuTvNySB0DuNGcJlx4s8BYaul4DAbHcn4GPqalYgjoL/o37FBRhrC4PHCAEhAl1+1DN6xUCVLMljWdoC6hZZDnZjG3pFQUbZz98eEGS+QzisHi55SpFfz8ElmBU4IkGwYaUHh/jaDmE9s1JOnolAxIp8qNP8DXRHcaCrSOKA62qJTF9W/Px/8swFxx0WToC8yP3/4mWr6E6aOXRttLLDibaeS1LVMyGEjvToXJdLfDIrYV2oMHFGbyfWQegI4TINj/WDkbbsLU+a6kEAqZ1PwzPw4Gm50kOBHldI+IAhEdKJ5rxONcy2eKey1Rv9sQp4FkXcZeojcdOfht2qIZwb2Ie10+sPfM+pfsuEbcQvMTWZHZNmPPucDo63OJCZokbGBr9I2PFg3yxRCVJxscmYVGgAguclUR+pLbV7P87590RjMhiGSBrPUeiJs7toBfhZI9111cI4a1jlnT/xM3NBq1CzV0vG6AVyIBP7elOGispY1dnQZJIY89KXFrukq7mfrC4wUYCiceKsWCPanPq1Cyfr/jpYSc+1ZAY9OyW8EuK2lWrbM665l0/f/uVeI/Wwcz6OJN7buuRB6klT2Z8hlPPP23lgS6QhlEp4JXAVsQ4uXnf9cIxWvGUNchm6CZMHzI1jhdtVohoVB/vA78164qqMFlUGkg53QrqFZDox3OTX/2+BRjVjCUj/nfMhMs4cY8TMYCWx/pjM4YTqSS2bEq2T7ugpsNnxeqjk39vjj7SVLpPLihQMKIXMF6Znh7ULe7RLIqiuDiaGpgG4TtKUFSdxIJ+XVtEvc7vfz0zE1SAfNxJ63YmoCZV0pQj1aBExV7U2D4vqZ2j4rXKN/1kE13sVPp0nJBZvnlmxGectrF3zAsTCYjfQ6WeDDWpiFICSjoPJEId1eRXHIXQKYAvo0uqLLw83w5VzPKO/SwAy6NY8LFqHuxfB4/kL8f+9GXv8umDrfC1D9l+TID9qAmqdA4pXuinZIe8LwaP/L4rultHQm3SpFuSr1/YWyAHHXHMxHR2KqIGezbr7xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The federal government's most sensitive systems must adopt PQC for key establishment by December 31, 2030. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 298,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 and OMB Memorandum M-26-15 direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The same key-establishment deadline applies to high impact systems, which ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 3,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 306,
+     "file_id": null,
+     "start_char_index": 162,
+     "type": "char_location"
+    }
+   ],
+   "text": "must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5545,
+  "output_tokens": 372,
+  "output_tokens_details": {
+   "thinking_tokens": 118
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

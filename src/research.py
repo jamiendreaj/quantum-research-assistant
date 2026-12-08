@@ -19,7 +19,7 @@ SYSTEM = (
 )
 
 
-def gather(question, retriever, docs=4, per_doc=3, first_pass=16):
+def gather(question, retriever, docs=5, per_doc=3, first_pass=16):
     seen = []
     for hit in retriever.search(question, first_pass):
         if hit["doc"] not in seen:

@@ -1,0 +1,95 @@
+{
+ "id": "msg_011Chpbj5FMrs6iiWca2BDT2",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSggkKEAgUGAI4AUIIdGhpbmtpbmcSDII2gCrEjlD9w0yMQBoMwbLoO2DCdAaYfRIIIjAdDK+7a9V6ayjALrfVQ7khEeviFsnqD0iT8hYfRdchHZQjE0CnxrXbeq9fV3As5oYqnwhYDAGEwM0pDfWEyr/JY+0ogRONzgrGMBM8HxOSIOzHntiOVhrQ1uUMEV1j6lirprsIhS/2ZmRWKhM1rnfe01U66Zh0QlhylVpkY2vfT4sslSbsKaDtyHFNDa9GZWPljAJOXy8uLLKb71TGNK9V1boVE3QG92wIF51t8vUKLZSXMY7ed5W4XRbWuQJJNhv8DD0jp2TDntkROh54SPGA3UADsU4nEWQgrnjuF3XfWEo9P3l1Y0+ma1uFem1lWt8YdNalJ8PDNuTd7hcgq8JeFpT0vkNLjdaMEmQRekO7o6SwjvbqGOJO5rAPaNktcsFgAe0yiMoe28P9jycFNcCoVLqPoO6VArs/gcxyp6TUI50qxevcXHWTyeD6+ZdlM2U44290rTB5or9L0elF/bG0aOQfcaHNo8BCNT1KPw4pG8CH6x+jultF9hs+LB2pvk0Fa/rhlUfbW1E7VkqTyZdadkvt8WrGj9lJ5dTdtcRwwN+BC2pF022ZNyS/gAX0QA/HBqDOlPDmmSfYHanMH0ZgtwfSkfGLRw5mCZLqIE3PlYIf4qB/0bKER+U76lxeMcTiQtvWfnqxdb+T5Y4onycL5FSUkwQywq2joumQQ+nXpQ1s0vF+XKzeYFwAW26USNHF5WKBUg0RnA+FadfkN2EZbBcTiGfev7RZ8vOVoTwnRKgggLoBWxYaNgWAPxhL1XR+4SwTUX82nb8FnvAsLXM3JI1d5ikpNW+rMUIJQxvxmmkssRCIQCWRrzqgqfffxn2y/f6XclPbMuRZfSW60uqsTKscn+2G58/KhJ7cqH+1N6GufUvqXVF1Azt5A5YqNRBRsgPu2xMAV/1c3TVraJl5lJ5InK2ffXUROkba7+a2CLmvHIWWFcwHzCKKBtm091dg2YO0Gp66v0SILovukVqgQcowhpJNK+HyIYrJJFekbeqmqC0v2XqTU+J5wIcO5pHLnM7IKFz5CXiCwBWiYyZJ/h+jWVgBmeIQ721PStc8OyLOAiKqCw78vGuJFOXuHjx4ePO5wXlxYP1m+wHTIInEnSRXbiSXflbqJXLuE9PDfteN4pWeEeY+tKxkjmSro2qbBU6jYztJjz/wi+bf/3/6j68XiMzua+4MTsqqpwiGUeSCB+Fn3owLlumqmRCwWo9AP5toeAIwZQM7Of9E0s1XRY3XohotGcwAqohuccfCLoL+v1HHqSOvoTz5JpxjM3LSwxtFfnDH+W0yE3W68RCr30H9OjeJSqOkkCLoU2ubV/Lv74MrlYPnBowGMQcSKPKU7ekbgTI2IOBg9JnU79qYdW1cmJJFzBQ/PfxUqRdgSjWphLBjbxqchG/fe+hfVgwp/eomP3XdCgoWOZd01P5oZScreeBKJkiEUf9jKELzTvyCu7cnhPC7uCIGGOUrx2HUhBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Under the final NIST IR 8547, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Digital Signature\nAlgorithm Family Parameters Transition\nECDSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nEdDSA\n[FIPS186] \u2265 128 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nRSA\n[FIPS186] \u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 843,
+     "file_id": null,
+     "start_char_index": 483,
+     "type": "char_location"
+    }
+   ],
+   "text": "ECDSA [FIPS186] with \u2265 112 bits of classical security strength is deprecated after 2030 and disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Organizations may continue using these algorithms and parameter\nsets as they migrate to the post-quantum signatures identified in Table 3. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 224,
+     "file_id": null,
+     "start_char_index": 85,
+     "type": "char_location"
+    }
+   ],
+   "text": "Organizations may continue using these algorithms and parameter sets as they migrate to the post-quantum signatures identified in Table 3.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For federal high value\nassets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15\n[OMB2615], the continued use of these deprecated algorithms is constrained by the earlier\nmigration deadlines established under EO 14412 [EO14412].\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 483,
+     "file_id": null,
+     "start_char_index": 224,
+     "type": "char_location"
+    }
+   ],
+   "text": "For federal high value assets, high impact systems, and other systems prioritized under OMB Memorandum M-26-15, the continued use of these deprecated algorithms is constrained by the earlier migration deadlines established under EO 14412.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4128,
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "thinking_tokens": 198
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

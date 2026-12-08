@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpbfAQ4PXBrAzjgYd1kD",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS+gkKEAgUGAI4AUIIdGhpbmtpbmcSDMtaRPc8RvWHuEOTxhoMdOb+24DQeFzXGapJIjBWOdZLsxBXxiJqrIc/MB4P2hkGSRDGjanDlPNPLoNMIEhAHMSPZxXtMUo3GmgwhdUqlwmTEugdx32kpquaLOXv+svhdjRy8k+SIq4YHHH7DRn4tm7F7ZUqTs4B+npOs2WNqLNMzvsRX+CMEVwXQlIE40pG7X9Lcm8Us+jRtqLPkrdybvMbiInfXrILmilVWskRxHtMqvUKEB+/yX3asJuhmHBcV1QTua2ufpYeE9GGwmAeVxEClPbWfLiAEijY3bQPsMcdtuVTj3rIF1KlkuMqndCVgVnn9cudNw9CoRMlbVsHBLNffyRHzLne9VxUidO1Enygk5PKv62MWxrLsB0cnJ6H+6JcyB8+zJICFoxNk5mVrr+0xGIJPG23M0/cZNGKLfCJjfmgK5E6GaAD+25LgarsHwb8El655tTxOMi7aSKxqn3lWZPREl9fznjqTUI0Sh3NC9HL3kZ7k9INWWboCn9C/VyXyoezcly2Tr+O04ru/L2i5xeB+gcUpRkZmvNC2G1NLKRe/dEj+/BD5BnjyhztyCVtp+Mft34G/FQ/+8tTrRB0XvyV8c3iLhNkw4cUKXKqXSh2tDuG4faVxa2aWzb91dBKEGgtNwbNqwAC5eoZf7kZ8oEe2702+TclU5enmIQzyhHjkVq7BEuuDor5qGXneWFBk6vG64bajsRKKqvhM2DDOu9sZNop0wMUXyTuDdgardl4VG6NOOmNJVVzTsEPm0vUKjPYZbWctqcYJ7CCW8b1t5v+CCkDsUar/LhdZlMWYkSVVVqG6lLGt36qkaz7g0QV+kQxww5AJwq0b/KHWyD+kSeQZhkRv7/CD3q5TQ08fF1KaMWqhy45ahXukifIzx+RZjF9IQuFtrwJm/Gwn3+C4A41qD/qvRq88z1XLSFXWy6H3uMc8bGlcp6HCYc8EgeL00Lycj250R38e3NC70iin4NHyZknMeLTFY+3VH7v1B18LTvt7lhVQlLRcINkuO0DgWPK4Ab4X4f+FGLYmLjR0UyiOUS1i5nVmc4gyuxMRij615/paSVcS1jQ8gk9gHwbvFbxthYJRjLIcUPvxaLdX1+TDYU/h9zKka59jnHja3moz+GVpIr1yIplktot2KtVP0/krhdovm7LWBTo/Dlc/rtp9BhpEj4v10JsVUQO9e3rQLZ/GpzOYySgPlxB/yv8FwmKtWJ0R17lAwyHs8/+fDDo8CZkoZRBUcQ0PzH7lD3bm+mNrA3kbqdRqbxrZRhEKDpm82FyPBX09TucHECPnybsJUE5wbrrK8kZESvNYgqQ/r57gEqhZwLt1VndGyj7NsZuZgoI0H2jtfw4g79Z723OOOQxfZaYN9Ijv5cMONM/7FZrM5mV4qx1iksydQENSeYN9LA4aUQr0O3kmE+hgKluyvL7l+JCDN1Qq3R2PV39VcO+pfB6Nf/fZDIFyq88axKmsafKVFgIVpHcl26OaJzqN+Nsjf8CdfDmzkhowqf67RWYgc6kaP2JA8XIbE4Wx+XKShzc5XBRAsYB4ud/vyDOoOee9ostD6GDSfcOEmMYYpPbNp5OgttlD6zyP6auBnYdvdLhfYKXZ5Aj3RaRe5YFw7EoYuvQ7TkrJSfHUqSEnFsG9oiNNsK1DxA352j3hEFHghgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "An SLH-DSA-SHA2-128s signature is 7,856 bytes. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "SLH-DSA parameter sets\n\ud835\udc5b \u210e \ud835\udc51 \u210e\u2032 \ud835\udc4e \ud835\udc58 \ud835\udc59\ud835\udc54\ud835\udc64 \ud835\udc5a\nsecurity\ncategory\npk\nbytes\nsig\nbytes\nSLH-DSA-SHA2-128s\nSLH-DSA-SHAKE-128s 16 63 7 9 12 14 4 30 1 32 7 856\nSLH-DSA-SHA2-128f\nSLH-DSA-SHAKE-128f 16 66 22 3 6 33 4 34 1 32 17 088\nSLH-DSA-SHA2-192s\nSLH-DSA-SHAKE-192s 24 63 7 9 14 17 4 39 3 48 16 224\nSLH-DSA-SHA2-192f\nSLH-DSA-SHAKE-192f 24 66 22 3 8 33 4 42 3 48 35 664\nSLH-DSA-SHA2-256s\nSLH-DSA-SHAKE-256s 32 64 8 8 14 22 4 47 5",
+     "document_index": 6,
+     "document_title": "fips-205-slh-dsa page 53",
+     "end_char_index": 1199,
+     "file_id": null,
+     "start_char_index": 782,
+     "type": "char_location"
+    }
+   ],
+   "text": "SLH-DSA-SHA2-128s SLH-DSA-SHAKE-128s 16 63 7 9 12 14 4 30 1 32 7 856",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The table lists the signature size as the final column, which here reads \"7 856\" (the space is a thousands separator). The table lists the SHA2 and SHAKE variants on the same row, so this size applies to both.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5375,
+  "output_tokens": 460,
+  "output_tokens_details": {
+   "thinking_tokens": 292
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

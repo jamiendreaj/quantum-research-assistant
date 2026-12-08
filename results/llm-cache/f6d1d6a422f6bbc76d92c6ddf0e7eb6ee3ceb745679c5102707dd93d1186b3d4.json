@@ -1,0 +1,85 @@
+{
+ "id": "msg_011ChpbgQpFmYbQv5rAHobvr",
+ "container": null,
+ "content": [
+  {
+   "citations": [
+    {
+     "cited_text": "CISA, NSA, and NIST urge\norganizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk\nassessments and analysis, and engaging vendors. ",
+     "document_index": 5,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 518,
+     "file_id": null,
+     "start_char_index": 330,
+     "type": "char_location"
+    }
+   ],
+   "text": "CISA, NSA, and NIST urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Early planning is necessary as cyber threat actors could be targeting\ndata today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch\nnow, break later or harvest now, decrypt later operation. ",
+     "document_index": 5,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 771,
+     "file_id": null,
+     "start_char_index": 518,
+     "type": "char_location"
+    }
+   ],
+   "text": "Early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch now, break later or harvest now, decrypt later operation.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " Organizations are also advised that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Org\nanizations should also begin to ask their vendors how they are addressing quantum-readiness and supporting\nmigration to PQC. ",
+     "document_index": 6,
+     "document_title": "cisa-quantum-readiness-2023 page 3",
+     "end_char_index": 960,
+     "file_id": null,
+     "start_char_index": 831,
+     "type": "char_location"
+    }
+   ],
+   "text": "they should also begin to ask their vendors how they are addressing quantum-readiness and supporting migration to PQC.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5595,
+  "output_tokens": 243,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

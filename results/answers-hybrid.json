@@ -4,8 +4,7 @@
   "questions": 33,
   "labels": {
    "correct": 25,
-   "wrong": 1,
-   "missed": 1,
+   "wrong": 2,
    "abstained_ok": 6
   },
   "accuracy_on_answerable": "25/27",
@@ -109,7 +108,7 @@
    "rejected_quotes": 0,
    "question": "By what date must the federal government's most sensitive systems adopt post-quantum cryptography for key establishment?",
    "status": "answered",
-   "answer": "The most sensitive federal systems must adopt post-quantum cryptography for key establishment by December 31, 2030. Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031. The same deadline applies to high value assets and high impact systems, as these systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "answer": "The federal government's most sensitive systems must adopt post-quantum cryptography for key establishment by December 31, 2030. Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031. Under the same guidance, federal agencies must transition high value assets and high impact systems (i.e., systems for which at least one FIPS 199 security objective is assigned a potential impact value of \"high\") on an accelerated schedule. These systems must adopt post-quantum cryptography for key establishment by December 31, 2030.",
    "citations": [
     {
      "quote": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
@@ -131,7 +130,7 @@
     "nist-ir-8547-final-2026:p20:1",
     "nist-ir-8547-final-2026:p15:1",
     "nist-ir-8413-round3:p4:1",
-    "fips-203-ml-kem:p10:2"
+    "fips-205-slh-dsa:p11:1"
    ]
   },
   {
@@ -247,7 +246,7 @@
    "rejected_quotes": 0,
    "question": "Which algorithm did NIST select as an alternative KEM to ML-KEM after the fourth round?",
    "status": "answered",
-   "answer": "NIST selected HQC as an alternative to ML-KEM. As an alternative to ML-KEM, the algorithm HQC was selected for standardization. After publication, HQC will also be an approved post-quantum key-establishment scheme. HQC was one of the four alternate KEM candidates that will advance to a fourth round of evaluation: BIKE, Classic McEliece, along with HQC and SIKE, per HQC, and SIKE.",
+   "answer": "NIST selected HQC as the alternative to ML-KEM. As an alternative to ML-KEM, the algorithm HQC was selected for standardization. After publication, HQC will also be an approved post-quantum key-establishment scheme. NIST has no current plans to select any additional KEMs for standardization, although that could change in the future.",
    "citations": [
     {
      "quote": "As an alternative to ML-KEM, the algorithm HQC was selected for standardization.",
@@ -260,20 +259,15 @@
      "page": 24
     },
     {
-     "quote": "In addition, four of the alternate KEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic McEliece,",
-     "doc": "nist-ir-8413-round3",
-     "page": 11
-    },
-    {
-     "quote": "In addition, four of the alternate KEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic McEliece, HQC, and SIKE.",
-     "doc": "nist-ir-8413-round3",
-     "page": 11
+     "quote": "NIST has no current plans to select any additional KEMs for standardization, although that could change in the future.",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 24
     }
    ],
    "rejected_citations": [],
    "passages": [
-    "nist-ir-8413-round3:p13:1",
     "nist-ir-8413-round3:p11:1",
+    "nist-ir-8413-round3:p13:1",
     "nist-ir-8547-draft-2024:p23:0",
     "nist-ir-8413-round3:p36:0",
     "nist-ir-8547-final-2026:p24:2",
@@ -545,7 +539,7 @@
    "rejected_quotes": 0,
    "question": "Which public-key encryption and key-establishment algorithm did NIST choose to standardize at the end of the third round?",
    "status": "answered",
-   "answer": "NIST selected CRYSTALS-KYBER as the public-key encryption and key-establishment algorithm to be standardized. The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER. NIST has selected one KEM for standardization at this time.",
+   "answer": "NIST chose CRYSTALS\u2013KYBER as the public-key encryption and key-establishment algorithm to be standardized. The report also states that NIST has selected one KEM for standardization at this time.",
    "citations": [
     {
      "quote": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER .",
@@ -577,7 +571,7 @@
    "rejected_quotes": 0,
    "question": "Which digital signature algorithms did NIST select for standardization at the end of the third round?",
    "status": "answered",
-   "answer": "The documents only partly answer this. They state that after three rounds of evaluation and analysis, NIST selected the first four algorithms for standardization, and the signature scheme they name is SPHINCS+, a stateless hash-based digital signature scheme, which the standard refers to as SLH-DSA. The excerpts do not identify the other three selected algorithms, so I can't say which other digital signature algorithms were selected.",
+   "answer": "The documents confirm only one digital signature algorithm selected for standardization: after three rounds of evaluation and analysis, NIST selected the first four algorithms for standardization. This standard includes the specification for one of the algorithms selected: SPHINCS+, a stateless hash-based digital signature scheme. The sources do not name the other selected algorithms or state which of them are signature schemes. They do show that NIST has selected one KEM for standardization at this time, which is a key-encapsulation mechanism rather than a signature algorithm.",
    "citations": [
     {
      "quote": "After three rounds of evaluation and analysis, NIST selected the first four algorithms for standardization.",
@@ -588,6 +582,11 @@
      "quote": "This standard includes the specification for one of the algorithms selected: SPHINCS+ , a stateless hash-based digital signature scheme.",
      "doc": "fips-205-slh-dsa",
      "page": 11
+    },
+    {
+     "quote": "4.1 KEM Selected for Standardization NIST has selected one KEM for standardization at this time.",
+     "doc": "nist-ir-8413-round3",
+     "page": 36
     }
    ],
    "rejected_citations": [],
@@ -599,7 +598,7 @@
     "nist-ir-8413-round3:p13:0",
     "nist-ir-8413-round3:p62:0",
     "nist-ir-8413-round3:p5:0",
-    "fips-205-slh-dsa:p11:1"
+    "nist-ir-8413-round3:p26:0"
    ]
   },
   {
@@ -609,7 +608,7 @@
    "rejected_quotes": 0,
    "question": "Which KEMs advanced to the fourth round of the NIST PQC process?",
    "status": "answered",
-   "answer": "Four alternate KEM candidates advanced to a fourth round of evaluation: BIKE, Classic McEliece, HQC, and SIKE. These candidates will be considered for future standardization at the conclusion of the fourth round.",
+   "answer": "Four alternate KEM candidates advanced to a fourth round of evaluation: BIKE, Classic McEliece, HQC, and SIKE. These four KEMs will continue to be evaluated, and NIST anticipates standardizing at least one of them at the conclusion of the fourth round.",
    "citations": [
     {
      "quote": "In addition, four of the alternate KEM candidate algorithms will advance to a fourth round of evaluation: BIKE, Classic McEliece, HQC, and SIKE.",
@@ -617,9 +616,9 @@
      "page": 11
     },
     {
-     "quote": "These candidates will be considered for future standardization at the conclusion of the fourth round.",
+     "quote": "Four additional KEMs will continue to be evaluated, and NIST anticipates standardizing at least one of them at the conclusion of the fourth round.",
      "doc": "nist-ir-8413-round3",
-     "page": 11
+     "page": 36
     }
    ],
    "rejected_citations": [],
@@ -673,7 +672,7 @@
    "rejected_quotes": 0,
    "question": "What do CISA, NSA and NIST urge organizations to do now to prepare for post-quantum cryptography?",
    "status": "answered",
-   "answer": "CISA, NSA, and NIST urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors. They also note that a successful post-quantum cryptography migration will take time to plan and conduct.",
+   "answer": "CISA, NSA, and NIST urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors. They explain that early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch now, break later or harvest now, decrypt later operation. Organizations should also begin to ask their vendors how they are addressing quantum-readiness and supporting migration to PQC.",
    "citations": [
     {
      "quote": "CISA, NSA, and NIST urge organizations to begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments and analysis, and engaging vendors.",
@@ -681,9 +680,14 @@
      "page": 1
     },
     {
-     "quote": "A successful post-quantum cryptography migration will take time to plan and conduct.",
+     "quote": "Early planning is necessary as cyber threat actors could be targeting data today that would still require protection in the future (or in other words, has a long secrecy lifetime), using a catch now, break later or harvest now, decrypt later operation.",
      "doc": "cisa-quantum-readiness-2023",
      "page": 1
+    },
+    {
+     "quote": "Org anizations should also begin to ask their vendors how they are addressing quantum-readiness and supporting migration to PQC.",
+     "doc": "cisa-quantum-readiness-2023",
+     "page": 3
     }
    ],
    "rejected_citations": [],
@@ -694,8 +698,8 @@
     "cisa-quantum-readiness-2023:p2:0",
     "nist-ir-8547-draft-2024:p25:0",
     "cisa-quantum-readiness-2023:p3:0",
-    "nist-ir-8547-draft-2024:p5:0",
-    "cisa-quantum-readiness-2023:p1:1"
+    "cisa-quantum-readiness-2023:p1:1",
+    "nist-ir-8547-draft-2024:p5:0"
    ]
   },
   {
@@ -801,17 +805,12 @@
    "rejected_quotes": 0,
    "question": "Which round-three submission is ML-KEM derived from?",
    "status": "answered",
-   "answer": "ML-KEM is derived from the CRYSTALS-KYBER KEM. ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project. The ML-KEM.Encaps and ML-KEM.Decaps algorithms in this specification use a different variant of the Fujisaki-Okamoto transform (see [24, 25]) than the third-round specification [4].",
+   "answer": "ML-KEM is derived from the CRYSTALS-KYBER submission. ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
    "citations": [
     {
      "quote": "ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
      "doc": "fips-203-ml-kem",
      "page": 10
-    },
-    {
-     "quote": "\u2022 The ML-KEM.Encaps and ML-KEM.Decaps algorithms in this specification use a different variant of the Fujisaki-Okamoto transform (see [24, 25]) than the third-round specification [4].",
-     "doc": "fips-203-ml-kem",
-     "page": 56
     }
    ],
    "rejected_citations": [],
@@ -820,10 +819,10 @@
     "fips-203-ml-kem:p10:0",
     "nist-sp-800-227-kem:p43:0",
     "fips-203-ml-kem:p22:1",
-    "nist-sp-800-227-kem:p43:1",
     "nist-ir-8547-final-2026:p11:1",
+    "nist-sp-800-227-kem:p43:1",
     "fips-203-ml-kem:p44:0",
-    "fips-203-ml-kem:p56:1"
+    "fips-203-ml-kem:p41:0"
    ]
   },
   {
@@ -931,13 +930,64 @@
   {
    "id": "c03",
    "kind": "compare",
-   "label": "missed",
+   "label": "wrong",
    "rejected_quotes": 0,
    "question": "How did NIST's choice of key-encapsulation algorithms evolve from the third-round report to the final NIST IR 8547?",
-   "status": "abstained",
-   "report": "NOT IN SOURCES",
-   "documents_cited": [],
-   "citations": [],
+   "status": "answered",
+   "report": "The sources do not support a full comparison. The only NIST IR 8547 document provided is an NIST IR 8547 ipd (Initial Public Draft) from November 2024, not a final version. **Third-round report (NIST IR 8413-upd1):** NIST has selected one KEM for standardization at this time. Four additional KEMs will continue to be evaluated, and NIST anticipates standardizing at least one of them at the conclusion of the fourth round. The selected KEM was CRYSTALS-Kyber, described as a module learning with errors (MLWE)-based key encapsulation mechanism. **FIPS 203:** Kyber's standardized form is ML-KEM. It changed from the third-round specification: it uses a different variant of the Fujisaki-Okamoto transform, and this step is unnecessary and is not performed in ML-KEM regarding the hashing of initial randomness. It also includes explicit input checking steps that were not part of the third-round specification. **SP 800-227:** The first KEM standard that resulted from this NIST Post-Quantum Cryptography (PQC) standardization process was ML-KEM. **NIST IR 8547 ipd:** It notes that NIST has released three PQC standards, including FIPS 203. It does not name any KEM beyond ML-KEM in the excerpt provided. **Summary:** The third-round report left four KEMs under evaluation, and later documents identify only ML-KEM as the standardized KEM. The sources do not show whether any other KEM was later standardized.",
+   "documents_cited": [
+    "fips-203-ml-kem",
+    "nist-ir-8413-round3",
+    "nist-ir-8547-draft-2024",
+    "nist-sp-800-227-kem"
+   ],
+   "citations": [
+    {
+     "quote": "NIST IR 8547 ipd (Initial Public Draft) Transition to Post-Quantum Cryptography Standards November 2024 1 1.",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 9
+    },
+    {
+     "quote": "4.1 KEM Selected for Standardization NIST has selected one KEM for standardization at this time.",
+     "doc": "nist-ir-8413-round3",
+     "page": 36
+    },
+    {
+     "quote": "Four additional KEMs will continue to be evaluated, and NIST anticipates standardizing at least one of them at the conclusion of the fourth round.",
+     "doc": "nist-ir-8413-round3",
+     "page": 36
+    },
+    {
+     "quote": "4.1.1 CRYSTALS-Kyber KYBER is a module learning with errors (MLWE)-based key encapsulation mechanism with its original design presented in [180].",
+     "doc": "nist-ir-8413-round3",
+     "page": 36
+    },
+    {
+     "quote": "\u2022 The ML-KEM.Encaps and ML-KEM.Decaps algorithms in this specification use a different variant of the Fujisaki-Okamoto transform (see [24, 25]) than the third-round specification [4].",
+     "doc": "fips-203-ml-kem",
+     "page": 56
+    },
+    {
+     "quote": "As this standard requires the use of NIST-approved randomness generation, this step is unnecessary and is not performed in ML-KEM.",
+     "doc": "fips-203-ml-kem",
+     "page": 56
+    },
+    {
+     "quote": "\u2022 This specification includes explicit input checking steps that were not part of the third-round specification [4].",
+     "doc": "fips-203-ml-kem",
+     "page": 56
+    },
+    {
+     "quote": "The first KEM standard that resulted from this NIST Post-Quantum Cryptography (PQC) standardization process was ML-KEM, which is specified in Federal Information Processing Standards (FIPS) publication 203 [3].",
+     "doc": "nist-sp-800-227-kem",
+     "page": 9
+    },
+    {
+     "quote": "In response, NIST has released three PQC standards to start the next and significantly large stage of working on the transition to post-quantum cryptography: the Module-Lattice-Based Key-Encapsulation Mechanism [FIPS203], the Module-Lattice-Based Digital Signature Algorithm [FIPS204], and the Stateless",
+     "doc": "nist-ir-8547-draft-2024",
+     "page": 9
+    }
+   ],
    "rejected_citations": [],
    "passages": [
     "nist-ir-8413-round3:p36:0",
@@ -951,7 +1001,10 @@
     "cisa-quantum-readiness-2023:p1:1",
     "nist-sp-800-227-kem:p5:0",
     "nist-sp-800-227-kem:p41:0",
-    "nist-sp-800-227-kem:p9:1"
+    "nist-sp-800-227-kem:p9:1",
+    "nist-ir-8547-draft-2024:p9:0",
+    "nist-ir-8547-draft-2024:p9:2",
+    "nist-ir-8547-draft-2024:p5:0"
    ]
   },
   {
@@ -961,7 +1014,7 @@
    "rejected_quotes": 0,
    "question": "What did Cloudflare announce about post-quantum cryptography on 3 December 2026?",
    "status": "abstained",
-   "answer": "NOT IN SOURCES.",
+   "answer": "NOT IN SOURCES",
    "citations": [],
    "rejected_citations": [],
    "passages": [
@@ -971,8 +1024,8 @@
     "nist-ir-8413-round3:p71:2",
     "nist-ir-8547-final-2026:p8:0",
     "nist-ir-8547-final-2026:p4:0",
-    "nist-ir-8547-final-2026:p9:0",
-    "nist-ir-8547-final-2026:p7:0"
+    "nist-ir-8547-final-2026:p7:0",
+    "nist-ir-8547-final-2026:p9:0"
    ]
   },
   {
@@ -1009,8 +1062,8 @@
    "passages": [
     "nist-ir-8413-round3:p30:2",
     "nist-ir-8413-round3:p92:1",
-    "cisa-quantum-readiness-2023:p3:0",
     "nist-ir-8413-round3:p19:0",
+    "cisa-quantum-readiness-2023:p3:0",
     "nist-ir-8413-round3:p21:0",
     "nist-ir-8413-round3:p51:2",
     "nist-ir-8547-draft-2024:p15:1",

@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbnE8Uz469GYMBfj2KL",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSogYKEAgUGAI4AUIIdGhpbmtpbmcSDMx416ssnZsM+gUuMRoMwAKvbxaSrjtDlpdkIjBp04r8XXabROnyR+4ErbsyYyaKD0cfuesV2RRGCzgZo7S/pAVGKgtG0HucGFyly5AqvwVn852zDh0/uzbqDMTFKyaQdZweJCfXoDWsF9bb1g3uKQFLw+MTsQIGsY7bbNw2S0P9fPn9b08Au+mphCe3PYreoMvO69g+e2LkAi4KV3EM31Vd++qBMSUSk6cpLWsilodReiUruQ7qelLkH9FQjaOXsgpW+Slc4aANV3b6Q4wcKfWEa6v/+fqFYlt244sxz/d6uw68aJn1j+I1drKozn1j4jnFeJFT52udXknaAqvcclRChm2f0/w9iplyCqlzJ3io1l+FYSWqGLXNXDVrNItcPAuPxeXNGXxXVpAgPX9Sjzn/9GHbFUS6xsbHIg6A0Gbtrjl5i9TXxO4gKbOpQJ7vX+YhY65Px13xyGvV16nmo8vXA/ji7HY7rr1awUJohNgIih9sqwf81gy8cv5m2yjODUi+a+4ze577WpRSSTRVMEPXbwBONQ60ZyIfnZZuNLX+KaaXKVbIw5fgB9ZmTNXnlRWw+OSXzDaekt7INH58GqV5ac1y6J4l6oV4s13DcHMAG8poryXwmQXuKZV0GkXyxDmuMMTb3SF0ICm3+FmyaV2DjVdL1d0fXtq/KQX0zgyc/frhOw8YoQZMC2O/jxaNUWapNbto/f6T+49x+q4lXFolm9rkmaYOzMcYDClyccT/sG6y7qZxyFE57hFmhjpXgwtFp0JCT1lO+gEnb4TWvBvB8ToIBvTDlLsoi5yKMSQAdt1fJt/oj3fU48WB7JZ9s2MAxPtnCFSzASDPqg9oEQghr42DcNjelbTeF5aMBwyfakCB9G2/PRd/aHODqfrbIjWvgZ9VLfem9tE9nj9BSEx2imYaXYlTrP8DScv8uJxUYRYuXTceYhNIluS/yOlzDvHdV7wanRpbdtYZaBJ7OZR/YV/tqBuidMgofHhAVIUY1sAJilhVZaZ/05BRupggycuMStxpF5dlW7qQSRwAGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "National Security Memorandum 10 sets 2035 as the target year. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "National Security Memorandum 10 (NSM-10) establishes the year 2035 as the primary target\nfor completing the migration to PQC across Federal systems [NSM10]:\n\u201cAny digital system that uses existing public standards for public\u2011key cryptography, or\nthat is planning to transition to such cryptography, could be vulnerable to an attack by a\nCryptographically Relevant Quantum Computer (CRQC). ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-draft-2024 page 19",
+     "end_char_index": 818,
+     "file_id": null,
+     "start_char_index": 430,
+     "type": "char_location"
+    }
+   ],
+   "text": "National Security Memorandum 10 (NSM-10) establishes the year 2035 as the primary target for completing the migration to PQC across Federal systems",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". A later NIST publication confirms that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "National Security Memorandum 10 [NSM10] established 2035 as the target for completing the\nfederal migration to post-quantum cryptography. That overall goal remains in place.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 399,
+     "file_id": null,
+     "start_char_index": 225,
+     "type": "char_location"
+    }
+   ],
+   "text": "National Security Memorandum 10 [NSM10] established 2035 as the target for completing the federal migration to post-quantum cryptography. That overall goal remains in place.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5238,
+  "output_tokens": 244,
+  "output_tokens_details": {
+   "thinking_tokens": 64
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbdNbUMKJGTuTbc65SB",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQShQkKEAgUGAI4AUIIdGhpbmtpbmcSDLAuC0jt4ntCd9ydxRoM8R3/OOrLsEZSUbjuIjCqMaBop4dUrH+9ATRr6gyI+8xJI4V7/QrqDW9cse9H4Oh1xakWBnE2HNo0t+e4aP8qoghiZX/G6LzYE5VOHj9/AI+k6E7GmKCV5Lp73d8Jzk1prULhIR5q1Fq+vb6lvFCcvYNANGwA7YnyYu/1S8yLdwX6ibWQxboNv0P4ms13WotkzbtA3VUfp7Mp2Sr7ZwWKkb9JeFZVEGtvw3o1MNFmYqfUZx3Y5m3bToSGbPPYWK8BVSAywPC7QXRGMIc3yqgwlEnHlbMFmaOm5DeSYynXvA8kj35peYiE8C0jJG/MN6uB+/g5I9Y4w5IvJXOgMbnnU4wgKMzuVoh8qPvEloN35i6AHO7Y/WvNEjTtGupaQnXZcZKfieCSdYUP9qB0bbgf7mg45wdy9g/oMsUGfo/oY0F38pRjk0hwbxvdBPFLQsvgS33xWs6J6lnwgqQQzJB3aqhlc1WH6jOgN/0aYTFJSMGybgIabRzU7rxZ17hq6Kck6cdUBVneQGH9TM+QHs5B1GJgSBg0eiUL4bzSHqnG1/1ycHIavYFWG+smIC/RgPI1EFboS7+HVgqlqba+3jStz7wW2swpFYyBHzIDswPPTLKRfFpw0zK1bY9zPxwQumt853eCu8tbJqcVbTex6l/vkb/jUAMMhDeNOhPViMm9YSyUFRa9irQ7AJzix6AcQeAjgr7w75uOiHBaNAVpKgmSI9I370kS2TPb09BJX4QLqpGqeMj3C/kUvROUEtlSMBSj1qRphhn2xakBlVh2eyufXMYnFimDf33o+O7yzvKtmZaHjfNpq0hJdMevKXrdb+DjDQIDMu1ufaFMDsvHp9SDUudV08nl9tXVC/IeVO34TuQt3dORDCBDWueEkrOPZlaXuJGavC2c5pLIIWPvxdSNZlKCd/kwhrqe3MRPCmiR95nwfFsEGWDHZHkaptrekMLc9Uaj/SiMqWhdiFpkvu7+77TAwL7pgEnTxRyu+K8ULUahJv/pFUh0jaoW+L5p72IN7ajoTBexdwTaEvhmsR24kGiU89LCcBf3muHhAJGoOUVGs4QR2ANhKoWFYjReGpoBiwtq0K62z4slc8r/KobcSZ6xBAHFaDNhK4jdXwrpTcO0rEMk0lxt1RS7bdUYQq4G/5zT88RBJErgUVUZ+nptRFKOhu8Z/FFttIYD1CksINMORkhnvoNs8fThupl88Z75lyNrNg+3Is+hBouCJqe9BKAYm4dBFUYNfzj4Exr2kp9tM8+RlQUWt0PT2ItCkbpJ3SuBhjhC0gwEEmjpIimKkRgPKj3TsF9hT/4vrZqRhpL5JMOHPyjxtj79d1Y86hZXgQlY7A3DyN7+rjWuJFAkqpUJcDBWNy5qwDmgOIeYjVg0trg+cXsAvFrOzvHBCDaMl1EpUB6YYe8eeZXzUMk9lXpq0e2yBnLaviGn2XyFnUiiJQkwciYQRIt9r5nHSU4q7YqM6k3tlMmCY88IVFK3Hy3O7hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The federal government's most sensitive systems must adopt post-quantum cryptography for key establishment by December 31, 2030. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 298,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 and OMB Memorandum M-26-15 direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 4,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 306,
+     "file_id": null,
+     "start_char_index": 162,
+     "type": "char_location"
+    }
+   ],
+   "text": "These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5185,
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "thinking_tokens": 191
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

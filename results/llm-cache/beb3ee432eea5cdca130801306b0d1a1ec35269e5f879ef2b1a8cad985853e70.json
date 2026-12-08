@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpbkzfLEnWwu9f3q4fVg",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS+wgKEAgUGAI4AUIIdGhpbmtpbmcSDOzbmzno+SylbfwU1BoMMKqSfCXumbWAxxsPIjAT6GSj/z85+TyduoUpx1QaYwg/ObIeGd3xBaLCOcDCLhiaHTc68JXmmuY+aSjpc4EqmAiDP8w4Xm6T21GqgYTRCPHicuu6gu3L1Fgmz5Y7gv1d/wVye1O0MObz3RrORTEJ2XDuMLmzWUlxnpIrRQh9n38Orh5gSwPDwv69jjNW7C26rToHpdQan/GxpEWDWAlpuL9CDAOGjfaOvlKEEoGrDznFJcuAvWiES9eYOlZmpSab4Egvn7mmQvjP0/+ggw9zWjN7PfjtVbQRldDiXlaHmkk6nUzRP9UlQV3zMGeVGU6i9KrT8+ge4NVgDdybE25li1E5NaKxgtp8ui9kJZMwcBMlwim7ab4ioPNasI+Aqzu12diKSUGV+AQP7rlS3tFQMzTuPhMOf8dM1xq2Gq+kp+D+jEcblrJsqI03qqOAzBA1mnjzZ2yJPreSUaOThnQl7DBkVZiZ1yBhQdNJzrIOVcCUBKgDp9rnwcsLD/tv6i0xBywQswFHwQdBIS2cvY/QRzMDPTJ5DiAoaln6+VBXaqbPCzWlnvYtmFSukivZyGk6NL0x1uT+24Zv8vSIYdWTx6fUEbXufqZiplS1AkJyeOdlTAq/rGWJcNF6CFy/9LyQpizSjooBZr4Z9Sk5SE1xZENG8f1+VWL0bT+02unubYcDUf1jwxxY9gMo4rj8cujao01YpPr6yaJbAWc4d3W+4kUugBPdXNVIqv9P7tF/atlo8RWXGwxKSwXjV+b8fB754vCtSxkAXkatHlwVP5dv+hTPNNctZWAUFVipN7cDlz/EjpX6l4q+3D+u7TF8OhSs+OA0L2d08wdcXDceuorhsENTsm3Kc515BTutpjJ6rTIf8dplb0FVwRHkJJ/y9BRwfa1hPG7ihpbkeGEA6ZYI4/iZ8qtwcnYDebXAAwuXf+hzyeg0+Qx6KDqkJqZlsvXndQi5wfwXp84MuBS2d7BvZ/gzbSf86+ks/mBGkiaXkCLyr+LyMck6Hws3ubeOFnMUu7EB83Ove3NR+HtPkHgMU8XaWoJldWjiOvDY0G2CFsu5AFh2CFiZhoGQFrQ57+aZOX2ccj/PFb9EH7ZItk26S4/1VpVT8PYdWPGyS0srV1+z4oraUzrUTpJX40Hr+mIpCnalj+9bSVgWzXlFGKCxsHuwR5R+yIHMGtm6PsoW5hoVlZdoCQsSzO1A0QVQUAa0BvNNw+/meqqm2T5kgGbIJp3PQ6bOjDkhkgeHZvPCgpOPwKoMf/y/4tpmY5Ztzy6s2wmHube8V2eXEUfLwl9GCURUL+1ZIM9JecX/aka5mTCat7Wdc1wEOlzdJjKzqzLRpfzdCTcFn+UJSY5z3CZ6Qi79VGP2gVm72COH5m/8wdZBZ2myFJtlBtzAFZ3cJfCsNgCLEe8i+gzxg5WVHrK1FaAHDnefahgl3zWV0vyHSiOUG426d+GlVknjqqUDqoXXZU3QrRtV82trGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "An SLH-DSA-SHA2-128s signature is 7,856 bytes. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "SLH-DSA parameter sets\n\ud835\udc5b \u210e \ud835\udc51 \u210e\u2032 \ud835\udc4e \ud835\udc58 \ud835\udc59\ud835\udc54\ud835\udc64 \ud835\udc5a\nsecurity\ncategory\npk\nbytes\nsig\nbytes\nSLH-DSA-SHA2-128s\nSLH-DSA-SHAKE-128s 16 63 7 9 12 14 4 30 1 32 7 856\nSLH-DSA-SHA2-128f\nSLH-DSA-SHAKE-128f 16 66 22 3 6 33 4 34 1 32 17 088\nSLH-DSA-SHA2-192s\nSLH-DSA-SHAKE-192s 24 63 7 9 14 17 4 39 3 48 16 224\nSLH-DSA-SHA2-192f\nSLH-DSA-SHAKE-192f 24 66 22 3 8 33 4 42 3 48 35 664\nSLH-DSA-SHA2-256s\nSLH-DSA-SHAKE-256s 32 64 8 8 14 22 4 47 5",
+     "document_index": 0,
+     "document_title": "fips-205-slh-dsa page 53",
+     "end_char_index": 1199,
+     "file_id": null,
+     "start_char_index": 782,
+     "type": "char_location"
+    }
+   ],
+   "text": "SLH-DSA parameter sets",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " table lists the SLH-DSA-SHA2-128s row with a security category of 1, a public key size of 32 bytes, and a signature size of 7,856 bytes.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6636,
+  "output_tokens": 358,
+  "output_tokens_details": {
+   "thinking_tokens": 242
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

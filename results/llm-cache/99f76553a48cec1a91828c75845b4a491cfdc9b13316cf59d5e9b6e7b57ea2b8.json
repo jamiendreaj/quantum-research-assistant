@@ -1,0 +1,80 @@
+{
+ "id": "msg_011Chpbkc62YXTenq2Guo1Ze",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQShQgKEAgUGAI4AUIIdGhpbmtpbmcSDEW8tpRYplw63dkR/xoMmEOv9HTGNjAUIIR7IjDK1FZZGu+smf/DdCyggBo2j6uSJqRaIRsC2ntn3ZTN9V5W6GI+EjoK8uawvTwsIbcqogf723MbE0AkcJ4yUEc4vzg7Wo1pc/TeRvduculSGkwUu9GGCvfKA3YJAuPk7ogzxcnFQhjlKHE1+WHVH+/J9yjjLx41SBOyxkqea+hLobLJ0JcbWNwFk/f63Ih2wPdcWgAhz2+3LXH4LWbi7qF6eHS1cNXR1PkOEAEG8F2XbCU804HKmFW2duZGnDjlRzzYRzjFlnbPUG60RdrpJOC8geyKUDhkeVzCXbyjJX9axK3MXKvMjoRL3l5+F4m/goMO4H6vIEDHTZw80CrLun1taHMlPTqcgsDsVHwEwJsLqFz89DhI+1aSxjwWGC8PGDH69G1p5iGd7C3nJL0pHRenObp0D3hraalGiwEnIeOVcJPVEdJbIKEZn+UKLLSbDOysTcR9baMLSvAZQ0S+cX8FmTmhXespMmRPckdBxzY2KLBwvk7Vb5nHAdsFNGYf6O7QG12HsH6Ff3izEJOX81MwaARd/48fFuJl/CCHPa3OI+sFC2dzGmyNjmzxrrssuSHWhozb57ortZ25Yj9GCm4vEVFltvYimPusuMlA056+0hdSuORadlhoBlVsF5xVbQqGm14435qWmRS+dkocyGmEKsLtuN5odb5NFmrU1j6+uREHR7Od5dsU/DthcjbmaOihmEqt2inqR9NkToHRbPxv9nfmyS+Nwq5/6WANT+/C5S5bZXL5YJWDiXL/c7WHO2C+kPyGZI25IdMkQkrp3aONXy/HPAd/F9pH0/UFePP7Bnnh7SqYryrHnHBQYt2Qpf6emVPo+ue8OGGonSi+rcrSLBrux5UtuZYq491de2UExHHOwN5j7GBDCL4QG4xl6H9BFmguvCskDtbjqTH7Jv/tquUTHnxqm1PaDg9x16YUNbXeMyO4rEg+XHVxhEjd23wYFagvac/ZbX20cAFdH1Apt1A4qBoc48JFeFX5O/MOCI9UvtI5+jsfRxa0zj9HCWWiIK3ga3fvbzaZ8oScn73s9WQz9At5bgvn23HU2zdwzp10+kjfvJXCdmG0Pbi5SFEBUifImrJp7vGVnIurRD/s5lf6SlHkVb70qmz/LesmgY6IFtNSmvuhv2a+unUtCZDweLp0lw/HEH6+xdi0df32GuINcAE/gAzvA0+NJ0kf0eGNxvnKUePKvZTqofM7fnGk6e8QUcknC4kzJWzIRo6JPMVEaADMuVIIimTak66bMUdN5rCvPWgiMRa/4Rqy2+qNXLuOkxWYzJHQGkVdZIYhg/rbAowYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "ML-KEM-768 is in ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Concretely, ML-KEM-512 is claimed to be in security category 1, ML-KEM-768 is claimed to be\nin security category 3, and ML-KEM-1024 is claimed to be in security category 5. ",
+     "document_index": 1,
+     "document_title": "fips-203-ml-kem page 49",
+     "end_char_index": 751,
+     "file_id": null,
+     "start_char_index": 578,
+     "type": "char_location"
+    }
+   ],
+   "text": "security category 3",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". The NIST table lists it with a ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Post-quantum key-establishment schemes\nKey-Establishment Scheme Parameter Sets Classical Security Strength Security Category\nML-KEM\n[FIPS203]\nML-KEM-512 128 bits 1\nML-KEM-768 192 bits 3\nML-KEM-1024 256 bits 5\nAt this time, ML-KEM is the only approved post-quantum key-establishment scheme based on\npublic-key cryptography. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 656,
+     "file_id": null,
+     "start_char_index": 333,
+     "type": "char_location"
+    }
+   ],
+   "text": "classical security strength of 192 bits",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5618,
+  "output_tokens": 240,
+  "output_tokens_details": {
+   "thinking_tokens": 162
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

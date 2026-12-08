@@ -509,7 +509,7 @@
    "rejected_quotes": 0,
    "question": "Which public-key encryption and key-establishment algorithm did NIST choose to standardize at the end of the third round?",
    "status": "answered",
-   "answer": "NIST selected CRYSTALS\u2013KYBER as the public-key encryption and key-establishment algorithm that will be standardized. The public-key encapsulation mechanism (KEM) that will be standardized is CRYSTALS\u2013KYBER. The documents note a contingency: if the agreements are not executed by the end of 2022, NIST may consider selecting NTRU instead of KYBER, which relates to issues relating to patents.",
+   "answer": "NIST selected CRYSTALS\u2013KYBER as the public-key encryption and key-establishment algorithm to be standardized. The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER. After three rounds of evaluation and analysis, NIST has selected the first algorithms it will standardize as a result of the PQC Standardization Process.",
    "citations": [
     {
      "quote": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER .",
@@ -517,24 +517,9 @@
      "page": 4
     },
     {
-     "quote": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER .",
-     "doc": "nist-ir-8413-round3",
-     "page": 4
-    },
-    {
-     "quote": "The public-key encapsulation mechanism (KEM) that will be standardized is CRYSTALS\u2013K YBER .1 1NIST has attempted to format the candidate names as given in their submission documents.",
+     "quote": "After three rounds of evaluation and analysis, NIST has selected the first algorithms it will standardize as a result of the PQC Standardization Process.",
      "doc": "nist-ir-8413-round3",
      "page": 11
-    },
-    {
-     "quote": "If the agreements are not executed by the end of 2022, NIST may consider selecting NTRU instead of KYBER .",
-     "doc": "nist-ir-8413-round3",
-     "page": 27
-    },
-    {
-     "quote": "Issues relating to patents were a factor in NIST\u2019s decision during the third round as NIST became aware of various third-party patents.",
-     "doc": "nist-ir-8413-round3",
-     "page": 27
     }
    ],
    "rejected_citations": [],
@@ -626,8 +611,8 @@
    "passages": [
     "nist-ir-8413-round3:p14:0",
     "nist-ir-8413-round3:p13:0",
-    "nist-ir-8413-round3:p12:1",
     "nist-ir-8413-round3:p55:0",
+    "nist-ir-8413-round3:p12:1",
     "nist-ir-8413-round3:p13:1",
     "fips-203-ml-kem:p56:0",
     "nist-ir-8413-round3:p4:1",
@@ -886,11 +871,12 @@
    "rejected_quotes": 0,
    "question": "How did NIST's choice of key-encapsulation algorithms evolve from the third-round report to the final NIST IR 8547?",
    "status": "answered",
-   "report": "The documents only partly answer this. They show the third-round KEM candidates but not the final NIST IR 8547's KEM choices. **Third-round report (NIST IR 8413):** Its finalists list includes Classic McEliece, CRYSTALS\u2013KYBER, NTRU, and Saber under public-key encryption/KEMs (Table 2. Third-Round Finalists Public-Key Encryption/KEMs Classic McEliece Digital Signatures CRYSTALS\u2013Dilithium CRYSTALS\u2013KYBER FALCON NTRU Rainbow Saber). The alternates included BIKE, FrodoKEM, HQC, NTRU Prime, SIKE. **Draft NIST IR 8547 (2024):** The initial public draft says it identifies existing quantum-vulnerable cryptographic standards and the quantum-resistant standards to which information technology products and services will need to transition. The excerpts do not name specific KEMs. **Final NIST IR 8547:** The draft's notice says it has been withdrawn and is provided solely for historical purposes. It has been followed by the document identified below. That final document, titled \"Transition to Post-Quantum Cryptography Standards,\" is not included in the sources, so I cannot describe its KEM choices or any change from the third round. **Related context:** FIPS 203 (ML-KEM) is a separate standard. It states that ML-KEM scheme (specified in this document) differs from CRYSTALS-Kyber in specific ways, which is a different document from the one you asked about.",
+   "report": "The documents show the KEM lineup at the third round and the standardized KEM in the final report, but they don't explicitly document the selection decision in between. **Third round (NIST IR 8413):** Third-Round Finalists included Classic McEliece and CRYSTALS\u2013KYBER among the public-key encryption/KEM entries, and Third-Round Alternate Candidates included BIKE, FrodoKEM, HQC, NTRU Prime, and SIKE. The extracted table layout is garbled, so the exact category assignments are uncertain. **Draft (NIST IR 8547 ipd, 2024):** The draft describes the transition to post-quantum digital signature algorithms and key-establishment schemes but does not name specific KEMs in the excerpts provided. **Final (NIST IR 8547, 2026):** NIST has released three PQC standards to provide the foundation for the transition to post-quantum cryptography: the Module-Lattice-Based Key-Encapsulation Mechanism [FIPS203], the Module-Lattice-Based Digital Signature Algorithm [FIPS204], and the Stateless Hash-Based Signature Algorithm [FIPS205]. So the KEM standard is ML-KEM. **Kyber to ML-KEM (FIPS 203):** ML-KEM is derived from CRYSTALS-Kyber, with changes. The length of the shared secret key is fixed to 256 bits. This specification includes explicit input checking steps that were not part of the third-round specification. The initial public draft (ipd) of FIPS 203 was posted on August 24, 2023. Later, domain separation was added to K-PKE.KeyGen based on public comments. **Gaps:** The excerpts do not explain why other candidates were dropped or how the final choice was made.",
    "documents_cited": [
     "fips-203-ml-kem",
     "nist-ir-8413-round3",
-    "nist-ir-8547-draft-2024"
+    "nist-ir-8547-draft-2024",
+    "nist-ir-8547-final-2026"
    ],
    "citations": [
     {
@@ -904,22 +890,32 @@
      "page": 14
     },
     {
-     "quote": "It identifies existing quantum-vulnerable cryptographic standards and the quantumresistant standards to which information technology products and services will need to transition.",
+     "quote": "NIST IR 8547 ipd (Initial Public Draft) Transition to Post-Quantum Cryptography Standards November 2024 i Abstract 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 T his report describes NIST\u2019s expected approach to transitioning from quantum-vulnerable cryptographic algorithms to post-quantum digital signature algorithms and key-establishment schemes.",
      "doc": "nist-ir-8547-draft-2024",
      "page": 5
     },
     {
-     "quote": "Withdrawn Draft Warning Notice The attached draft document has been withdrawn and is provided solely for historical purposes.",
-     "doc": "nist-ir-8547-draft-2024",
-     "page": 1
+     "quote": "In response, NIST has released three PQC standards to provide the foundation for the transition to post-quantum cryptography: the Module-Lattice-Based Key-Encapsulation Mechanism [FIPS203], the Module-Lattice-Based Digital Signature Algorithm [FIPS204], and the Stateless Hash-Based Signature Algorithm [FIPS205].",
+     "doc": "nist-ir-8547-final-2026",
+     "page": 8
     },
     {
-     "quote": "It has been followed by the document identified below.",
-     "doc": "nist-ir-8547-draft-2024",
-     "page": 1
+     "quote": "In this specification, the length of the shared secret key is fixed to 256 bits.",
+     "doc": "fips-203-ml-kem",
+     "page": 56
     },
     {
-     "quote": "FIPS 203 MODULE-LATTICE-BASED KEY-ENCAPSULATION MECHANISM Appendix C \u2014 Differences From the CRYSTALS-Kyber Submission This appendix lists the differences between CRYSTALS-KYBER (as described in [4]) and the ML-KEM scheme (specified in this document) that result in differing input-output behavior of the main algorithms (i.e., KeyGen, Encaps, Decaps).",
+     "quote": "\u2022 This specification includes explicit input checking steps that were not part of the third-round specification [4].",
+     "doc": "fips-203-ml-kem",
+     "page": 56
+    },
+    {
+     "quote": "C.2 Changes From FIPS 203 Initial Public Draft The differences between CRYSTALS-KYBER and ML-KEM as described in Appendix C were included in the initial public draft (ipd) of FIPS 203, which was posted on August 24, 2023.",
+     "doc": "fips-203-ml-kem",
+     "page": 56
+    },
+    {
+     "quote": "Based on comments submitted on the draft ML-KEM, domain separation was added to K-PKE.KeyGen to prevent the misuse of keys generated to target one security level from being used for a different security level when saving a key as a seed.",
      "doc": "fips-203-ml-kem",
      "page": 56
     }
@@ -937,7 +933,10 @@
     "nist-ir-8547-draft-2024:p5:0",
     "fips-203-ml-kem:p56:0",
     "fips-203-ml-kem:p38:1",
-    "fips-203-ml-kem:p56:2"
+    "fips-203-ml-kem:p56:2",
+    "nist-ir-8547-final-2026:p4:0",
+    "nist-ir-8547-final-2026:p29:0",
+    "nist-ir-8547-final-2026:p8:0"
    ]
   },
   {
@@ -1039,10 +1038,10 @@
     "fips-204-ml-dsa:p27:0",
     "nist-ir-8413-round3:p34:1",
     "nist-cswp-39-crypto-agility:p38:0",
-    "fips-204-ml-dsa:p36:0",
     "nist-ir-8413-round3:p52:2",
-    "nist-ir-8547-final-2026:p23:0",
-    "nist-ir-8547-final-2026:p33:0"
+    "fips-204-ml-dsa:p36:0",
+    "nist-ir-8547-final-2026:p33:0",
+    "nist-ir-8547-final-2026:p23:0"
    ]
   },
   {

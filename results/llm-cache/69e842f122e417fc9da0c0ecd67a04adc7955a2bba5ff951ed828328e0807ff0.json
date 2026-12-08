@@ -1,0 +1,80 @@
+{
+ "id": "msg_011Chpapm3XY9QD3pkKVP7ed",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS6gcKEAgUGAI4AUIIdGhpbmtpbmcSDHQhWvXRJd0YVIdHVhoM3UJEWyhDo4zC/cLxIjBRBmZyhsmjo6lZKVLoidtOIfiNHxlRElcppsCL4GCsaiz1yx0isjkedSYFCL8R0YwqhweauCLfOyxJBLCNiKqmEALgEHlBoaXicGDuZmR+aneRF/pnf//P7lNtt9GIBT+Tt8anGkSAuOeqEA6ySnO20tx/Ipf1Mr7PkP7/rZdFXea/IoqkWlBnCakkmZlqfUnuc0kul5GikdcFPpCl30Sr3lhAQxZMCNMiybF7L2hvd+B6TKWu9PvtCLEfPb7qXAu4Mm9+YOt7YysffHPlV3DOxIpgm9ra4WrMMy0/TV0PKXyI0iucmhRU01sGNIRDYKted7QeSQrKid0ZsqTKDr+WF9NDGhONouU8yO3qx+kvyd+KMWx7xnsltWYpSQRji+s6p0BVbkIqe6SrD+QlN34pkqLpUn8N7wBo4P7xaUUedfdfCDsentM4u2C7YSiLF8RQ7K+Tph/g1R/umhq/wV7UQ9Gyadu459t4M8k5LJAgc3uGRQBVh2jVE4MERCr7bF85/K+1eu9jVhEyjuFg6ko0IyZmpqHuAYc/d1zO1TxDem+u3rn600xsg1DEjRu6IVZmyVG/TuD5X3TtOaRNTaebVCq28C+i4gW5Mfg2Tmvi3zKFhngWWxx3V5FUKrTvDG0tlvWyH+luj5bozf2I2Z4LEfi2cVVBakOiGs5T8bLcVSBvA8MrhlCpdZMdowLRCOmcFj3BCW4T6be6MA5XvaTiKNgaHMwyRWlXBDYFQhMiVz1mKMZpygJzXcQvTJ+zdZEDGIiptfPqPcN+ZcmVIFaL/JQTncFlqe1nUAzsoME+mlcM0yHXqkMije+YjtFkjTOHPpyEoshRa1zOUIeWe4JXiyi5cyxQjRuxa0RXrnZN+dXv3xgzGLpx49RqfU/PYCQQnBUV2NJOpA6S3vorAyaCu/pSs1WZ8XkF/C9B9xpH5fQJ995KmhufXnh7jrGMrqKrSXnChkGju4P7mcTwAYPO/FM7pj32Kc8Yn1j5tWYRDYBJLBG/noACflUk1tTpeRGhLJ89EYkGr6qOq+Oz0+Yrl6qKHAttB4C+VGeUpxbakP8WP1gIKY8L5M5o1iKM5lSThi5iiNu4ew2F4YIdrmZAxsNUdLQEo6vHB49I5BC3GaiBWqp9DgLxRNk9ych10Dlz6dLCHicO+6cQz9wSNtYgqSVec/vkkkgVeo/H3cUJKoNkwA2H4+AUzNmf7Y0jzCRSEb7RZhoNK7AyorfYOEOhpNrzSp3/hte8UrriTujQD6unhrKpiJWGz0wYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The federal government's most sensitive systems must adopt post-quantum cryptography for key establishment by December 31, 2030. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 371,
+     "file_id": null,
+     "start_char_index": 13,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " Under the same guidance, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "nder this\nguidance, federal agencies must transition high value assets and high impact systems (i.e.,\nsystems for which at least one FIPS 199 security objective is assigned a potential impact value\nof \u201chigh\u201d) on an accelerated schedule. These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 381,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "federal agencies must transition high value assets and high impact systems (i.e., systems for which at least one FIPS 199 security objective is assigned a potential impact value of \"high\") on an accelerated schedule. These systems must adopt post-quantum cryptography for key establishment by December 31, 2030",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5511,
+  "output_tokens": 440,
+  "output_tokens_details": {
+   "thinking_tokens": 124
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

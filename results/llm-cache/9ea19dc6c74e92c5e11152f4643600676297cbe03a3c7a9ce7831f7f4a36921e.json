@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpbdoWRRpTB5h57KvGLQ",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSsAYKEAgUGAI4AUIIdGhpbmtpbmcSDFKLVgtjOBRZrqiCfxoMy8nCCikzLdS7N91WIjC8IbTudH9N6IPdB3Es+ZmpeloHnaGH52tng+st/YZ1B2Pst8iS0RUYt3V12QwJdBYqzQWSmiDWhJv4L0jszR5bCt1vOjUXGPelRmZoF9Mvlj4UPA/qu3AZzekn93JanRvhS8Ob6E2yYelxU+qsqcX/P+7PQVA+KnzOx5iBPSfV6Xv8blDEh8eG/9KRXyLyKNSCtaPFbaDE/qecMLsdUSNnQWmHJIgT29m7CqEv3Qvc5JVGmNTz0m9kw6PH4w0+4qFBfuC9bfqn9ztkE3HUw16YcDlbiZWK75ixa0zMQxABHBP4xu0nTnUblao6A8upuse4jWC+lVnwbovo19k3rNPlsn19rWafE82keQuyLocwldX/CWjyhNxg9sTAkLxUW2VyN3EgNxKDwZGapYjjXBOO/wDo88tM3pmDBSaE3RkzDX20XhGQjqvvN14lcLHFnpIYAamazRnCP8cHAIoj714/+O93ry0JzDQpXV8eNFk4pWqNL3oWpml46MZ8zmCzydsyzQackD1tV3qxmIwLiBLlElQbz913mXUFKhq5SKggRLDcVBLa4hhz+st4/dVBekUSt7kNaALpxoBiVrfo0cCObZb6xHhJWYgffCro0sZi8FcjApFCNvXMrPiLkhx7Hro6G411ieoIsRBGyiE9TizuFUDfVc+ri/v8ANIrssxuDAo5ghgG5WlaZZ0ajKkO+9IfSQ01nfcvrppNyMr4u8sXZm+IY+AcvglbM5CFuCehkONqzwO2toIbtWOornmlXv1+JfEix3czcUy0pcFnhAWjZf9Dxs8C3a0jOl7sBboVfrfRvSC+1SyTy+etOfkHEfp9N3Rb9s7wQXMov/Ailx59KtKZ81/kS5AtY5iY7howYJmKE2bZp2J5nRqGzNWzsoTleshKL+n0rsb7Rhe+0gqMzws1KOfOC7EZGJaC0omYn07Ocaz5vVPnP/ZPdl7dM6MzOLnyE3tKP4r62nvaNnQ2UOZA/ys05Hm+j+2XSN4SG+OJc7OyjIFgQO72vYDSKIwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The \"harvest now, decrypt later\" threat is one in which ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Encrypted data remains\nat risk because of the \u201charvest now, decrypt later\u201d threat in which adversaries collect encrypted\ndata now with the goal of decrypting it once quantum technology matures. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 666,
+     "file_id": null,
+     "start_char_index": 472,
+     "type": "char_location"
+    }
+   ],
+   "text": "adversaries collect encrypted data now with the goal of decrypting it once quantum technology matures.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Since sensitive data\noften retains its value for many years, starting the transition to post-quantum cryptography\nnow is critical to preventing these future breaches. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 833,
+     "file_id": null,
+     "start_char_index": 666,
+     "type": "char_location"
+    }
+   ],
+   "text": "Since sensitive data often retains its value for many years, starting the transition to post-quantum cryptography now is critical to preventing these future breaches.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The threat is especially relevant to ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "This threat, often referred to as \u201charvest now,\ndecrypt later,\u201d underscores the necessity of acting immediately, especially for data with longterm sensitivity, such as government secrets or medical records. ",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-draft-2024 page 15",
+     "end_char_index": 395,
+     "file_id": null,
+     "start_char_index": 188,
+     "type": "char_location"
+    }
+   ],
+   "text": "data with long-term sensitivity, such as government secrets or medical records.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5329,
+  "output_tokens": 254,
+  "output_tokens_details": {
+   "thinking_tokens": 68
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

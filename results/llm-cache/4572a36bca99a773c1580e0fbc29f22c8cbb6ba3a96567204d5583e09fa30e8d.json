@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpapxBkXzttbMnDHJK7q",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS/ggKEAgUGAI4AUIIdGhpbmtpbmcSDBZqXDwdn6JLEhGCfxoMXGVZLzIy3AUru5RTIjArnj6ZkHN97ptpsj8oWZHZNzaPMr99eoHEblLwaTge/pMhAxW0qzPMCA52peT/sXAqmwjiAJa7La1tRFqJhXkwHgePwT3+km1H5p/TPZ/1m4XD1O3N2NzSNi4VLq66jq4qQtKLlWNrzjZ4LP3BwKBexc0Jfp5zy5qXWma5Id2jwIxbHuKZ1xZtGimmzA9cDIxiMp06J86alsLx+v8nd6iPATPMW2QmQmBCIdSp6vm8s/obHAwwLJ5CNHLavqHxBbGfCecuRNvHqG1cFWGZNR57mP/ulpmBgAUfQ+K7mifdj84BrlJVLPDfTn09KME0RGPcVb3zSext03HgapX6EFisCQLoN2YkWJLZuH40EZ1PbYv9Ir/jUE7WXIZ7BjOgaMf4YcCYckLRLK3WiBA+PD9pEltin781RKipkQqRP5Np9Y+zvMTOs2NETNMwfsP6a2LTOyKpSMYYf+bmtMkdEQCO3DpnGprpG+nytk+H2UdBcRcZwGvuqnKhUs3vCnT9zwEusXwYMAL/eK/KRIw2okGE2C5/NLku/b73jFBzaPs+wY4GfnxPR2GrFnlFxZuG0PgKyIFbt6WxTU3z5hSZ5LbWUs6gzVqnvmqxKHABBSM1Sp73IvCc1L4LiVg3D/4HTG9ajY4n7SYmSQBaQdNRSyGuvhg4QyzkgUA2riW64YLNv70bpYMFvuVwnLvOL7hAYVww9lo+M908kyGz1oB9OGOWS5ZbVgUyxTtJmuW5AdyUDY6tKpOYVCvOJEL97wRlWg9VL3w2BRNZbsI69weHCJ6cR1roEKCNhAKNNREnnxtL74sWqrGbCMM59nBSdcCBdVm2ZFmykGTRPCXilKxU9JHpDBb9CfedqU8xi7pJNiytUaKw1P4Et6pAE3BiqPkRpTlE70l/YhU4wYo9OOJSVAz/+cUUH8vT+bOysAg9SP2drZGo/LosAiHydCbw9QX+PBCqRtM1BsiUNj5DvpCWkJnP1JazKO/XmSXLeCm3yDhF2Tr91gE5tSs3wePJKz+L7WTLeewOA1qJ1i1yNSTQCDu8w77OD/E5UHQ2OLEwD58ZT9hX6YRcLpI30tyU+PW8N7Lt6zXRDPQIp6SVggmyMfewzezjFXNnS5IsXrXTxtcKZhr/Wdcc6m4rer7oLBsEbv8lNWhg74sDamkRkxqgrm/VDy6dLYVTYG/mXdJ03IsxdjUbO0Vs8cBmQC68xcUo96325MpMVyr2TM8zvcoGVGjYx5BnpWNuxWaLfwrl485X/AjgP/qU9hEhqtLRwynMhUNEpJGli9kFcKjl/i9zWuvFdqwJTgognp2BxhMTFMrPP4k4rQuQUKmfDBdPoS8nntIM+fkzPHK3PediL5jWWamYDSrsexsGEMTweIuXSQHhBvJBZsyepkBprI9OT5ZIYmOal3GOpd3IWhFh7SwcA8/BZI0r/B9OGXfOv3lyAF5a248YntV10rt6gxwLVZB5GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST selected HQC as the alternative to ML-KEM. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "As an\nalternative to ML-KEM, the algorithm HQC was selected for standardization. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 1053,
+     "file_id": null,
+     "start_char_index": 972,
+     "type": "char_location"
+    }
+   ],
+   "text": "As an alternative to ML-KEM, the algorithm HQC was selected for standardization.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "After publication,\nHQC will also be an approved post-quantum key-establishment scheme. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 1140,
+     "file_id": null,
+     "start_char_index": 1053,
+     "type": "char_location"
+    }
+   ],
+   "text": "After publication, HQC will also be an approved post-quantum key-establishment scheme.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST has no current\nplans to select any additional KEMs for standardization, although that could change in the\nfuture. ",
+     "document_index": 4,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 260,
+     "file_id": null,
+     "start_char_index": 141,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST has no current plans to select any additional KEMs for standardization, although that could change in the future.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5211,
+  "output_tokens": 354,
+  "output_tokens_details": {
+   "thinking_tokens": 188
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,55 @@
+{
+ "id": "msg_011ChpbmvTbv4bHSTHRoi5qn",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSmQcKEAgUGAI4AUIIdGhpbmtpbmcSDLaAQjHvTCR0I7GGgRoMkEt0UCQvbiFCTvoCIjBdUTuE9Msd/r6g6QNMsJQkbWSlBFH7UjTiad0bhVFdPUj2uqA6Zx86dYcQtrWKhG8qtgbSVDqmTaEsn0RXbTr+VvkhyED1XlBeJb7+BE2pjUMPSIrr6ov3uVh+qkyOipi4Gmn1LUgKcSdUtJeOUzXdmJy2C0sOWyTgyXCPA+4w14Gnp7ahxQzHjf9899dSpBhNGWun8m+Z8Tt0l51+r24TYDV8yHT8Gg4G8Qle/vnKi5vigQQ+6EU2873YoM0/s6bS2WdySWLtkIe4gvj/zDIWwKKrbgguYboXA4QEPH8rUGLN+P8NUb4BaXy9gvJjSAqrcaj0FHa4atKiNiHt2p65FNY1NrUVQV288efaM4Pc8trF5lDrIiwENTuMOho+Ou9YyRdlmlpwLFCK1NLZp3Hydf3bKsTzPAiBQ375jJi8c8JC+Q4cbQUszM8CuXX6YZSI28/esoImtGIruURmfQMRqnE9G3Q8keOCsM7u6BY3OniJ8TeJvO1iyP5bBIOyXvDlYlWHFWYgEEhJEujvVCP2iorBBmLwu/xyBzhyymJB7XH+f/Y634V+sVf6yp1+zXcpmkPuh08TD8M51ZxDdLzpiubDBUgcB6ktT/zxvHOlvoRkOPUu0I+EjN3CsBFPCfnAonAyKQQAnMxJIkg/JNNJJDdUDcExOIv8+trGhAmxos9SjDHtUlfeQFUHXOTr0JA9LpsZCXfKCDD5QaLl1Ld3PFGCX/klTuUIJr2qQn+5QKUzddVqcwIk3eKSPwvdkBnWSEtNdvIx5qM3nARaAksCgBzXzLox9DrknGo1m86ZW1BuZje+gAQtl/Y/0mk0Tk59eGOza2Byf2qy7NWutGN77/bq7v1EEAqCG7xGZ5KdgobKIbv8vX2rszevAuyX7Hew+9yOel+JDxNI4r97z9tGzC094XenFuQ41UGmC0zvKowIZmeGRimS7vBFSTmGh5tJazziX6nsLOjgJFInS04+o9Ipn/VgsQcgT7OYpEFxVOsUu7Ti/PSFKXvF5zoM88Fuqzmp30kcR638pftSMz/3hohPvFOE4XVMS9dVNDj0N9wwcCIDkEPLsQE31CP49CkW94bPHhj/gn3eZ7ex/EO4+c6/p0WBKZtM3jj+p1Gaf/aaL1TV8IXO/5o4fbQlbyDrTN/Hpu+CHs0YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to the CISA factsheet, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "NIST is working to publish the first set\nof post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial,\ncryptanalytically-relevant quantum computer (CRQC) capabilities. ",
+     "document_index": 0,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 1063,
+     "file_id": null,
+     "start_char_index": 834,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST is working to publish the first set of post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial, cryptanalytically-relevant quantum computer (CRQC) capabilities.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5558,
+  "output_tokens": 202,
+  "output_tokens_details": {
+   "thinking_tokens": 91
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

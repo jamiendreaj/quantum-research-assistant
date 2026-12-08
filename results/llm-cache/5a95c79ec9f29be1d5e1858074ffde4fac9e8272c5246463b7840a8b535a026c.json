@@ -1,0 +1,40 @@
+{
+ "id": "msg_011ChpbowxT9zrA2CWgrNQq3",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSmwcKEAgUGAI4AUIIdGhpbmtpbmcSDAm8r9k4XUbfJpQLKxoM7WHraJFdMnKn97E+IjDcll0qhFz+9TsDjlZvfm5sVEDi6GWk5S7I4UNDXpUlzoxqGBjm2oPy7IHYWKFPj2AquAYMSvVoRgYnBz1PVRbbQ9oBtPhj7jTveKUeOYoRq6CeQLC0XBz0JvQPGZcqascpDf+o/o43eQrBGkujiNfAbPfAAvL/HRTkvRU3LfP29SdCeu5nFdJJytDmNcQPDdvhWH6ukAZXrfBgIxlZ6id+6mD3DVSYeGLXA5hUmyXouwk+hD05/DDHMkyRLe63T6Q7GASGB5vDRJlAskR6KWJWNlKCr7D4mRpQnDtxr+HDe8M5QweSZV+BFu71S/Fjr+kjsbVjbY1URQuabdjrT0ea+Dsx5jaVQwdPc7SiTy0q37LHs7FCzJ2wkt0rTluTdjn33pjM1OTzVva9XJk4zDd+L5lHcuuc9tHwYeDbRLMaSFjK2l1GGM4xAqGCPwOYVOKbREvFCfZZ4KmnAtJ0/yuOpvW77Hu79oX3Hh+NI6brHhxtBYeR1d9uZQXDwcfzqfukD181g8Z/Ku/NTsaf0fpqbxRUbQBY1OpB98HFBHbnhT34w6uAeKJ4Y0wv1/hglOh5MDMHPejnOzSQpGN8M2a+9PxQqS8QS87MnYKtvvREmARllEnsy2sp9WcR1omCG5BcppnbVRPF3r9XiaObg5paZGlD8YvtE0pjkguVh4YWZGW0rSHlfCRzKOVPmqslXTNiKtsRitObrrz98OznO36gKoR5BAxYpDigcH8DU6PdMgbKRbRNyVrzEsM4qeAywPN0OHur9Byu81/UUA4gj7KLnjOWbK+MP2gwTLmZ6llNmA2d5+yICT376f+nmOMSz8+E+vv3tJ8rdRb3A7zN4jK3aRcfno3Zl8D8AOUW7S16gqzLWmn7jU6Law3RTnTphVu8Hai1cYXcTctpYE/YIHDYQXgbGa4ZFyKNtScIGAxSAlzxTCgR01rZOaUdYRlN3uIm0YKhF5XOpHcQP86D9c7ipN25pOjdbOXxd4LVFKcd0HX5qcSpgELSVGuUJc0XXFef7l/uOx1+kRp0fdyfMzei2O0ozx20mjOhXuRKIxBoSvo/FFPFyWEmNYtmotYHEthKx1x7ehSTn0/YNcDrd77031yenT6JkkXxo6tPJeYFU8bHyqOkSH3TuY1EzMPcPLPAlioRQE4bejg3thgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NOT IN SOURCES",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5653,
+  "output_tokens": 121,
+  "output_tokens_details": {
+   "thinking_tokens": 109
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,55 @@
+{
+ "id": "msg_011ChpaqyAp8NSbEcVHqTb2N",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSrwYKEAgUGAI4AUIIdGhpbmtpbmcSDKmvmOU1eSxmO8ckRhoM55cXD7p+W8Zsh4llIjBIHoN6pedKFHiaM1pLz/WFXCuIGzDP1kHfxqeYuH6bODgX+8h5kT/0f8XQb8uwMz4qzAUksO5cLYRKL3wip8/kr+ogGyPMjadZ/iJ8AGgK40P1/NCl7xgPq4Lp2hw67YUyc2mfSEV8Gad9QQwFiLaC+VuIApjdsnOuqRx7RTjPJVmt0IyZqwYjcKsoEYMzopja11JjiyEYWE7RqPkVgiOG4Zb1F+bdwe7FG18i5X4fv1OfZf7fbmSNqedxixXdYB6yeXqfQYxDA8we+WJRHTuOzHF/fWo0Cy0UdQnS8OB5dgLC3RSaqsAvOE/9EV0LDViJyZM0DYeJvxNJN5RX/CwOReIAqkb5MJSW8QPCOz5/r61Bfun+fmnwXQUVDlSPzgy4yE71RB114bhO1tljQfcxAEfKRhN+ziGkUZNVWxmVPCjklz1c+StbMAPhi9EEP5GUBjo+7DrRyQ5chSD212+/UgHAvhEIy5Jr6rbpeCdiRXKfsj/87nunSQAN1ONJQqZQVWMZ1TifGWD4QdVUJ7Js1QNbErm8JIa6eo4ibKo+Dx3cLRK8ztniC3/LsZtP1SEpqC64PEdNYbfdICC3k0T75NUHbR12QrOhpo1/1b78zyXoY6MChUdt57pULGBgeHz50vlHjuztpeB71J971FrP+Z5BANYF+30mH4ovx0bUqTQ03QxRZw5+Mzg63908NemFqIO0oALJ1LHVv7QKTFznru4oXujnk1COvbFTGgWI0LicilpdOxZz/LLgZ/8cfpD7Ic9Wcj6mlitKzEl8kGoTNsTVyDXTQDjAZw8lwLSDjU7hRA3HoZkipWODlascZVjs9NvW3CyGTHhxuB/1W2RIqGmYHdbaNb9eJqVT3Blq+V74UsAhmqyC9QsaoLU3eunKf63DSVb6KohzIVAt+MwnynPrKAhDmLPxSetH4uDj8nrlzEFkfPZ73s2p8Clv3Yw0Dd9FeL7vbttNra8MMOLe9ws1l5OZy8sCqca2FR1Xafenr97R42JqvoP9d0VvtBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "ML-KEM is derived from the CRYSTALS-KYBER submission. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM is derived from the round-three version of the\nCRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization\nproject. ",
+     "document_index": 1,
+     "document_title": "fips-203-ml-kem page 10",
+     "end_char_index": 1191,
+     "file_id": null,
+     "start_char_index": 1037,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6797,
+  "output_tokens": 179,
+  "output_tokens_details": {
+   "thinking_tokens": 71
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

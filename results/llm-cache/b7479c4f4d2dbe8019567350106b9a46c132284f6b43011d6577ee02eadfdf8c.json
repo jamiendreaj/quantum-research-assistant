@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpbeDESSj9DqfJwwsZpQ",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSpwYKEAgUGAI4AUIIdGhpbmtpbmcSDJUa4AB6qBTLP4ycrRoMKjULSsjxVS7WeSoBIjDsX1mu+H/n+bnk3ymL5SkkCal3F/jnylthbGu2NJz62u5etPZs4omvtgV5BR7ZKW4qxAWHmipN9mzcm2woMxyoBVg7/5YGPdu/C3x96Tw+ruQ/Q+dRLKPv2IFsUpz8A7zMz/tku8cPwy1TjozZCqBZ080q//Ap8nNh7J8ekAld8EdvT0/owI6buM0G5H9eGV+/DbbRfVUZyvzgMsfMUwW7MDhiIfGC/w7mkDO09yEB64HE4vhkhT27JStvLqQcnpYohE6S+aKZhuVgpxZldetyyiCt90jR3mOjnfS2XPAtIqAu8mTQhcpX10zRQHe59X8dS4rBGWbWvZV3y/QRM/V0dAfJtAokKyw5nRRKrjVQaIiu/uQ8KXgS1IN28QcXDbedIjwHwKmTPFUlzkX2eWxX1zEegNbnIyI6KvXtM6VNVoVc8abKo2stIZcunnC+TDZTstPGSnoqjkIAIpBYGD1gB0iMWZAbU5Cw+vpByknHWUOPdTjtJgianu8MBqqaUHkaaRnJyMBESGHxwn533WFUsqbw8qft7T65BFz+kRirvhTnRtpeSAQpAPa9uQ44aQyRIf3ZMkb2KKjQzNtXtxMZGCNltZBlI5HEWSje8x4lLVLOMbttzOdoT1BzMfw54j00iEpOLBYQsbI2M8EzgeAfbWAA+0g4gp7DpuBxLfPZHRXKv2vSvfF9oxsvoZOGbKLXU/v0ULF98UZ6do0VkT8T80S8kNvaExlLhA4HBZILO2OXRG3IbpoS7QB5MlOoUEC5Xr6D191KehbxHYlthKKyeaz1vuRi2Angaqp53MrIvD//q0OLI4o5JpboeVAcN0PEeFcqlPySHIwlAi/R+Q8568sYM8LYa+J5zuLWuAqVAG+qhnDPUOU9OaCCtRdpWsBsW3bimnOB/uPO7KswkNynpizXzTNwOVxpeZ4lvVOWihterUjvK5fpdU6v/B+OxxqSeMXABpG168kYLqjdHRAwISI5Tu8F5tEAZ+blTzsmps1aPUtU43oYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to the block cipher table in the final NIST IR 8547, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Block ciphers\nBlock Cipher Parameter Sets Classical Security Strength Security Category\nAES\n[FIPS197]\nAES-128 128 bits 1\nAES-192 192 bits 3\nAES-256 256 bits 5\nTable 7. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 25",
+     "end_char_index": 363,
+     "file_id": null,
+     "start_char_index": 195,
+     "type": "char_location"
+    }
+   ],
+   "text": "AES-256 has a classical security strength of 256 bits and a security category of 5",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4922,
+  "output_tokens": 137,
+  "output_tokens_details": {
+   "thinking_tokens": 70
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

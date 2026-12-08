@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbfNy6rAyQvhegbzSkr",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSqAkKEAgUGAI4AUIIdGhpbmtpbmcSDPCb8FPwrwS7ScVc5BoModXMgMq6sD6oQbceIjBoJ5DUYM5MlvBHPua9lAXw2FGBTr0CGWHP+NYkEjRwNilmZVY+cKgaA5ZiLj3ZV/8qxQjxcNUEtOJrO4zvUZWAgtOOI5CIV+vIuT1IFUIau4UO9XJMWmlYKtSQ1lgwkEIzfvhqhYiFAppCh2CJtndVgb7eBj9wXu5ZP0DDCwa3gsXdxLYuG0j+LinSxjOODEI7HnCLP4PX6w6qmwTlk1eFpm4pGpVtlNrCxIlyzG3zqvDWBYNUu84gCpOgChF6vzsRYQt/yETf1rVmQ/0GBIwplcjKOTG5XGMOPMKlkq2GiS5P1BJGE5F9y9EIomZ3ev07StLG7VDIAXh4kNDNedaguS6zMyGQUwTSRMYVqUrHIHQVwEGlK96ANE7wfZ1UgeMtC7Q3/kxLR5HUjvpzmIRrF7IvQBOQ7Hs9Q/IYAekhjTf8idHAHegYkAB/HJXXzjZ1k/7z2eOS9s+YT7Ke90QhmegZu81qjeHSVZqf8vUPmM2YM3SMVhiyM0ophIT4G8KwXZhDWtgtxKx6Y3nDbECxbYUSjEbWlolmw+wfjL7yamTpBG7snbIpAkM7pu27lVgalqxwfLz+WJ8IDhRd701FZZ7i4Mk7MVyQU/a852gtp3Gw8xKiln8yab+TnejU6wE25t6FQ2DHyXVQO2r9GIU5n06AEHNzXi1k3fZpQ45PRYwrLaz47tu/K7PRzq/+oQscb6Rz9j8JnEpRCVdnjOYNtm1b2BFhwRLjm5wwBd4s7i/TiUo8oZ/r8PelUCzl3m22z+XArZv0VuuLCnHnbqyGyFid04vmSFQ2F5Y1ViMpKtpA1l4n6iaY2kZ/hZxfrIgII2L1BYCcEYdC9ua2RwffHJbbsnS0iZgP9u2//MS9J7mBnp5wtVlfmddDo1qIZihVhGyCVb0YDjtNbbXir1rh0BSCm3GKt6ontdoDkoU1/8kYdHAaqbwniUjhnZ2ODXoSpfJDJh7BM2wTslzXske7HUQUUba0Mp8NaM3mmA+lO7xIcnyc6mAV/teprXnAgwOnX19OJALOMt9DM8mohX+1XkFqbW9NpFlkMhGPZ4NTT+dwU3E1U8oJ4BQRc0ew3fVn1Zpq/ELzh2VL65vh0R0SVnBjIcnHMnV8/LoskHLBRTHWUWubGWxFBxnckzzt8YKN+Xa1VG3jkJjpHz4QJBixEkphJ6kML7z5yP12yusyZCUq17jSae7aM5XvgQ74CB+E0tC2ElYGja/+vgaEt+iNkltB26iSjdgBaa1rBaGS3weKGmDwdXFWJZvzt152HITGzAOiN3v7iMI8rpw4IqipwTfHgzmkDA1lQGZ/ST5RZukxC9XOBGmsVo6Dxgih4w9gQch8/KChOgBmahJ3X91NAnrw6vNo8GT9yxxx39QnKUEoXgS6FkQ/obp7gn+07+eXTR226wONRpTusJCLlB1uJIdzOA/meKF4jNJVi89aByjCiJsGZXNMmQKzD+v36CnIKKRy2jA71ESxV+iTzO+zQoTmT4V1rLWXtg4jA35Aw/zxUDVNKdeZGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST SP 800-227 defines a key-encapsulation mechanism (KEM) as ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "September 2025\nAbstract\nA key-encapsulation mechanism (KEM) is a set of algorithms that can be used by two parties under certain conditions to securely establish a shared secret key over a public channel.\n",
+     "document_index": 6,
+     "document_title": "nist-sp-800-227-kem page 5",
+     "end_char_index": 205,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "a set of algorithms that can be used by two parties under certain conditions to securely establish a shared secret key over a public channel.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "A shared secret key that is established using a KEM can then be used with symmetric-key\ncryptographic algorithms to perform essential tasks in secure communications, such as\nencryption and authentication. ",
+     "document_index": 6,
+     "document_title": "nist-sp-800-227-kem page 5",
+     "end_char_index": 410,
+     "file_id": null,
+     "start_char_index": 205,
+     "type": "char_location"
+    }
+   ],
+   "text": "A shared secret key that is established using a KEM can then be used with symmetric-key cryptographic algorithms to perform essential tasks in secure communications, such as encryption and authentication.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4620,
+  "output_tokens": 380,
+  "output_tokens_details": {
+   "thinking_tokens": 214
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,55 @@
+{
+ "id": "msg_011ChpbgXys36SorzPgayBYN",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSugYKEAgUGAI4AUIIdGhpbmtpbmcSDP9ZoNCfaFIUUE5lHRoMWtgX7nLw4IUt3IHQIjAUu4G9EhMCot1xxRnON8GgjXaagsbo6GO2g2tbpMY8yKCU4lGZJywF7xEbjryhYXUq1wXm0w1WLDh3KmTricW4t5wpzvR2MzUVsjKHqxTO8suPlybiQTq+2QkCmwZhGjCS7KF5Gz5cr5Oco1lQ4R6BwNbnxgOPT2insMBOFifG6u5g/lRPkrHfdSYVR7iMXLppeImy/Y0EcQ7oKxaS9y8vJ0p3A0QO43S/CN7k+GOzy/tVMPxrqAwrC5VywpBzlIYCJ2FSNj2g03uADmK7IbU1IKKebc6IixZmuU5NeZjGtAsVrRtYAPR4bCJWztHpVbfZnQyeYU48docOKQurkh9gmx4oNgB4B0c/clrwp3jNxrPuPUt4W5LX3rxYksSL0PEl8OznVGGdR1LpMaYl59Pxp4vEXoGBJHtKRYkrvu4ojES5krAALzeYkCnqIhoWepaWYT5Tu83QK7f8LuHcTXf/YNCOvjeA/jWXbAyAmndFpXrO0gKjIqbJIJM17kYhULFxXLyxwmM+wpj65ENP+nkTPSEoPMWwMG/vyGEmntoPOFyN0hZG3iYFpoQBZ1b9lYqaAm39/bOypKONy9I61YtpRehw+mNDWlJW/ZfF7NDV9JAGMUpfSZw7kxrtTsSI4IW2rwII0z3y+08bcFVwF04E3gwZbdDDPIbdhnTJKX5Hd3yD+y3lnIRME3XWtdBUdt5DB2Z4g9CYBGnQBBfNGpkAL6d/1y5LyEwCg3si2QiNp46L4q4Xjw1lvgEB73JwLH+IYIzY902j2zydZ91Gxw9FjH2ZZhcbFyh74SNP+0hD57VYqkPCanqx/GzeSfODAdVgXc9OAYsK8eiUpVfwsZ4rydP8a5241PydKqHm1DOulPfBokFfZEW/ZongzmcW2REXQh9zA67NbUw9JEQObgZ4hOqm/3GOyK11eRG7LLb2kRolBpvTQdheoG8tABBSPUY1UiM9ZH18nTkgtP7oQcfdgr8tFkuUTsT5RH/E+mclywv3MAnaAjXxI7cvodRhBr3CBlj3fze8xMfyGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to the 2023 CISA factsheet, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "As of August 17, 2023\nTLP:CLEAR\ncisa.gov\ncentral@cisa.gov\n@CISAgov @CISACyber\n@cisagov\nTLP:CLEAR\nQUANTUM-READINESS:\nMIGRATION TO POST-QUANTUM\nCRYPTOGRAPHY\nBACKGRO\nUND\nThe Cybersecurity and Infrastructure Security Agency (CISA), the National Security Agency (NSA), and the National Institute\nof Standards and Technology (NIST) created this factsheet to inform organizations \u2014 especially those that support Critical\nInfrastructure \u2014 about the impacts of quantum capabilities, and to encourage the early planning for migration to postquantum cryptographic standards by developing a Quantum-Readiness Roadmap. NIST is working to publish the first set\nof post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial,\ncryptanalytically-relevant quantum computer (CRQC) capabilities. ",
+     "document_index": 0,
+     "document_title": "cisa-quantum-readiness-2023 page 1",
+     "end_char_index": 1063,
+     "file_id": null,
+     "start_char_index": 228,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST is working to publish the first set of post-quantum cryptographic (PQC) standards, to be released in 2024, to protect against future, potentially adversarial, cryptanalytically-relevant quantum computer (CRQC) capabilities.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5373,
+  "output_tokens": 186,
+  "output_tokens_details": {
+   "thinking_tokens": 67
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

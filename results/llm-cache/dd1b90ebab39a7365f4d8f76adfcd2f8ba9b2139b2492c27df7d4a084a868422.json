@@ -1,0 +1,55 @@
+{
+ "id": "msg_011ChpbdhK75tsSo99yf7dFV",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSkgcKEAgUGAI4AUIIdGhpbmtpbmcSDM/N2T7hhnPL7JwZ0hoM2nOEEVy9J9Xla5jhIjDqSLWZi5DkTptGXgO1D5kdnkOjVcEs3Me/DdDcdAe1VPvOU6lWmFYyMiYhTm3skekqrwYN1z/hqpRi2jR3Xpi2SFMc+SCONYxRI5RVhhtig5uUYCRJJA3pxEPCitPW+th47Y6dWopIKxL04jbdLbgG5Pr3Tc4I8cldPR5UFO50Xee3GocI8iOk7P7eVwjVHU35+4akDWAqZPTMbfDTbGJwjsCfn29qnrhxAf+9HAPnD2ueJdqDw4zFbx2gFxSMfW44iqEuDgPoopy70vrhNrYPmAjDBTriBY6vNmuS+bZSXA2THgGp1RYQGBNSjcP93+csaruKx621lpf04QGyKwN1i4lgwc4Yyk8mhZ1ybihY8WjdCnF4Ly5vaZN1xNnQ9UhJKsS82ZD9oWjOBRMGLlUT12ksLBEgKC74BtUcJtSgncykqa1tujfXdnqnrT32f8OXtuNeRV3tC2jGU0kBgk63yPIQtSFovwVGvZGZU8ItjaHHNBfRmARH1q2U9t2zvgXSR/OaUg8itkmGML00EpuWy2PaY7wRpHQrv1wu8cTvRwP5YCFdtOUNBnTXm0MFzgPXTMndjVnYDna6g0KlzyNS+bLU+63986pBmVIR54XEW8RtDpz2Ic2Za1x20K/Y9Zu4X58Ymwq4KIOttoVroGD9R9NrQvb7zooHB8sFpMSEMDOGnNLrqAzEr2dBmsl1OiU0Whh3S4OG8QFdi721WcgB2zn/sHaQmOBHE4zVrfHddOZqcbC79s0MxH67MS8SDmQddjWKbdZXoT2T/4pbDUY1QT+ecQF2l1pMa5Yr1DJAuwWHUE33uff5VknWMszf8ORr9uPlShwxNSQ8kfpOpIZAernXGR9ZiDfHngCq0VBTBeR3EK8Q27LuuJmde9EjfbQSxGzPlEHuoPis4K4PpdyhyT/JtniqGui7pffGb42jdT7rRzfcGE+ANYMJiPzjC2Ve/KH2TGVRyaEXMb4vGnHzyL6vT+YxCy/j2F2asuQXiPFb8GqatyoVlXDcvkQgI/R0brAsQGF6maDQeatyaYC8cSnaW9qDhPfzV9LlSPBZb+L4QE5p8AfxdyHjCsADtEM8MNwAixSjrxzmdQi0GKrrDp1d2g0lxW1nxwv6WsrYMYoQ2eIRxa8LLk0ouhFyqQ5kBxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The final NIST IR 8547 supports ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "It also supports the\nimplementation of Executive Order 14412 and OMB Memorandum M-26-15, which direct\nfederal agencies to prioritize the migration of their most sensitive systems to post-quantum\ncryptography.\n",
+     "document_index": 3,
+     "document_title": "nist-ir-8547-final-2026 page 4",
+     "end_char_index": 751,
+     "file_id": null,
+     "start_char_index": 542,
+     "type": "char_location"
+    }
+   ],
+   "text": "the implementation of Executive Order 14412 and OMB Memorandum M-26-15, which direct federal agencies to prioritize the migration of their most sensitive systems to post-quantum cryptography.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4345,
+  "output_tokens": 196,
+  "output_tokens_details": {
+   "thinking_tokens": 97
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

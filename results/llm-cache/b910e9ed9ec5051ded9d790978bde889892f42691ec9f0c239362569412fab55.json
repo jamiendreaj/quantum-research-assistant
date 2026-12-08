@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbjYPFdr8at5W4M5WpX",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS6wUKEAgUGAI4AUIIdGhpbmtpbmcSDMuMIfC9JFQFSr58aBoMie7dYP4GK8cisgfnIjDnZBV/bKbnudaAMoH+0ta5U/mAtYlLDSd6mA8zl5RScR5O3lhjcYBj2EaS1Mnqk/IqiAXs6mx5a3siidkBQT/ALyvAt5Px5AThB8mVBdaslObwewIcrKLzgki8dJC4KaXUQobGKftj0PRAPLcoVam6M84PAbdpOsbi8+weIXVCHOWVrRLr4cqD2A9wsIz8jTyJYaUKUp7wbRLEP6SwjBPCqhEEGnawUrapgToyUgx5gzjhA5r2aoDAIki+9emreklOsNpnzFryWJzyFgdxk7vihiCpvkipAPFDXYXnO9k0gHk775M9yeP96gsXBekcGdNnFJEvRMngE+hmQvpXk+WHjVQ80UlOCTIMb1UQaPsblG7gnpG6xasYdbZ3Ss3UGClu2Ovf90j4ayf5sR1ndh32XaR5Yy3S5CzQ0GuEz0DDKxg+dYbzDW5wsPuNMzNwDojtuQFozT5mDa4J61Q0DgibVWGjYEb1VKni79kgvtt5inv1qlzyzwt22wldBGF1MM/kszSnpkKQZYVzgq6IYEB8rfrTDPus+VYPkD60aMp+uZnGipWKav0ysOKsVRYguBaR8efIOvraKMPHaQea0kuMTsoEYFReZxgQX/qHRKKqGmsWJIiYTDFTdV7WrigP6NoZRbRPjoYKj5memu3ItJ3IIJoxVh7rdEdbO/vCwyBuop51xgm4VNftStxn4VoXxVUNcQi7VCwZRPd0jndLGULOEXmKAJZ4MgFsueFoyFhRDGzKaAGOj0bp67tiOxIHxThAoG88dqLYeTMGGW2Y5l9EhcIrK24VQ5QUb4WPnNfrcqs4jhlSsA888Fc6wOeGnOuIcZZT2LV/cUUjfbsmWX/neXJBJYlEGzUEWN8pMFOxSjwAEYdnNaCU916XK8j4KDxjsh+BGOzQsAsT8JGsvut0hQhy/GIw67YvHO8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The most sensitive federal systems must adopt post-quantum digital signatures by December 31, 2031. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 1,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 298,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The same date appears in a second source: ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 306,
+     "file_id": null,
+     "start_char_index": 162,
+     "type": "char_location"
+    }
+   ],
+   "text": "These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5503,
+  "output_tokens": 272,
+  "output_tokens_details": {
+   "thinking_tokens": 43
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

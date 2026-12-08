@@ -1,0 +1,55 @@
+{
+ "id": "msg_011Chpbmob7JRs8RQsUQapDq",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSrAcKEAgUGAI4AUIIdGhpbmtpbmcSDDzp3snZnlPJvZlVmhoMEhofXc62MuY+PlvLIjCR1DTopg5uVKT1sNfiqYnw5rBD20zgAuFwJSZu0FrfcWNYuCn//PmVd55NH2yznAsqyQZGsbCV7QEyPawWgb1gQwf5LJGNzVHlPFwmN5I46Qp2TuIbBW0Z+Pyeg7dVcUfcTIRiaG3F+NpL5NARnsPH/ZIfOBGAZRZcgixP5OoygZZlHAbKcxBSKOdTOuNPvN0TKrfi5Mws9zHCCpkBnQsNGb5KX9rFh2vKIjCfI1zF/UK7wUuBV2l4JxInqyuEfo9+ljY8+CLKo78eSaIi/1E9gJRC10VKsxe6IfKQoUelE4jIxiiRQ0pMd6LnVbvq3dfKKHB9w2oDjiN5qjzpJqiYop1/6UpimHfUeoJzKYyqtbFk6hpIXluNMKHC5JDu5zpzn5ArB0QfLEN7NS/jk9qXb1ODrb8OaM00TEvZCDGgQtsvGufvVZDFGymNHwmVOm5BmOGpNmu/x8qJFfbepuHhnH9Od8GsuovdSy+/zDpj22hSaw72rluB6kFo3TfGBV9qrL8m2eaPhnuipRcgbGWmLfc5iO+OXH6hvZw5SFof58I1SO7JRoa17/sDNYAUxYnoGXSGLjpgWhRSdRWDaPLndN+wUsk4Nqo+hnuwIlbpTxpkVthmWCFrz2OAE5Nzo17elGbS5HtwTA8iLLOn12jgpg33a2dt2GJaZHR3YxL87y9nh7+WQehNbpqhdvKkbFy0Ip//4aYEKsLunGTR+9IZCO8KjjwJtuBVkDo1HnDNmE+0HN0g/PMoGphAnPo04Z+6zdKQWgTmyL/ZWJQXn65L8hzQBLrhTEFCoXnUvmL7EAXdLGhvlVPdUDOHr2eubGZ/0q7t/TBka+/60oyerKSg57O7+Bdyvan5k7O1zKVGi34lEOsL+z9yiPQWM/J/C2rNdGRCMXG893lvqnCnJ2SNxbfZfilf0pk5qOoa7lDC1RGSK5qzh/arU68f/7m4KXgrUrjEOuiiuEw0iKgBIbjciDYHQhIbQ+jefHHoRo3Cqqx11vyBpHloZBjqoj6Mc8dHS3WGulA+MW1SIgKL87kADkD0zna+Ic5Z+O9ras+6G15RR8kCK9qx7I4sMjRohtnzmibTtJfsLHRFzHjAHw/D6ms/xQc5Dc77LzrAF/3YRUeC/47YB3EM+Ik3azpsGau6MjUzVaeZe5yPqIJHY+fdSzn8u03ixFryCRYpGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST IR 8413 summarizes 15 third-round candidate algorithms. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The report summarizes each of the 15 third-round candidate algorithms\nand identifies those selected for standardization, as well as those that will continue to be\nevaluated in a fourth round of analysis. ",
+     "document_index": 7,
+     "document_title": "nist-ir-8413-round3 page 4",
+     "end_char_index": 977,
+     "file_id": null,
+     "start_char_index": 773,
+     "type": "char_location"
+    }
+   ],
+   "text": "The report summarizes each of the 15 third-round candidate algorithms and identifies those selected for standardization, as well as those that will continue to be evaluated in a fourth round of analysis.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5753,
+  "output_tokens": 215,
+  "output_tokens_details": {
+   "thinking_tokens": 108
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,55 @@
+{
+ "id": "msg_011ChpbkkdjFk7QjSBu8Bsz5",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSjwkKEAgUGAI4AUIIdGhpbmtpbmcSDLFhLM2b+aDb5CnYMRoMvkU3G0b2ptc7ehlGIjB6yztzy2bZgdFM1v4X9H7wnA1lFkDHgc0iR09Nh7KTlaZjSJ8aUJg0Yf1CW6/Mr9oqrAgaKtoHHZEMbjpGIxCDL+Jq3bHyqstQnk34qtQ+owJxqaNs8XBMR4xGoa4gGmS90ptCmJaOBt9WaUlntoHnAAWY+A2sXPUiyByPKjw60LqkVqkiuPG0SfJWNX4nZrjZ5jJhD9e/sq53ABbuCAuu1Uv4IYwpa6ZJIt2lWsOeKC/58FQu9+0C6PQvEFA/bO1UEcDk3raZOvqFSpK4Wf5XnkzBdxxxC4tCLJNbWKThnEkFo284xzTogIyX77Y+zWNQqgEWZfEqSqTrfVrzcVeUwjelMxpV+Knl4c2UEDSTzgp8fdyaxeC8SKpN66Wzo18d08uKAUYRXoCQ3+v2ecwt0n81ZL8CkGgwRtDMuITlvB0KVVPGE3zffWHNjs6Qgzzuf2JPpPiMgDsqN3O2QpP0uZWJzD/OhS9390K71xEE1A8UJxKvWa0JXovkS5dpsWCKBHAEWZurnR2kwglboaTqff22cPp3jxzMU6JMqWdLCOZXgh6UQoggyYRtaVXtXYqyvOvslzdTVsWZiJ1ZOj8Faj86QJxh8LdwE1feymfkMJklJQYHwYMVUkfS+9zg4eFXYFJQ2eeuD41uGlqPekMTOnAalc7NpIxTtIxV29FN6pkMMv+S6KyqNonbZwjzmulp95jftdPO3Ag8AMl3T68gKG/4YkEO35n4o64PKRrgT7DJY9T9L5iLAHOyMvUYwwA+DAKHMD/26me59iMXg8vGDOTmYIbWUxi/GhdP9jww/3uGjP8BYDpaCYET8VS52uU0X29R3HeBNcfoa1GcNGqgoQeFjQltYG0hyozgs6qzHftSCI/8/S84Afh9IlB3rc2moqxLPkD3Wsdj9qHL9eUtuOqySQFdl7HEnrSwzAxOQfShNqo3p1ypn0HqcGRI6TKZpo2tOH9xKLzDHtI7sGjOJQb6WjpGzIZMfhoS7DUUvzLNOOphDTl7i9iC5bMj1g4t5KPcHOUSO3ag1pY6tWSMQuPcKs1VtQJ/KR5SzEVnrTJiVIXZIzPXUeZb9qCDTF0vzw/CFo+d2DljQOcbdVyF1nuiSs0uL9+/1hPoGacU/lUcAtwMUb1sKHVObtvOgLyBlxidDPB1BKT+MZONvqGIROf8yhw0HhVb75ccW+EgSHFarBGahVvfaSmGLI+t4lOlhvOVw4A55B+4WJd70+o9OjczXbyCnXreknru/kB/X6yRAn1vfo33aUbsRxIxo6ASJxqOb1szcBwggJME3koqiMYZ0FS/pNreh4O+hjerMEDwYfnedK3CJPa5WBzDschHa9iXduK11Zr9+m/9q3hXhE+MXvWastOnW+Em8TG7L4CuzWBfQpVRwp3+aety/E+Sp6ZsaR0uxj9VYFGWI92GDI+mleXxEgqw8wcDi0plc+hMqNtZ7K5dTRW2tabEJAGp9VRcw7tPJROzE/92hhQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to FIPS 204, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "If an approved RBG with at least 128 bits of security but less than 192 bits of security is used, then\nthe claimed security strength of ML-DSA-44 is reduced from category 2 to category 1.\n",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 22",
+     "end_char_index": 907,
+     "file_id": null,
+     "start_char_index": 719,
+     "type": "char_location"
+    }
+   ],
+   "text": "if an approved RBG with at least 128 bits of security but less than 192 bits of security is used, then the claimed security strength of ML-DSA-44 is reduced from category 2 to category 1.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6424,
+  "output_tokens": 293,
+  "output_tokens_details": {
+   "thinking_tokens": 201
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

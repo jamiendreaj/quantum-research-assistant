@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpbexdsmWL57krnVs5y8",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSvAoKEAgUGAI4AUIIdGhpbmtpbmcSDA3levCvXLejj+t1OBoMx8RTtAgLztomr83iIjBju4VLoG6QaSX2+iKUAqhos8Pb0Nbpo0TQyGlnLgFq7EZ2VEj/Wfgwex6fYd76XR4q2QmKmWeLz2iJNWCLPVd0kkaRcoh4ln1HkC+19VpmhG5SyDFIXUOxnAZts6bJhKB5wTjIpYIRAtYl87CIQtliWLS2YChp+0V4t9rkVo2GCXVJd9SnRbh2J8KppX7Hxr4+1xdagoAMQwiCYCLFykDQ/rw81XPmikQSJ3pRdeCuevLY1rcxH+U2+kzblW9IS8RxJ60JoEcAvCGbIm7EC6qovIpTgQmE37ux5OMaxcqhZEKrfPZtHc93SAdrJixLg4YB5eNZHxYq5psJzDnkbIbsf0jx2mFXb4w2uT5AhzOaOvb2m5OBsVW5jniZJiGlm5F/+qXdTFXojzaMqKDo6S6Obhgig/dsH+BS1EQCKj3OcVbSRY9Gitqdu55H1El+T23LWYMNFhsqQBEu49D2/erQE+ho51oZJNFovzs48V7z55lqTjrG7wNPt+0hPfsiqn1Aq3of8G/1ShQhiFjeFoccGxnwVIMgqoLAbQLwnwGMyYmQk7VOJSfe6QL+cDCBzFt7NSYe0fr9squ28OqIH2FCoabpgJX1A2hJ5rjRjVu4yaTci/B944vnx+IfpWLzT7p9MmbHIkYNK17359mFPxEEgMUbvaHIrqqgDr+21NZgCvcuIlue6OuWC9yALWSVQGgp1NfdWlYN+tcwlbdaTFGMCENqk6hEiudGe9TWZHlDhhiXcpVGhSacUEjcUGB254fAST7ldsbL/rZDU/hC4b0AFsoTCKBprxDzIlFTYNo0JVnxsUPnydmOexgVucDtBRK58HKNdjgBBlUdbHaklqgar8yf3DIgZ4d6i9O9TO5JeYXl6lNUZXjNWERFCHrTqnFbMjZWCwPlXo56trBE4w1gJkZoTpiTZKTGrvTeLS0g/xamgX28MWuVpU+nBrqnGz8wOAuHmSryDMF+4ohLbEsYL30OBbDKwMRoLjRGg+lAhsTYmtaSKLgeqP4jjMleOxJ1Cjvpa99lIJMt0r6MqZ7ycCHLjzXvA2Qqr7dxh9dGIz6HdiQUmYvsed8wket5oW6sRhrpiayTCtyy4CfkfDoFmTHUTfDW9g78L0uLxjfJ+BkDVjJMWtI31/V7zTw4PMdSSLnBLCTWncQB6+cQhVpNSAuk+ds4wdR2OBXFcI9HRwaXFCT8WPwr+7YqrU+uyu+2JjfIGYpBsmzzdrD66tnZT5v0JmlHdHL6whzjg/iXZQIWPfp0mgnSxQRIMj+1W4tHnRumjUqQd+pFNTtoI6pbnYpsaBNG9nFhjIJ+izpDQnRePRA+mqG1mv7R7Y5zdV2Z8cbvaws/ZorPto1prl+U2DoCS+/8frVPCO0WwGAk29txfbyO3acfJ2vFq8TIfksTzgownmqiAfAy7tsv7YEOjXj1Yu8muCDQsYXfQFnFzmQSZz8RK6kU0365tHfeOWXjQruVk3ktpKzhi4v+9fMeKL3O6qJRPmfWH2gYsWJA4v2HK/AdayPf2Q4nEkwOfx3rs5rwyQ3dEwBRPQIM37FAGzAWH2QusDf+NPd/AmUuxJk7FB085QS0swUQnGVEk5ysbjgWRthxQmAWDQ8q1m8PEC6q9xtBqvwVC5I6j/e4YVj4NmaVy/TAkMu+dF9EkGxlpQ6103AQrJKnYl5vsiMozZWHkbNwgPf/Jr7DRe1LTo5Nq0A2uyUDlBg3UBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "In the ML-DSA names, the numerical suffix refers to the dimensions of the matrix \ud835\udc00. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The names of the parameter sets are of the form \u201cML-DSA-\ud835\udc58\u2113,\u201d where (\ud835\udc58, \u2113)\nare the dimensions of the matrix \ud835\udc00.\n",
+     "document_index": 3,
+     "document_title": "fips-204-ml-dsa page 25",
+     "end_char_index": 453,
+     "file_id": null,
+     "start_char_index": 343,
+     "type": "char_location"
+    }
+   ],
+   "text": "The names of the parameter sets are of the form \"ML-DSA-\ud835\udc58\u2113,\" where (\ud835\udc58, \u2113) are the dimensions of the matrix \ud835\udc00.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-DSA parameter sets\nParameters Values assigned by each parameter set\n(see Sections 6.1 and 6.2 of this document) ML-DSA-44 ML-DSA-65 ML-DSA-87\n\ud835\udc5e - modulus [see \u00a76.1] 8380417 8380417 8380417\n\ud835\udf01 - a 512th root of unity in \u2124\ud835\udc5e [see \u00a77.5] 1753 1753 1753\n\ud835\udc51 - # of dropped bits from \ud835\udc2d [see \u00a76.1] 13 13 13\n\ud835\udf0f - # of \u00b11\u2019s in polynomial \ud835\udc50 [see \u00a76.2] 39 49 60\n\ud835\udf06 - collision strength of \ud835\udc50 \u0303[see \u00a76.2] 128 192 256\n217 219 219\ud835\udefe1 - coefficient range of \ud835\udc32 [see \u00a76.2]\n\ud835\udefe2 - low-order rounding range [see \u00a76.2] (\ud835\udc5e \u2212 1)/88 (\ud835\udc5e \u2212 1)/32 (\ud835\udc5e \u2212 1)/32\n(\ud835\udc58, \u2113) - dimensions of \ud835\udc00 [see \u00a76.1] (4,4) (6,5) (8,7)\n\ud835\udf02 - private key range [see \u00a76.1] 2 4 2\n\ud835\udefd = \ud835\udf0f \u22c5 \ud835\udf02 [see \u00a76.2] 78 196 120\n\ud835\udf14 - max # of 1\u2019s in the hint \ud835\udc21 [see \u00a76.2] 80 55 75\nChallenge entropy log2 (256 \ud835\udf0f ) + \ud835\udf0f [see \u00a76.2] 192 225 257\nRepetitions (see explanation below) 4.25 5.1 3.85\nClaimed security strength Category 2 Category 3 Category 5\nThree ML-DSA parameter sets are included in Table 1. ",
+     "document_index": 2,
+     "document_title": "fips-204-ml-dsa page 25",
+     "end_char_index": 949,
+     "file_id": null,
+     "start_char_index": 27,
+     "type": "char_location"
+    }
+   ],
+   "text": "Table 1 lists the (\ud835\udc58, \u2113) dimensions of \ud835\udc00 as (4,4) for ML-DSA-44, (6,5) for ML-DSA-65, and (8,7) for ML-DSA-87.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " For example, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.\n",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 824,
+     "file_id": null,
+     "start_char_index": 757,
+     "type": "char_location"
+    }
+   ],
+   "text": "in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6110,
+  "output_tokens": 605,
+  "output_tokens_details": {
+   "thinking_tokens": 328
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

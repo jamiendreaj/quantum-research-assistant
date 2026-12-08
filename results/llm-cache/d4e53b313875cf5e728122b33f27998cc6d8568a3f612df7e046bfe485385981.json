@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpbkBrzqsNYQBwBmJa4F",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSiwcKEAgUGAI4AUIIdGhpbmtpbmcSDDyp2U/3RZefM+Y2SxoMV7zAj1BX+lfbIiX1IjAifK5VlhAlP8Pyf8AVPPlg1k+FYcpqDbzFZIsadznGaPm967rNgQuWlmCWikDujE0qqAbrPWH2revlWquPsc/aMUgvn+9kVIeHP0w1LLnWe5yDC3KhEB36uYivNOzNdV1SD53begtzcmAFeLBtDDd+uOfS9IDniC7EtvFBlfdnFCzGJAYwt3b3OSfS7yaEZqgs8DGpTuDlBinErdYMZyMfUP40ksjrC7TrhYJmRo7Uh1zd9rmmxs+ULgNVk0HAAa1WgPSwt8chc4XxwhRHtbioalF2Szzq9hs+pmD2pEOXB+7UzTpYNTf5ptEbM3sLUGl9qxj1JTREhWhYnD6dyCdjPw4T6MavT/FlPAwDejkkt1L611Y9s1HbtJx4LU3HNzy1C6y6VN3u1KvtgZHWn85ScG9ByV0R5yqtQZEleHA3DvpG0OoIThONeVlWQyEdlt5Y6hVHFIBJ5WQy93I33Nu057CzB/zvHqtA0gyHkOh02n4gFy/zIVSwzYajPBQHQNTsd0Bo/zJpQd+P19L+6Kvn14jmBBSPcjA8I+nkNng0EYBCsZeS293M1hOGtJxbwvBIRHfR2gx/wCwWs9ENCsCWIPxeN8aRKs9Qc9sPT/86fOel3Plc4FIkKrJZL88IyNGvyqc3SrE/u1V2xTTHAz9wN+M0REyyIZgQLgOZtP+qqtoNxl7cSKR1U6n4DmWrglprK4zzwZfIMFquPo41A/C5seWYlytaNszKn9RdeOSoshsH/lxgcTuGDMh9+3n9haTr8z1pcO3Gay+r/mEuqCtx8pgMWQfvOYUzdUG4oP5aP0iOphNYcuxuVIkto1NPF2GbwfvPU0MKk61OXX2RCcIeiVbYVPotQrUp+SMjyIz2q91Z9HOCaV1sgSbr9Xl8+Ofrx9wV87ft4JnrRik2ROzsJM7UCsJScY/bUjb2xEcEIIQ+d7BeJJ3oWewYBo0ZgslBBCOHwRDp/EP9+MlmYeyzTRZlGj9xQTk/BF5uioLiZXydtPN66RpfEqZfFpGAr0mvHxk7YAMYuPnxaUUrINWGFygXDC2Oia2DbxYC/RQ62HiokU22I6xAlUMrPkUs0JZQUfy6u4gQ800ekKQTQMqBVoZuAuJwNf/mdu/y3LkB3aKLNohwudoTZ88XGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "Security category 1 is defined by key search on a block cipher with a 128-bit key, with AES-128 given as the example. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Post-quantum security categories\nSecurity\nCategory Attack Type Example\n1 Key search on a block cipher with a 128-bit key AES-128\n2 Collision search on a 256-bit hash function SHA-256\n3 Key search on a block cipher with a 192-bit key AES-192\n4 Collision search on a 384-bit hash function SHA3-384\n5 Key search on a block cipher with a 256-bit key AES-256\n4.1.1. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 22",
+     "end_char_index": 373,
+     "file_id": null,
+     "start_char_index": 12,
+     "type": "char_location"
+    }
+   ],
+   "text": "Post-quantum security categories: Security Category 1, Attack Type: Key search on a block cipher with a 128-bit key, Example: AES-128",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5111,
+  "output_tokens": 204,
+  "output_tokens_details": {
+   "thinking_tokens": 96
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

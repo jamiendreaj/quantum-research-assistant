@@ -1,0 +1,80 @@
+{
+ "id": "msg_011ChpbmJd5e3MGWX6Zgx9iD",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSnQYKEAgUGAI4AUIIdGhpbmtpbmcSDLaZ2TrIty5YLk4tpRoMaW/QFnskWVFRr7qjIjAG9Nca49jYq6nWmS+wbG6iMMTEbzFsg2rK4CuYeHMFk1eq1w/PRCANyu2cnWXsmi4qugUqQ91xwNtKHnNmMEzUtOU6Y8ziPPGurfxfrl2+XVENFRgQCJVvBT2cwFoOb9wlkSLFwoXsClPXC8IjDX/4MipIzmiX+92V0We5/aizL5HhD9B8WzlR+10NNZA7OW3irsWME2E0dHa1eEr38rBG5EUGIimAh9AuAvChseKmyWMssclBb7K/4Nci0M/MdM8Q+lFeBTaYq3dBBdRmJ9QVSO2EQg/i9IAI71j0zD4gRQ85TMnS2YOkbQHilloZaEGuFv8Vb08PL7lP5eTcYTZ5R2SCO/wY7hcfLrK3bkA+T4i0FS4Z6NQD9VMRsPAVWm5rictXMhCyi0j5vXrFRiYsBt9u+fOaOns2YTBF6uqB7ruvDVz1QaH45YyrwkFn0sitccBLZ2J+nXRyWaMy3PZ+zsxh4uvEuzxhq0flesa4FzyzV4/h5H9R7Y3EsUA7Lo6oTigzRiUcwbqqa76lvswFuafmFiTlj8GSJp+tMUkmHIrQSBoj/9AbcbfhEj2DAMD+7CdoFDRGM33hR/uXDg4BJi21tp4P/UC1u9OWEkMFokTGD3bZAsSXaskdlkoKbMIiDK+956dnEOmdACoxC2xPK7rDkvupfMGUnUv7kDbnt140qwEYqoHQ8t+GGtybq8vtUc1eZhz8QMNdbz4OSyEyu24ww12c7B1c7lbITtSIaa6G2klpZELGlOGx3JOsByqQ09SNzLZlMELXuxi9JsYh/jY+JNvJC5nnfy1Y1LA81ZQhC1prdRSSjY3O2U3FuZ2K2CUUcFGdZitNLWnmTHogrzJvelfss8bHItrCWE7Avzl7Uq7dUDtM3gt2uQMbwOo0ixiYAqhsxEalPuzA7hS1kPcX4a28zltRFhtWRizbb/m76VyI2CKpG3v/k1ykyRAH56wDCixgol8mgW60XA+kpCoCmkmbPvmReFXJaxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST chose ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The public-key encapsulation mechanism (KEM) that will be standardized is CRYSTALS\u2013KYBER .1\n1NIST has attempted to format the candidate names as given in their submission documents. ",
+     "document_index": 7,
+     "document_title": "nist-ir-8413-round3 page 11",
+     "end_char_index": 759,
+     "file_id": null,
+     "start_char_index": 577,
+     "type": "char_location"
+    }
+   ],
+   "text": "CRYSTALS\u2013KYBER",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " as the public-key encapsulation mechanism to be standardized. The documents describe it as the ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "key encryption and key-establishment\nalgorithm that will be standardized is CRYSTALS\u2013KYBER . ",
+     "document_index": 4,
+     "document_title": "nist-ir-8413-round3 page 4",
+     "end_char_index": 93,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "key encryption and key-establishment algorithm that will be standardized",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5344,
+  "output_tokens": 171,
+  "output_tokens_details": {
+   "thinking_tokens": 65
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

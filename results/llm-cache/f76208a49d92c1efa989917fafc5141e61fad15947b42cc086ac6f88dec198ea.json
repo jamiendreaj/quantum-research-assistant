@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbkSwrpNPJ9dJN1Y5it",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSjwoKEAgUGAI4AUIIdGhpbmtpbmcSDHnF7JyXTeEJ9aDonxoM7swfMk8ZT9kjlsMmIjAkRKvU3YZaabqMENOn8Y60imcSYX4BQIpL8EWIIsnIFjY6pFG1poHtRRkMSEYnlgQqrAl/fTrJxw77N/T0nIHceUAAA0iQF1QEajwv+LyFRfcalzdbepYkZa7sKuEv5FG0ac0QuBn0RRK6trHNarV0ffgcAv50OCpw/Qw85qPmwKzGC/bMMYpwgjY8TsVQBVMz8j6oCoIe0D+BIpa6tCtgM6FsnOjiYvExLguSuJ49Np1JtQyOJXZ7WK1hC838kH0UgczE/Fkc0XoxUGgMu5hmE2808xnh5frrR+TBvCCoQS1FQa0gIox/HU3Wz1792XGfxLNBq/V8VvrBPTzFO0RP2cCSjVGkthip1+mQGFBOW01gdguZEZ89Ug1lr+qXtTkRdqqWot3rEXOU+cRQ0qP47RhU1PUq64eF2yB7fHwPmEbHWYMftkrqAd9x/3iykD4VsNCChkdineUG//LsNRbOVfYLJfDarWEYDY0pOXMh4QXwoSCYUYYWhygXt93vrP+qWvj/D/AQpDVhhWeDoI3+hpSxWVG1Ks6+YCZn4QiBzad2lbpfXtTxra5yc7O4a8fo6RRzqyjtwLSPJiyhG4RlPkJk/PyCkyD31pLxP/O4pHbnyzBx5IHEIbybWZ4u+GHBroYB2TkJd3frxgnURD8no4SnGLZO84rIlsEG3zwDN5V7ppuLOUzN0/29wXFB3vcBSd1crHtPkQAFGpFV0FbGxKnWKyrFwSVk5c5ZL9JPacpTSl5qh0CUxGHIqYAzwhpF+Y/6xDDqZvsJFAUmoF+smxJFoUtIAp6L2INWpbOn5SsQ8q/95rC9tjx6eaEM28hHEJpM3Vm70UQT3g6hJRv7YN7sefpPCL0a9QyNgNqoup4Anx+M51Bp9A7bTsTIQEd/Ceiyk8nlB0rbgOWecBa5lQB3Is4PvrpVvz92C2r+4ac8qVBa5rGikfgNp9dZziPEcEkKLYkqlP4gkslFt9ou4QG/usHixeZahqugwAVFc3bUxeosZom3nfROiNay0BRulYjeJqdJ5zKcHcXiARxhxxX/es/N7+PrvASBqWsvLi7DB6boUZAhqE4c6AagOFYydBhM0Y+VI2bGipfWQqZb8gKDc1X9fcn4SkdHZM63mrulDYY1HmmvoO0IBGuQ2Bk0y9EiCGNMEy3+XZDGIM/KE/d/0m1xWD7BjZZ8ySnPujFnpoSWgCCurQKQoXwmKkfvD2Jn2AReEnZ3ieRUwoUFHcQ2WoHMshj8TSp6ru/fFsDLRoJe/0YWNwscsluHeZEI3J3hbID1TubAU3o1/IXVHHTwgh7ERfQtixi8I9SkMmfyB+283igcCICQ7j5CuuLAnW+H6Zymy1jy2wTlBt1OAVDHsLKGgCB6vloE4B4iRKlOAlV+I9R+JNl+/IBgZUvXUwqoUTMALseC4vMnoiyYi2eqhP7+4oVeDyXBPit9DTFMyBU1f1GqaK4gxdbnkf8vZlZmbV52VEvRZLPCMfZ8ttKY7oa5inRSmcdSg+QVl8vCjkjfBgVA/EK+Pk38a3q117vkTumDogT8GQsWKkIjtK9SRjdjNlBKUl/5W3tw+JUYmTq2nUDLC65z1E5nwwsKxzbdN9q1tMFqyE5byfKoGsuMobdCd6qOugYpGuh1d3jcChESPSg5g73I+REfoxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM comes equipped with three parameter sets:\n\u2022 ML-KEM-512 (security category 1)\n\u2022 ML-KEM-768 (security category 3)\n\u2022 ML-KEM-1024 (security category 5)\nThese parameter sets are described and discussed in detail in Section 8. ",
+     "document_index": 4,
+     "document_title": "fips-203-ml-kem page 23",
+     "end_char_index": 952,
+     "file_id": null,
+     "start_char_index": 724,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM comes equipped with three parameter sets: ML-KEM-512 (security category 1), ML-KEM-768 (security category 3), and ML-KEM-1024 (security category 5)",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The security categories\n1-5 are defined in SP 800-57, Part 1 [7]. ",
+     "document_index": 4,
+     "document_title": "fips-203-ml-kem page 23",
+     "end_char_index": 1018,
+     "file_id": null,
+     "start_char_index": 952,
+     "type": "char_location"
+    }
+   ],
+   "text": "The security categories 1-5 are defined in SP 800-57, Part 1",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6510,
+  "output_tokens": 418,
+  "output_tokens_details": {
+   "thinking_tokens": 286
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

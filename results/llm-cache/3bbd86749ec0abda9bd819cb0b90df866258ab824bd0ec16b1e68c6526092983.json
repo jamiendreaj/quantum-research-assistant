@@ -1,0 +1,80 @@
+{
+ "id": "msg_011Chpbgy5UK1eGTCipM8AgC",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS2gYKEAgUGAI4AUIIdGhpbmtpbmcSDOP4InjVmIy62Od9aRoMlGzgbqu/3kgAkIeCIjBHMwIR+H0zYbvMHTjAHEwYEFPdJCX7hqmfb7FaId+rrXTc9tAdAiAz5OGimH9Mofkq9wUjSGUpi9TlWitsVIem3730nYvERhMQH4DkAkQxT0cwKFDltGkME7i3c0PcgHAkkecZL17zx/Ac8TnKqH0pz5XhNOsumsMsvUaOsRWJE7mK6XbCmw7ypKA9jy5RzVQuZdjAhlcFKS3w/93TquUQL8S+sw4ykmUc49IZkTgo9b99MgDu5KvhwVXyALdW+jFjatJuDWFgqSxh2t2N38nkIvIf37TEyKwhp8Gqu8T+nPH5hhX+dpShPZ0XzCIkHXqGDY8OwNcnMd2R7tPiGHHaw/TNwtk0i9Kn+OqTn+T0WATfm+kYocJnQHVqbTNuvEP0+R6AQc7JBMRuH6K0GKHDqy+7vH/HCnW1sN1h64uJHg6EHs+h01nL2Bt8utXWtPZBeBqbPmdFcESDvNBr8mwCV2nkTppSE+h56lbsWNpv3iFWgyAx3cspfyQV+lIdlVWCBvqWtdpbYvyN4WID25hQTBPsDG44BJsPe7CuUeNfYXkZESc6f9x9HwJtvXmns1mBtY8JBfX4Odq1QMta8xjD8T6/Kx2cnw05ayOWWgqc2iITBHVevW4Ru/t2sdAfDJ3WtavIADrdxm+On0MhT0FcNG9eDo+R9vHnNSHRZn8Xzd75JRx+BC5lM6Sj339IrRV2+JlB5CtVZ6x6UFHmyw6Z4WT2xDwBynrMtzqsWhpbXMtooZRos9txe9K34YVU1LTQkHRToMfFTlmqUb11T2ZqUjpKBkPZ4XDdwXx1SznWRDJcfFZpl5HLZFMJ4v/skDISjRTnSZBu8iSZewZ+4fSSDBep1t4d3jXMNuZTpvaxsK9CeUZSFtbdRcvcFxILTdtgWHW3lrRWbe464hrk/wlkJGikOkOuiBe4Mu2s0cmOBMhD4pc3LLxtDkyemp+AKvkMqzlT0LEPiAjLWdb2B94YaRa4xZo0HvzWAVHJE+NtQr3nlO2lN5rV+sprYrriim7v5dlbWZdIvhVKNf7jIalHdYzaoEGygEtnPD5A0xEMMZ5xyrUcG9JNF2AYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "ML-KEM is derived from the round-three version of CRYSTALS-KYBER. As ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "ML-KEM is derived from the round-three version of the\nCRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization\nproject. ",
+     "document_index": 0,
+     "document_title": "fips-203-ml-kem page 10",
+     "end_char_index": 1133,
+     "file_id": null,
+     "start_char_index": 979,
+     "type": "char_location"
+    }
+   ],
+   "text": "ML-KEM is derived from the round-three version of the CRYSTALS-KYBER KEM [4], a submission in the NIST Post-Quantum Cryptography Standardization project.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " The standard's differences from the submission are listed in ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For the differences between ML-KEM and CRYSTALS-KYBER, see Appendix C.\nThis standard specifies the algorithms and parameter sets of the ML-KEM scheme. ",
+     "document_index": 1,
+     "document_title": "fips-203-ml-kem page 10",
+     "end_char_index": 293,
+     "file_id": null,
+     "start_char_index": 142,
+     "type": "char_location"
+    }
+   ],
+   "text": "Appendix C",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ".",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6672,
+  "output_tokens": 230,
+  "output_tokens_details": {
+   "thinking_tokens": 79
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

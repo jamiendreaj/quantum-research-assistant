@@ -1,0 +1,75 @@
+{
+ "id": "msg_011ChpbjfMTDZJkHFAXXBbXH",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS8wkKEAgUGAI4AUIIdGhpbmtpbmcSDNLfFjNfFw0mod+9+xoMtq8tAcIslY4D/cCeIjCeMLShmT+cEt3RlEySfTlMPJkJ9uksBegPAiPJWsNr1jxCC/8VamyPK8aYQ2bYju0qkAmm7YrOoCzbnfPnwCKrm+bDdWNUE+gsFjfeFsEfRIMYVBzEUPTOYtHyFa+Pzx8umu7+JSN5iStmTDbDBXhudwWQ8/pS58AhztAhmBZp94te8tO+Y83mn8xWIYmSrKvnos/EdYM89ltjHqdjWawg2WRYMcPLm1Yu+Rz2Db/GCO8UGBMSIY6sVsirgj60dd6BJlUGs7OBu+S8Tm0vpvgObcbDjBvM7jwewxbw7lQu6XIsYFzZaLDmtGY/sxt4QryPJvf74JmYfj0lfih3bO9nJd6JIchE+sZKda7urt1x/rwXrtWWeZ9+CJGX9lSI0DQiGZFzLsj5sSUasI2rD+lSGMVUdVneMjVbAoOuFYw0hdkyJP91GWJv2q1SIvLRh6AJa3iAd1twIZ8gJp+E9p0x2F/TX6Bp62ulRz9yinP3OD4pEij0r6dpA4/LYB1WN+8sx+5HiyGF/svDLaMkVH0Pfef1d7lwlcV8WtDZlfW9H8uOwtv9+uxH2CCZhElmKTj+1tgzm2KvccqHv457CVIIU1r6L1P29vcYhG5IfAGPmEuBJRqw6Ov9Lk160D2CqIsigQCfYZJggaZTD9UqsbHhtK6HrrgCg7/rrZZuUWIt1Uxk4wM2KDfD6HVk1m1qPYPRhPcNVX7ePA9gWv3QGl18zgIF/syvM252hO0Rb9x+V+wKeS/33r3wgn0Oyc/Y2ocFTGG67018+tTnEXXTd5ZAQdwdLZhmQu3JwiFYFCK3j5eqZJyqQ4iCIEN4AGJDTZwMO5vmmiSfc2OxiJj6bE1EUoWfCdpKH/O3wQGaNDOkuFmcZbNMU6ylIaAvbSxl0g6Dc8HjDQxNP0GEynBMI1TuqCtRZeWVzA0Ty2gTnX2CSyHDjjhbVJR1lpxfDSEkQHIUNVEjLxx+185B3mxFgb64uwcAJTVcHIhyOznyMaESmWRg8Hb2BNNXg+hOVZ8TiuJnO//j49j9XOu8iA9Cjd495nfGc+VDUshmhskiLAXg5jBObWi6xPiTvGUJZnq7zrsrDFh6c7v6fftMnmor5TCCCTM0OR7mDFbq0k2x+mn/f0nEInUfL0n59zLeMyLlHy1ElKeuz2T6raDgMWx3hXYRNSw5FqMkfInRlvAJmzq1Pa8ltv84tjS17VJZ6XEi/g3qLXe9+1NaIXmwzoFwQtykgSuFXFqdHYSDG2d4erfg4Preweh8aBGuAAblfNdH/cfbirBG7xXqU9XZGWL2CllHEINP2sFLuZt6oaEKIMTC2Xwmf37btf23w8aYIc1OtYKbgF6u3j9tl70erhKPYuV4IMPJiJgRhE5Rt66QRsahV2cDwQqUQKcm7FH0H82Kad/tjv+vVdbUKTbmr2bExYw4YISdqJiQBHPji5WIXYn5dOAkN6V0aJC0D6VfDJyGT7xYQpJtcpnwyGvbaYO51qarr2i1H2tmCSRC4hKAUtLESFDumgo5o6jgnfP10kIBNhWQRvfl+TnFmJLvQj/03RvbnzmhsQzSRf9Lg/xP/CBCG5IUxL9Gacqvj3KDB62yG6kOGHt909BWWDNAsdCXQ5pG7LnXGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The final NIST IR 8547 supports ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "It also supports the\nimplementation of Executive Order 14412 and OMB Memorandum M-26-15, which direct\nfederal agencies to prioritize the migration of their most sensitive systems to post-quantum\ncryptography.\n",
+     "document_index": 3,
+     "document_title": "nist-ir-8547-final-2026 page 4",
+     "end_char_index": 751,
+     "file_id": null,
+     "start_char_index": 542,
+     "type": "char_location"
+    }
+   ],
+   "text": "Executive Order 14412 and OMB Memorandum M-26-15, which direct federal agencies to prioritize the migration of their most sensitive systems to post-quantum cryptography.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " It also states that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In alignment with the requirements in Executive Order 14412 [EO14412] and OMB\nMemorandum M-26-15 [OMB2615], this report serves as the initial step in a broader strategy\nto manage and guide the transition to post-quantum cryptography. ",
+     "document_index": 7,
+     "document_title": "nist-ir-8547-final-2026 page 9",
+     "end_char_index": 397,
+     "file_id": null,
+     "start_char_index": 163,
+     "type": "char_location"
+    }
+   ],
+   "text": "in alignment with the requirements in Executive Order 14412 [EO14412] and OMB Memorandum M-26-15 [OMB2615], this report serves as the initial step in a broader strategy to manage and guide the transition to post-quantum cryptography.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5134,
+  "output_tokens": 441,
+  "output_tokens_details": {
+   "thinking_tokens": 241
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

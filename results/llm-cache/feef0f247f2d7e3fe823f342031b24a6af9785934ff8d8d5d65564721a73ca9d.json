@@ -1,0 +1,75 @@
+{
+ "id": "msg_011Chpas9YBTck5wD7pnX58s",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSjgYKEAgUGAI4AUIIdGhpbmtpbmcSDCtbSmgkOvHkj4q0MBoM6N1JfRwiSIZm3rnuIjBK8lGBqaSRuAflIKFpRos8PIE7ytEsAmAw45plkChHrzCOc27uGodyuourIipazE8qqwXeImmoljnXkZMMnk1qMAA5IzB+1B1XfecrO69Z1yA4r6JYQUhNQ5ERs+MeCeIm64GbVbUFt8LGHUFStkgVja+fn6OYgiaGnJoBjllJy9K7U0srORNIyGUXt2xqsmhGNCgCs4NIAeA92OAB5o+BN/j3UZz5P137w0ZxwafeHZad/EDCa1Bk6WBdietWnNeCEYbf2xvqXEjy1owy4Tz29FTEsZFLtCwy2fTofSOleekhqkP/iGxPLM1FwQYtocc7RWCCbmAY/ns1AoKdrpWCqF25kLuiiM5gMKLwxfsz2HhH/WxEXoka1gij6aTU5f4Npq7Q6lkUUqgU/j1B0dT9Tu4bVmeNkbMpOZ9aGie7BIsmkfzF0DhpkySxbYD1ut4QSNiXHPUifbyh5v4sR4MQLMfApza27abfDlfnO+KJzdbTpcAA50q1EYnizV6Fi4sdZL+5uBV+XMsFgqHW+RxhuHzvxmTDaGHH6kGgw4HJBlAdUfbR5adSQfIvVRTaf/yY+lDMxiAtzOLLb0Ta72a5BBgibyO9uwIAfFx5eYKqF6CVSaPUaQpd9uziTDbTJVDl6Foz4kTE8d8IjTnK5Wq3x/RvBzGWgeQAvdojkylEAtJr4nhukZuv64+KT38MxQ8nh4nEPWgNVRdnTJ5fZGrje52jr9niv1KXPh4o7c0P7A+3BNa1Z/VsMLVt3o2QtgouwFM6DCfpGCpprZgkPNvLa1mqXo8iLxnfK/Us2FPCwwQwHKzbacWIjQQTk7jBhxOWwW2ej7y8JUt/1lmewcAG7BnPtma5tnKUvcAWMXE+4TtMp4tKIffz7Jf5TKNJUXm0IwcBCq8Q/rnYgQpk0l1v52cky/JZCkOdYXo0l9Xs6xHyDto0x55xTKvqghM8+j5aU9J+ZIyhcVwDZNznJBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NIST selected CRYSTALS\u2013KYBER as the public-key encryption and key-establishment algorithm to be standardized. ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "The public-key encryption and key-establishment\nalgorithm that will be standardized is CRYSTALS\u2013KYBER . ",
+     "document_index": 6,
+     "document_title": "nist-ir-8413-round3 page 4",
+     "end_char_index": 1118,
+     "file_id": null,
+     "start_char_index": 1014,
+     "type": "char_location"
+    }
+   ],
+   "text": "The public-key encryption and key-establishment algorithm that will be standardized is CRYSTALS\u2013KYBER.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "After three rounds of evaluation and analysis, NIST has selected the first algorithms it\nwill standardize as a result of the PQC Standardization Process. ",
+     "document_index": 5,
+     "document_title": "nist-ir-8413-round3 page 11",
+     "end_char_index": 621,
+     "file_id": null,
+     "start_char_index": 467,
+     "type": "char_location"
+    }
+   ],
+   "text": "After three rounds of evaluation and analysis, NIST has selected the first algorithms it will standardize as a result of the PQC Standardization Process.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5277,
+  "output_tokens": 232,
+  "output_tokens_details": {
+   "thinking_tokens": 67
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

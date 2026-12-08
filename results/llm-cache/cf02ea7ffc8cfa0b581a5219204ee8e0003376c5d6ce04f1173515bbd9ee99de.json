@@ -1,0 +1,95 @@
+{
+ "id": "msg_011ChpbdY7iUDR4WtrHGhF3T",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSzQgKEAgUGAI4AUIIdGhpbmtpbmcSDKPFgEeAx14OgWxFORoMPSS1fOko6Mow91SZIjCRFN9UHsF4VWJfGdSUnswsYdDLjAS1FEnnaU9f/5nK8/lX/yPHTTxp1BILunGGyA0q6gfgmR/cLdxk21vpBDbwKDQdO4nEXAQE/5MpNxEjVTtL79TGoTG+EvwuwCcck43yumADvEwckrSLhrVueHrQ9+ry1Anqkudc3d9l1bJoq4vZJ7v7r6gxRiAdWKaRSsijRLu6MXFbpzrY7Otyl9jcOT/ME0w2Z6ChwI5CEVSiis4xPJjsa65HUBIBs5RtROnlatnbha5jd04DX5rlZSj2SiaRXilCgnVrrwkM0WCtVR2i+CWCCFVGtFRQ4t2kC/SHMA65ca7iJa8vvZpEUedaYJWp+A+Jz910Ym9eozlIZ1qZ18egpqjNaZugWY5ApgptW7T6BmMV/2a0cKhrN0bCdxX/lJvfE1qQV4k3ilh6nV9ih6aHTKONDg5CSzIce4lR/F8IGccPwxdIuPuLz4O9DFteZM9MrxWu6DKLKhbT5XQGMmZc3D6aHmMi4dC/bp6fc28Q7It4PxaORzttznr8hjKKjd6DEddoCEMPkEyZ+THB09FxMiuWeR6a4yUV8pypiqLULYzh5WMJllwUo/mci9VLpkWsdKS/22H3OaPXkMVv09FOBPy4TKrThVXJqL965ezBDpt0+V21LrV3IsxWH/f8373eku0XvdNXkpI0uCNA/glbBWitC/r1FxEqOYmDaennRr6rHQk03wpWw6hwTZigCNxfO3aeH9fgZ0WNRnY+sVeAhHiKjIUhsgX8qMi53BMu5qSTy8j2sWAIOwDsC/Y8wqUZbt1gq/1ui/JTpQXNHqblVhE6f2FzfEsyU+sEQwSgYv+XoKu2ExrFruduexHxgq3mmp0TqD1DTlUjfbHJ8wueZRoGB6na9vMUYvjmihv5YB4fqLuP79bKsGZLTUWokIHNzq4TE3Us829Fqip+TJc/Yib+Epd7x7OdOxYDF7uRbGUP4h7sx8syEv/UB18VVmQXQGXKDEDV7euJf/KU3T6LERkQbYYYikCxqfDfDBzA2FEJDH/ZB7Jb5An7ME2HbybCCUUMy8DjP484vuY9Vh3yQ4G8WqYw/jdNw6FIFvdh1QHuZeAPp9dzewic36t2o6HCmr8AYTaP01pBtpQLjXqeXxfiHrEX2lQbn0R4KQxy7nPuVDLkBwGrMb1paRkVBQ+75xAalhOZ22Qtd0UTUxDUQ4JL16TwIcDW3jfLMdBNGlU7KskLwqX20JluD4q+e+zmGDmcNd0LDImVwJSt3SgDar9H7qtEr7nf2VTAQPYyTkL3q4k7CHFiAH+2hknUp+2UNUmFerfLXgTixj/td9dqo3CcovimXpnMmWZSI/EQddEEdoVcrJFGppHshtKV5VeeQIcSM5M0+y/g//jJZkbfKA9TNtC5VP4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "The most sensitive federal systems must adopt post-quantum digital signatures by ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 3,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 298,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "December 31, 2031",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". The documents state that ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "OMB2615] direct federal\nagencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible\nby the end of 2030 and require the Government\u2019s most sensitive systems to adopt PQC for key\nestablishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 3,
+     "document_title": "nist-ir-8547-final-2026 page 8",
+     "end_char_index": 298,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "OMB Memorandum M-26-15 [OMB2615] direct federal agencies to execute a risk-prioritized migration that mitigates as much quantum risk as feasible by the end of 2030 and require the Government's most sensitive systems to adopt PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " A related passage on high impact systems gives the same signature deadline: ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "These systems must adopt post-quantum cryptography\nfor key establishment by December 31, 2030, and for digital signatures by December 31, 2031.\n",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 20",
+     "end_char_index": 306,
+     "file_id": null,
+     "start_char_index": 162,
+     "type": "char_location"
+    }
+   ],
+   "text": "these systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5380,
+  "output_tokens": 457,
+  "output_tokens_details": {
+   "thinking_tokens": 179
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

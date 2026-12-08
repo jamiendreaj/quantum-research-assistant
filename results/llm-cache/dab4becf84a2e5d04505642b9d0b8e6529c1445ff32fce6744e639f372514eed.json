@@ -1,0 +1,135 @@
+{
+ "id": "msg_011ChpbdCFcvLavdXdP1q7CL",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS8QgKEAgUGAI4AUIIdGhpbmtpbmcSDC++DKPm7D/QFHWlwxoMY3/94JigL3e+r7+5IjCwkxBygvtHWhLsqaqjoHwh72sLL0WYT/yMinc2w2tjgw6uTt+T87Y9RJLhZwpNcDoqjgjTkHtWtqX8itDhUwpzlbYW7pZUksxmFKoEvypdQWxucvvFJaVw1Hgna9oRZxMGKZoorTHmxRlgCYUur48bNiw1LD8imfe3ONMaNWXyo7jT9E+manDddpUIN8cDEPcjyhDFWQxLgSAWWwTM+7TA7Buia6EWVh4kU3BNRxtMgsFHz3lJ2gb7w3sLpfjcjfKSGAMuSIEJS0Di0SINsEkg5IadKF4nMnJHm+EoX/ivuujhYEPmSUKJY0PZrXcP5NVkk5Er/v0sABTYF6zYPvn28EFj1G5M5qAbhIjBOFPfkVoj1tknYsH5qTjSWsu+nbNsqJMOG1HM8t+0qz9WGaJM3XmRP2sBnRwSSwpcGcnQfPN5ZuYo0DLU0MLilAFhmXmBFdWoVi3lY0aI+Yg5TqGf4O7ds8Thu5IANWFq2Ab1qGaREtFir7vliq9OxWfuKCXha6fuuNF0pFlYmhqBbkwq/wCAf8MITKM4lwy79wJC+ZZeK2X3h7lNJLvcpSjdJnSwP9kNaKUZBDqnW9FMRtafE2uNZfBFXul3ARMqETSAAWnfhR+K/nzjO5kF+dAeMA1TrqYc6xGwZk9zBzTvxdLnjNH04boHM6KsUWhHkyR3Rxk7aO6kzHPdkBr09a5CsbHkhq9llYclO+QTxfVNm4yPq3LjDGXFEZ4xOAhm+J0BJPBc3U2vyQMqPzgnXml5pAqguS0DrkDEHnxRVOyqkvpxbV/MUZgczBy9HD0SUmqUQZczImCajKsWGqny9s1KwKa5wfYIIpDmmnsDQkOL10YjRPNofOmORqSLrYARY0CSg5qhyWznOyb5DYKL1QqsCJHK5Oi9p6tEG4BHm7dMnEblhGhiCVMD+HeLOVCCLRlbkNEFn+vvHarzGdVbEa0Bj3Llhz228nA28G4uEIAGcD8ekOyIjyC1KcXnmk/JkeUSL9cuDmJSYQ9psSbb7h2xupgJDyANRGwx8gFS08hSdqkaKwDWg2FMLVg4S93VlcAiveZAgbmCqRQdfpHtSiXDPbjTNAi3j9E9qr5QaeMxoPjRK1+3J5opT7MwnSC3jECQE90wZUmcd04lYkyAL2kqcHOCxmTS5IoouV2pUhm5jr/wLrRCRONu6AP536mLP3B5SYXwWgL1pfXqdK8EzX1q6Uc4mhdnAtDpkLHwn33lBWUAHqLUzoItGzVMTBpJZFzcRdBjI3P1h0jxb7VzLaB2VJqCoqehUHAKwstuVl3ni0WeXegBOK8qcO9bluvI94aKmaeYp5UaaXPWwDkFcFOo0PkKaK/PqzvYBW0BLHeSolyE4OGIwRk9Bx93OHMuVtExApj6SktIhm2nVQvSrC3LCV0IMzJb/9h5ISnb/oYdEN1xDRymjfXGXP3h/R6lVK/GjecYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "For the final NIST IR 8547, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 454,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Elliptic Curve DH and MQV [SP80056A]",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " are listed with the timeline ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 454,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "Deprecated after 2030 Disallowed after 2035",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "17\nKey-Establishment\nScheme Parameters Transition\nElliptic Curve\nDH and MQV\n[SP80056A]\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\n\u2265 112 bits of classical security strength Deprecated after 2030 Disallowed after 2035\nSimilar to the transition for digital signature algorithms, NIST will deprecate all quantumvulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines\nafter 2035. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 454,
+     "file_id": null,
+     "start_char_index": 0,
+     "type": "char_location"
+    }
+   ],
+   "text": "NIST will deprecate all quantum-vulnerable cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Organizations may continue using these algorithms and parameter sets as they\nmigrate to ML-KEM or other approved quantum-resistant techniques. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 597,
+     "file_id": null,
+     "start_char_index": 454,
+     "type": "char_location"
+    }
+   ],
+   "text": "Organizations may continue using these algorithms and parameter sets as they migrate to ML-KEM or other approved quantum-resistant techniques.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " Separately, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Federal agencies must also comply with OMB Memorandum M-26-15 [OMB2615],\nwhich requires high value assets, high impact systems, and other systems with highly sensitive\ndata to transition to quantum-resistant key establishment by December 31, 2030. ",
+     "document_index": 2,
+     "document_title": "nist-ir-8547-final-2026 page 24",
+     "end_char_index": 1145,
+     "file_id": null,
+     "start_char_index": 897,
+     "type": "char_location"
+    }
+   ],
+   "text": "federal agencies must also comply with OMB Memorandum M-26-15, which requires high value assets, high impact systems, and other systems with highly sensitive data to transition to quantum-resistant key establishment by December 31, 2030.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4086,
+  "output_tokens": 531,
+  "output_tokens_details": {
+   "thinking_tokens": 200
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,75 @@
+{
+ "id": "msg_011Chpbkt6StksjLwF5RbU4f",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSjgcKEAgUGAI4AUIIdGhpbmtpbmcSDLVzKOMdlzOOZJ5XARoMkodRuEX9qkQFwhXqIjByVzw0rjKZhBXghJEev7+DMeVRJlk/7Or5QDe1aGVgtwJya//5xhGeBFOhFvWtjzIqqwZZy9Y982+P1u45wuAH4jP6bIlxeIIw7zik7kMptmhFxOPdVMeSj9zzVtWN7HQ7Fa5wlTwxlFji921mjfXADb6jW/HIsxBATarzYCQNw0wsCL0oLYu6ILE20mOcRA8TgFi013gPvPL6xBXWOfdA7l+drggzYAudM1WaZ1EcESYpQmuyWr8vLTubkZcle8fGlRTdBEVC5hzdjw+tlY48lJu51Dmrx5Guco0z2QM6BNFVxfuobxV7E7WgVrCXwzkC+rm7tsy2CQ7CW5QdPN1rFw4Ra1IcV1azpCKCE1hm2oxPzfTqd9doIcycQKnyxGKLKuxNqjY2Ao6LDyztfgwmhfFkDoViD2B0AsxfArYgsdULBD8VVBeT2c9w/latjtf2faOMxOd7xEx0zpNSOR486zF3jq/ZMdKxrRVi4KpPH0MhvXJkTp50t5tzrS7VHs800WJfEUIJvViUF+mLBrJ3OxxTgpUVtS4URoaixzj2vjxOOi06w6LdoLPGV/rjP8ASK+uKzkqjwFoq2UEEpmAVa3mXyveWqXYZnfivEFbMwF8jtHkaTQ0DXpwdKaq/JdeTk+EOW5htIx1Cx9A11F/hxOTJkFQ5cUbbzYgAomiDeQ4WfWPxtWvl4lL+eqnurTwD3mwGS5S8kTY+O9BCzvpHlM92KJmGjeYGV3N2laGyedOSKLVp30e9+ofV/oPuhIGKimOqxtQk9bEAemPY5jskfn6RyGLjkkBAMG2Uo+rw8FVdqYFukib9reZTRTDX4YVOZUUus/WZUbsUKC7Vq0Jd5rofoi4IOIcnugWI3uWUcpGZCNIU3Oj/WD9kRBhMUlPG57Aa100SnTF6g7ZRB2yN1NocatXHGb9L3iF64SbZaY7dHM6IWfbyQ0XKdHyamPm2P9za9ZLO1DN2AETPfUzMsRk6QJFYatA12YFmPt0OgyETFZT6lY9zphK3T5qEdlxrBeNoNzkyYPYbrcFB2r5vCec+Qopb7ywquey3CR3yuOX2C4Pj7qGYdzbVpRdLMz70m76dMVcJJdOSpe6LlM4Be1I14WmEe3Y9JTBFrhRs0cqoQ8D9TMAGR9HhzpEAGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "In these names, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "In these abbreviations, the numerical suffix refers to the\ndimension of the matrix \ud835\udc00. ",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 757,
+     "file_id": null,
+     "start_char_index": 671,
+     "type": "char_location"
+    }
+   ],
+   "text": "the numerical suffix refers to the dimension of the matrix \ud835\udc00.",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": " ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.\n",
+     "document_index": 0,
+     "document_title": "fips-204-ml-dsa page 21",
+     "end_char_index": 824,
+     "file_id": null,
+     "start_char_index": 757,
+     "type": "char_location"
+    }
+   ],
+   "text": "For example, in ML-DSA-65, the matrix \ud835\udc00 is a 6 \u00d7 5 matrix over \ud835\udc45\ud835\udc5e.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6112,
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

@@ -1,0 +1,60 @@
+{
+ "id": "msg_011ChpbkHpgGAddH5t5GXLV8",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQS6QYKEAgUGAI4AUIIdGhpbmtpbmcSDMPlyTNahapPHsUghhoMa4gJvEiXksCq5ZbKIjDCuWgdUZwRCjrxSTH+XUBk3HReQq1MSUHeKEQ3zt2El7s7ni4J7VxRDfpPJatdPVYqhgYXoj38TCVZXX2akkUm3NNAVCiaqNkAHwlRosH7FoI+9X2JYJqFb62B61/6p9k3C13+Z+q8MIcK97sdotXmkSbJsYyqN2Xs3gfl+CcRTPe2BWsPEqlqPe8YNQe7aN0lLnkP/fxZloYsF3psZ9Q4OVaipmBAjVqF3LLW2eyqZhgJ5dsYZwWiQeAO8c+BsLCB1fFlXtSn4ZY/vn/ieJtErwlTbgtL4Lyd6yqw+YmSEfvU9SwZuhzuaMrcDZaU6d819mSWWyklB572EQ5QLx5fRTTBzrEvxfSfpy0T1B6uRqjDTNhLsM3RxPhXrF/jaa2hwOdOKWSOICJnP/tki9wljQZmKgUDmrxdEI4E9n8vG/uIiiQZOaVtfUKfVxx3axlfZes3djQmOEn5szzeOE6rQaETQtAQHmzt3Vm2hd3JXzr5sbsQQWXDNMGIjgObiVC2zKtgaY2VJQhTpkmtOoZEcndsOCVt74EybAtEQSVuEonY9tYF+RgcWxy2aY520+hmwRsBCoq/6oQ1Q2kqTzKy+OtJ2g6n02MttI9t9HGFKJcNQPgCLQFdI6RYm3MumJnXza7eBCIx+qmt5T5IhZy1l/2h+/A+zJ3zNOBPc3KnpFllGJs7jt/wibyF3KTRywcT6PnDta/fzeG+zL2MVWttD3ePkVEtJEetTY4Ncn0KLZlWVFtJgRZNSvbOTa7/w7nWK2eOz5l0E7tOpjMIjKL9PTWjRE6hkrhUK8XAOkK+5bmz2PVG/dOcUmpOxIFpccc/yF/yMKXBfg/jx/HpyMwrVcHkQ+Gyju5Rc0GQDqiNSr2jGpauN5sgml5Tsj9VKO3EQEfr/mI5/Dm5fGTvEtMS8FGm2wfcqDNMZ9GLwqcJDxiI9OJ/1ZMA2K6S0RLHIPvNpcAfBvd59vAXC5zmupOLBZx+ck2jnkzoLA8m5KneiKRomuGq5NzTcQamhoO5nNpohoOtibXF6I8BZ9UMeH5V4IY+xLOitj2AAtfITh65S4TjvYFKZA46/8r8WKVmo6kMVqIh5ZeiZzcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "According to Table 6 in the final NIST IR 8547, ",
+   "type": "text"
+  },
+  {
+   "citations": [
+    {
+     "cited_text": "Block ciphers\nBlock Cipher Parameter Sets Classical Security Strength Security Category\nAES\n[FIPS197]\nAES-128 128 bits 1\nAES-192 192 bits 3\nAES-256 256 bits 5\nTable 7. ",
+     "document_index": 0,
+     "document_title": "nist-ir-8547-final-2026 page 25",
+     "end_char_index": 363,
+     "file_id": null,
+     "start_char_index": 195,
+     "type": "char_location"
+    }
+   ],
+   "text": "AES-256 256 bits 5",
+   "type": "text"
+  },
+  {
+   "citations": null,
+   "text": ". That is, AES-256 has a classical security strength of 256 bits and falls in security category 5.",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5526,
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "thinking_tokens": 95
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}

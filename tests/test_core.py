@@ -117,6 +117,23 @@ def test_research_gathers_passages_from_every_document_found():
     assert {p["doc"] for p in got} == {"a", "b"}
 
 
+# --- text cleanup ---
+
+def test_small_capital_names_are_rejoined():
+    from ingest import clean
+    assert clean("standardized are CRYSTALS–Dilithium, F ALCON , and SPHINCS +.") == \
+        "standardized are CRYSTALS–Dilithium, FALCON , and SPHINCS+."
+    assert clean("CRYSTALS–K YBER") == "CRYSTALS–KYBER"
+    assert clean("hardness for K YBER512.") == "hardness for KYBER512."
+
+
+def test_cleanup_leaves_articles_and_slashed_terms_alone():
+    from ingest import clean
+    assert clean("A KEM is a set of algorithms") == "A KEM is a set of algorithms"
+    assert clean("a hybrid PQ/T KEM built from two") == "a hybrid PQ/T KEM built from two"
+    assert clean("I MUST not") == "I MUST not"
+
+
 # --- chunking ---
 
 def test_split_overlaps_and_loses_nothing():
@@ -171,3 +188,25 @@ def test_every_gold_page_exists_and_holds_the_required_facts():
 def test_traps_have_no_gold_and_answerable_questions_do():
     for q in load_questions():
         assert bool(q["gold"]) == (q["kind"] != "unanswerable"), q["id"]
+
+
+def test_running_headers_are_removed_but_page_content_stays():
+    from ingest import strip_boilerplate
+    pages = [f"NIST IR 8547 Transition\nunique fact {n}\nAES-128 128 bits 1\n{n + 3}" for n in range(10)]
+    pages[0] = pages[0].replace("unique fact 0", "unique fact 0\nonly here")
+    out = strip_boilerplate(pages)
+    # the header and the page numbers go; a line that differs only by a number stays
+    assert out[1] == "unique fact 1"
+    assert out[0] == "unique fact 0\nonly here"
+
+
+def test_a_number_inside_a_page_is_not_mistaken_for_a_page_number():
+    from ingest import strip_boilerplate
+    pages = [f"Header\nTable row\n{n}\nmore text {n}" for n in range(6)]
+    assert strip_boilerplate(pages)[2] == "2\nmore text 2"
+
+
+def test_short_documents_are_left_alone():
+    from ingest import strip_boilerplate
+    pages = ["Header\nfact one", "Header\nfact two"]
+    assert strip_boilerplate(pages) == pages

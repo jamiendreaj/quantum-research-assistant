@@ -1,0 +1,40 @@
+{
+ "id": "msg_011Chpbp4kV2kuHrdUZFMHrR",
+ "container": null,
+ "content": [
+  {
+   "signature": "CAQSogcKEAgUGAI4AUIIdGhpbmtpbmcSDL30xRu36xSq2uGJThoMv/yWnMuHORwjzgi0IjANNHNxKJn9dReaXBuV8qGhbJqhG2s6G5TuRLByUIWt2J6JEdpXznNrgcsxCvTINSUqvwbsaqPjBzSPsIjWSoaDE5qBNlOY9eDDWsRZTODn172iq7gdFycr+fWd4Pa/MABYKmeo44IBEmu6BUNBvW8kADLvBbuEFXLd20cqZUrPA+yIJy9hb+bpT6zGCuYmKtzoM2LhzY7R2HuP4u1vyDdCi8/Fwq3m5xwOwqoiQ5yLcfnBUOo4Uxq7yCbOHBWfLxry6YuYDrcjotlngUHZ27n6R+mAVuQBrfuoeYWzbzdwfSDEJ0GuA7/fLl1viVy/guPKQiuuudZE0TpwYg3B8wuutY2uDiJQQg5Mix9dwx8/4bJD3wzYwaimtvKwUAfs6qzsAohcYxs/OmQQDTfkzMWIeRXV6CnNJOYeEMi+o1FCQUf/ZIa1HhvXA3rf3k/T1VCtxVn12P7vt9MFgd+zVyIEP7xlaM9JWpqPyDtz5Yl4WAlsbiuKuN4Dj5kklo4mzZ9XHf+3ElbcLof676R9NrkrRH7JeV6JjpDfaP62ZS89Q2GUZG0cVZFARyZ78qqsnkAWPxuv+k8x85+mVP+WUjinUMY5QG5Fhi4O1CIetNN8TEMz21Z6nnVNWHvPiWWvU8xIcZlVSyrJX7jSFgl9MIXIg4rE4C+RFdMqfuxNlnp1+zyrJQY8z+892fjuugrH+UJ/VKPCZUHjEE5YVhDJKiGvK3RWyxPKfwqibcAX5vVPWAX6QKUZY8cdpCUtlDX8//3LsS9CFTHItw1FqSuOOFvNzx/G6f6JliguEYpPF+4mune6/Hy+NnYEUrStdy02tUo9qRUUYS0fWwCYvLtaOWbfMo7wGBUDfLVVrPo6+Ktso0NYdv3ZKPEY+P2pUrYmtZw0d1aDwVTc9VDHiUSdp3re193IBWNiFPGckKSXvnksO/JhlqWCeJJeuolqk8ZZn/NlsGr5Rhr5QjFGtHyAh24QTCcA2O1mV1uOVbJirl2ZD6b8mfIAfHlMzKFoCwzdsZ13rlfQuvgQP7tGm9pN23+QEybcfVBoPc9h1BYGAQl/FDONQ8jE291Io7pCkAkSsohb1iRjZAo6MOLWb/MjGPewGNjesCpvMbNTAUhu7SpWQs4scolmWV2Xrgnd7qa7Mn84CDZorhsi1z51PLiaxkE61wwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NOT IN SOURCES",
+   "type": "text"
+  }
+ ],
+ "model": "claude-haiku-5-5",
+ "role": "assistant",
+ "stop_details": null,
+ "stop_reason": "end_turn",
+ "stop_sequence": null,
+ "type": "message",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5707,
+  "output_tokens": 118,
+  "output_tokens_details": {
+   "thinking_tokens": 106
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "diagnostics": null
+}
